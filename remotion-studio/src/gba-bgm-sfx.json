@@ -1,0 +1,114 @@
+{
+  "bgmTracks": [
+    {
+      "src": "music/gba_3d/bgm_01_b0_hook_hardware_dark_synth.mp3",
+      "startFrame": 0,
+      "durationInFrames": 3913,
+      "baseVolume": 0.943
+    },
+    {
+      "src": "music/gba_3d/bgm_02_b5_thps2_skate_rock.mp3",
+      "startFrame": 3841,
+      "durationInFrames": 2585,
+      "baseVolume": 0.758
+    },
+    {
+      "src": "music/gba_3d/bgm_03_b4_driver2_tense_chase.mp3",
+      "startFrame": 6354,
+      "durationInFrames": 2461,
+      "baseVolume": 0.637
+    },
+    {
+      "src": "music/gba_3d/bgm_04_b3_vrally3_turbo_breakbeat.mp3",
+      "startFrame": 8743,
+      "durationInFrames": 2325,
+      "baseVolume": 0.707
+    },
+    {
+      "src": "music/gba_3d/bgm_05_b2_asterix_adventure_chiptune.mp3",
+      "startFrame": 10996,
+      "durationInFrames": 2377,
+      "baseVolume": 0.89
+    },
+    {
+      "src": "music/gba_3d/bgm_06_b1_wing_commander_scifi_synth.mp3",
+      "startFrame": 13301,
+      "durationInFrames": 2840,
+      "baseVolume": 1.108
+    },
+    {
+      "src": "music/gba_3d/bgm_07_legacy_outro_synth.mp3",
+      "startFrame": 16069,
+      "durationInFrames": 2185,
+      "baseVolume": 1.095
+    }
+  ],
+  "sfxEvents": [
+    {
+      "src": "sfx/gba_3d/sfx_gba_boot_startup.wav",
+      "startFrame": 2,
+      "durationInFrames": 145,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/tech_hud_beep.wav",
+      "startFrame": 1840,
+      "durationInFrames": 30,
+      "volume": 0.09
+    },
+    {
+      "src": "sfx/gba_3d/sfx_gba_cartridge_snap.wav",
+      "startFrame": 4815,
+      "durationInFrames": 35,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gba_3d/sfx_thps2_trick_chime.wav",
+      "startFrame": 5540,
+      "durationInFrames": 45,
+      "volume": 0.12
+    },
+    {
+      "src": "sfx/gba_3d/sfx_gba_cartridge_snap.wav",
+      "startFrame": 7295,
+      "durationInFrames": 35,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/tech_hud_beep.wav",
+      "startFrame": 7970,
+      "durationInFrames": 30,
+      "volume": 0.09
+    },
+    {
+      "src": "sfx/gba_3d/sfx_rally_turbo_shift.wav",
+      "startFrame": 9705,
+      "durationInFrames": 75,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/tech_hud_beep.wav",
+      "startFrame": 10540,
+      "durationInFrames": 30,
+      "volume": 0.09
+    },
+    {
+      "src": "sfx/gba_3d/sfx_culling_radar_ping.wav",
+      "startFrame": 12740,
+      "durationInFrames": 50,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gba_3d/sfx_space_laser_pew.wav",
+      "startFrame": 14760,
+      "durationInFrames": 50,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gba_3d/sfx_outro_chime.wav",
+      "startFrame": 17760,
+      "durationInFrames": 90,
+      "volume": 0.13
+    }
+  ]
+}

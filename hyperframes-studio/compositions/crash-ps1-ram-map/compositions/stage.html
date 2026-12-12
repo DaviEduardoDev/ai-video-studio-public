@@ -1,0 +1,352 @@
+<template>
+  <style>
+    .ram-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.18fr 0.92fr;
+      gap: 22px;
+    }
+
+    .pcb-panel {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 20px;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .panel-tag {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--bp-bg);
+      background: var(--bp-cream);
+      padding: 4px 10px;
+      border-radius: 2px;
+    }
+
+    .pcb-viewport {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pcb-center {
+      position: absolute;
+      inset: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pcb-frame {
+      position: relative;
+      height: 100%;
+      max-height: 100%;
+      aspect-ratio: 4014 / 3556;
+      border: 2px solid var(--bp-border);
+      background: var(--bp-bg-void);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .pcb-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      filter: contrast(1.06) brightness(0.86) saturate(0.92);
+    }
+
+    .chip-box {
+      position: absolute;
+      border: 2px solid var(--bp-cream);
+      background: rgba(207, 203, 123, 0.14);
+      border-radius: 2px;
+    }
+
+    .chip-box-ram {
+      border: 3px solid var(--bp-orange);
+      background: rgba(232, 111, 36, 0.24);
+      box-shadow: 0 0 0 2px #000000, inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    }
+
+    .chip-tag {
+      position: absolute;
+      background: #0d1117;
+      border: 2px solid var(--bp-cream);
+      color: var(--bp-ink);
+      padding: 5px 10px;
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.2;
+      white-space: nowrap;
+      box-shadow: 3px 3px 0px #000000;
+      border-radius: 2px;
+    }
+
+    .chip-tag-ram {
+      background: var(--bp-orange);
+      border-color: #0d1117;
+      color: #0d1117;
+      font-size: 17px;
+      padding: 7px 14px;
+    }
+
+    .ledger-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 0;
+    }
+
+    .stat-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stat-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .stat-label {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--bp-cream);
+      text-transform: uppercase;
+    }
+
+    .stat-val {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 32px;
+      color: var(--bp-ink);
+    }
+
+    .stat-val-orange { color: var(--bp-orange); }
+    .stat-val-red { color: var(--bp-danger); }
+
+    .bar-track {
+      height: 22px;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      overflow: hidden;
+      padding: 2px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      transform-origin: left center;
+      border-radius: 1px;
+    }
+
+    .bar-ram { width: 4%; background: var(--bp-orange); }
+    .bar-crash { width: 100%; background: var(--bp-danger); }
+
+    .stat-sub {
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--bp-muted);
+    }
+
+    .stat-sub strong { color: var(--bp-ink); }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .budget-card {
+      margin-top: auto;
+      padding: 16px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .budget-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      color: var(--bp-ink);
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(245, 247, 250, 0.08);
+    }
+
+    .budget-row:last-child {
+      border-bottom: none;
+    }
+
+    .budget-kb {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--bp-cream);
+    }
+
+    .spec-cell {
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      padding: 14px 16px;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .spec-name {
+      font-family: 'Silkscreen', monospace;
+      font-size: 13px;
+      color: var(--bp-muted);
+    }
+
+    .spec-val {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--bp-ink);
+    }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.1" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">ARQUITETURA PS1 (SCPH-1000)</span>
+        </div>
+        <span class="bp-pill">ORÇAMENTO: 2 MB RAM</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">O GARGALO DA <span class="bp-title-accent">MEMÓRIA DE 1994</span></h1>
+    </header>
+
+    <div class="ram-grid">
+      <section class="bp-card pcb-panel" id="pcb-panel">
+        <div class="panel-head">
+          <span class="bp-kicker">PLACA-MÃE SONY PU-7 • HARDWARE REAL</span>
+          <span class="panel-tag">4 × 512 KB EDO DRAM</span>
+        </div>
+        <div class="pcb-viewport">
+          <div class="pcb-center">
+            <div class="pcb-frame">
+              <img src="assets/ps1_motherboard_scph1000.jpg" alt="Placa-mãe Sony PlayStation SCPH-1000 PU-7" />
+
+            <!-- VRAM IC201 / IC202 -->
+            <div class="chip-box" id="box-vram" style="left: 40.2%; top: 52.0%; width: 14.5%; height: 21.0%;"></div>
+            <div class="chip-tag" id="tag-vram" style="left: 22.0%; top: 44.5%;">VRAM 1 MB</div>
+
+            <!-- GPU IC203 -->
+            <div class="chip-box" id="box-gpu" style="left: 55.2%; top: 53.0%; width: 17.8%; height: 18.2%;"></div>
+            <div class="chip-tag" id="tag-gpu" style="left: 46.5%; top: 37.0%;">GPU CXD8514Q</div>
+
+            <!-- CPU IC103 -->
+            <div class="chip-box" id="box-cpu" style="left: 75.5%; top: 52.0%; width: 20.0%; height: 19.5%;"></div>
+            <div class="chip-tag" id="tag-cpu" style="left: 73.5%; top: 44.5%;">CPU R3000A</div>
+
+            <!-- 2MB MAIN RAM IC106..109 -->
+            <div class="chip-box chip-box-ram" id="box-ram" style="left: 71.0%; top: 75.5%; width: 26.2%; height: 20.5%;"></div>
+            <div class="chip-tag chip-tag-ram" id="tag-ram" style="left: 19.0%; top: 82.0%;">RAM PRINCIPAL: 2 MB →</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ledger-col">
+        <div class="bp-card-focus stat-card" id="card-ps1">
+          <div class="stat-top">
+            <span class="stat-label">MEMÓRIA FÍSICA PS1</span>
+            <span class="stat-val stat-val-orange">2 MB</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill bar-ram" id="bar-ram"></div></div>
+          <p class="stat-sub"><strong>Sistema, código GOOL, geometria 3D, som e IA</strong> disputam os mesmos 2.048 KB.</p>
+        </div>
+
+        <div class="bp-card-alert stat-card" id="card-crash">
+          <div class="stat-top">
+            <span class="stat-label" style="color: #f5f7fa;">MUNDO DE CRASH (BRUTO)</span>
+            <span class="stat-val stat-val-red" id="val-crash">0 MB</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill bar-crash" id="bar-crash"></div></div>
+          <p class="stat-sub"><strong>+100 MB de cenário contínuo</strong> não caberiam na RAM inteira nem comprimidos em bloco único.</p>
+        </div>
+
+        <div class="spec-grid" id="specs">
+          <div class="spec-cell">
+            <span class="spec-name">CLOCK CPU MIPS</span>
+            <span class="spec-val">33,8 MHz</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-name">PROPORÇÃO REAL</span>
+            <span class="spec-val" style="color: var(--bp-danger);">~50× MAIOR</span>
+          </div>
+        </div>
+
+        <div class="bp-card budget-card" id="budget-card">
+          <span class="bp-kicker" style="color: var(--bp-orange);">DIVISÃO CRÍTICA DOS 2.048 KB</span>
+          <div class="budget-row"><span>Engine + Kernel BIOS / Libs</span><span class="budget-kb">~384 KB</span></div>
+          <div class="budget-row"><span>Páginas 64 KB em Stream (Crash)</span><span class="budget-kb" style="color: var(--bp-orange);">~896 KB</span></div>
+          <div class="budget-row"><span>Vértices GOOL, Animação e Áudio</span><span class="budget-kb">~768 KB</span></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Desafio da Naughty Dog:</strong> fazer <strong>+100 MB</strong> de fase correr dentro de <strong>2 MB físicos</strong> sem telas de loading.</p>
+      <span class="bp-footer-badge">ARQUIVO • HARDWARE 1994</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#pcb-panel', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.28, ease: 'power3.out' }, 0.0);
+    tl.fromTo(['#box-vram', '#tag-vram', '#box-gpu', '#tag-gpu', '#box-cpu', '#tag-cpu'], { opacity: 0, y: -6 }, { opacity: 1, y: 0, stagger: 0.08, duration: 0.25, ease: 'power3.out' }, 0.12);
+    tl.fromTo(['#box-ram', '#tag-ram'], { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'power3.out' }, 0.45);
+    tl.to('#box-ram', { scale: 1.025, duration: 0.35, yoyo: true, repeat: 2, ease: 'power2.inOut' }, 1.0);
+    tl.fromTo(['#card-ps1', '#card-crash', '#specs', '#budget-card'], { opacity: 0.92, x: 14 }, { opacity: 1, x: 0, stagger: 0.08, duration: 0.3, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#bar-ram', { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: 'power3.out' }, 0.35);
+    tl.fromTo('#bar-crash', { scaleX: 0 }, { scaleX: 1, duration: 0.85, ease: 'power3.out' }, 0.5);
+
+    const mbCounter = { v: 2 };
+    const mbEl = document.getElementById('val-crash');
+    tl.to(mbCounter, {
+      v: 105,
+      duration: 0.85,
+      ease: 'power3.out',
+      onUpdate: () => {
+        const n = Math.round(mbCounter.v);
+        mbEl.textContent = n >= 100 ? '> 100 MB' : `${n} MB`;
+      },
+    }, 0.5);
+
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

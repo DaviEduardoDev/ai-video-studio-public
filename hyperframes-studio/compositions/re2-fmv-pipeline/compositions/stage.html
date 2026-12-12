@@ -1,0 +1,83 @@
+<template>
+  <style>
+    .raw-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; flex-shrink: 0; }
+    .raw-cell { background: var(--bp-surface); border: 2px solid var(--bp-border); padding: 14px 18px; border-radius: 2px; display: flex; flex-direction: column; gap: 4px; }
+    .raw-cell-danger { background: var(--bp-danger-bg); border-color: var(--bp-danger); }
+    .raw-k { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-muted); }
+    .raw-v { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 26px; color: var(--bp-ink); }
+    .pillars-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 16px; }
+    .pil-card { padding: 20px 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .pil-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .pil-num { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 14px; padding: 4px 10px; background: var(--bp-orange); color: var(--bp-bg); border-radius: 2px; }
+    .pil-tag { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-cream); font-weight: 700; }
+    .pil-title { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 21px; color: var(--bp-ink); line-height: 1.2; }
+    .pil-desc { font-size: 17px; line-height: 1.42; color: var(--bp-muted); }
+    .pil-desc strong { color: var(--bp-ink); }
+  </style>
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.6" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">TODD MEYNINK • MISSION: COMPRESSIBLE (GDM 2000)</span>
+        </div>
+        <span class="bp-pill">ZERO HARDWARE DE VÍDEO</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">~4,15 GB DE VÍDEO BRUTO <span class="bp-title-accent">NO CARTUCHO N64</span></h1>
+    </header>
+    <section class="raw-strip" id="raw-strip">
+      <div class="raw-cell"><span class="raw-k">DURAÇÃO TOTAL FMV</span><span class="raw-v">~15 MINUTOS</span></div>
+      <div class="raw-cell"><span class="raw-k">QUADROS ORIGINAIS</span><span class="raw-v">&gt; 27.000 (30 FPS)</span></div>
+      <div class="raw-cell"><span class="raw-k">QUADRO 320×160 • 24-BIT</span><span class="raw-v" style="color: var(--bp-cream);">153.600 B</span></div>
+      <div class="raw-cell raw-cell-danger"><span class="raw-k" style="color: #ff8a80;">VOLUME SEM COMPRESSÃO</span><span class="raw-v" style="color: #ff8a80;">~4,15 GB</span></div>
+    </section>
+    <section class="pillars-grid">
+      <article class="bp-card-focus pil-card" id="p1">
+        <div class="pil-head"><span class="pil-num">01</span><span class="pil-tag">COR &amp; BRILHO</span></div>
+        <h2 class="pil-title">YCbCr + 1/2 LUMINÂNCIA</h2>
+        <p class="pil-desc">Conversão de RGB para <strong>YCbCr</strong> com subamostragem de croma e redução da luminância pela metade.</p>
+      </article>
+      <article class="bp-card pil-card" id="p2">
+        <div class="pil-head"><span class="pil-num">02</span><span class="pil-tag">TAXA ADAPTATIVA</span></div>
+        <h2 class="pil-title">BITRATE VARIÁVEL (VBR)</h2>
+        <p class="pil-desc">Concentra bits em <strong>explosões e movimento rápido</strong>; economiza espaço nas cenas paradas.</p>
+      </article>
+      <article class="bp-card pil-card" id="p3">
+        <div class="pil-head"><span class="pil-num">03</span><span class="pil-tag">TEMPORAL</span></div>
+        <h2 class="pil-title">30 → 15 FPS INTERPOLADO</h2>
+        <p class="pil-desc">Corta metade dos quadros na ROM e aplica <strong>interpolação de movimento</strong> na reprodução.</p>
+      </article>
+      <article class="bp-card pil-card" id="p4">
+        <div class="pil-head"><span class="pil-num">04</span><span class="pil-tag">QUADROS REPETIDOS</span></div>
+        <h2 class="pil-title">FRAME HOLDING</h2>
+        <p class="pil-desc">Segura quadros idênticos na tela em vez de recodificá-los, mantendo <strong>sincronia exata</strong> com a voz.</p>
+      </article>
+      <article class="bp-card pil-card" id="p5">
+        <div class="pil-head"><span class="pil-num">05</span><span class="pil-tag">SILÍCIO RCP</span></div>
+        <h2 class="pil-title">ESCALA EM TEMPO REAL</h2>
+        <p class="pil-desc">Grava resolução menor na ROM e delega ao <strong>Reality Co-Processor (RCP)</strong> ampliar na tela.</p>
+      </article>
+      <article class="bp-card pil-card" id="p6">
+        <div class="pil-head"><span class="pil-num">06</span><span class="pil-tag">CENÁRIOS A / B</span></div>
+        <h2 class="pil-title">REUSO ÚNICO NA ROM</h2>
+        <p class="pil-desc">Trechos compartilhados entre Leon e Claire salvos <strong>1 única vez</strong> + créditos unificados.</p>
+      </article>
+    </section>
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Resultado honesto:</strong> imagem mais escura e suave com bordas pretas — mas 100% dos 15 min mantidos sem telas estáticas.</p>
+      <span class="bp-footer-badge">CODEC PROPRIETÁRIO</span>
+    </footer>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#raw-strip', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo(['#p1', '#p2', '#p3', '#p4', '#p5', '#p6'], { opacity: 0.72, y: 14 }, { opacity: 1, y: 0, stagger: 0.14, duration: 0.3, ease: 'power3.out' }, 0.18);
+    tl.to('#p1', { scale: 1.015, duration: 0.35, yoyo: true, repeat: 1, ease: 'power2.inOut' }, 1.2);
+    tl.to('#p5', { borderColor: '#e86f24', duration: 0.3, yoyo: true, repeat: 1, ease: 'power1.inOut' }, 1.8);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

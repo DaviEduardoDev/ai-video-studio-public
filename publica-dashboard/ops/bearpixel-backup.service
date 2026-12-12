@@ -1,0 +1,13 @@
+[Unit]
+Description=Bear Pixel BR Publica Daily Hot Backup (SQLite + Meta Tokens + Env)
+After=docker.service
+Wants=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/bearpixel-backup.sh
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=6
+StandardOutput=journal
+StandardError=journal

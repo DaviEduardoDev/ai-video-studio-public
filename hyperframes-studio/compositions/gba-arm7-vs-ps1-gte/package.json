@@ -1,0 +1,10 @@
+{
+  "name": "gba-arm7-vs-ps1-gte",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.9.52 preview",
+    "check": "npx --yes hyperframes@0.9.52 check",
+    "render": "npx --yes hyperframes@0.9.52 render"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "bgmTracks": [
+    {
+      "src": "music/gta_sa_ps2/bgm_00_cold_open_loading_theme.mp3",
+      "startFrame": 48,
+      "durationInFrames": 550,
+      "baseVolume": 0.56
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_01_b1_los_santos_night_bass.mp3",
+      "startFrame": 555,
+      "durationInFrames": 3864,
+      "baseVolume": 0.48
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_02_b2_dvd_streaming_pulse.mp3",
+      "startFrame": 4389,
+      "durationInFrames": 3849,
+      "baseVolume": 0.54
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_03_b3_los_santos_horizon_tech.mp3",
+      "startFrame": 8208,
+      "durationInFrames": 3245,
+      "baseVolume": 0.52
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_04_b4_traffic_groove_mystery.mp3",
+      "startFrame": 11423,
+      "durationInFrames": 2656,
+      "baseVolume": 0.46
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_05_b5_orange_haze_synth_warm.mp3",
+      "startFrame": 14049,
+      "durationInFrames": 2561,
+      "baseVolume": 0.47
+    },
+    {
+      "src": "music/gta_sa_ps2/bgm_06_b6_legacy_emotional_synth.mp3",
+      "startFrame": 16580,
+      "durationInFrames": 2153,
+      "baseVolume": 0.49
+    }
+  ],
+  "sfxEvents": [
+    {
+      "src": "sfx/gta_sa_ps2/sfx_ps2_disc_spin_boot.wav",
+      "startFrame": 4,
+      "durationInFrames": 120,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_select.wav",
+      "startFrame": 553,
+      "durationInFrames": 18,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 2204,
+      "durationInFrames": 12,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_retro_document_flip.wav",
+      "startFrame": 3022,
+      "durationInFrames": 18,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_retro_document_flip.wav",
+      "startFrame": 3575,
+      "durationInFrames": 20,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 3611,
+      "durationInFrames": 12,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 3645,
+      "durationInFrames": 12,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 3685,
+      "durationInFrames": 12,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 3716,
+      "durationInFrames": 12,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_select.wav",
+      "startFrame": 3756,
+      "durationInFrames": 18,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_cheat_activated.wav",
+      "startFrame": 4106,
+      "durationInFrames": 32,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 5530,
+      "durationInFrames": 12,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_retro_document_flip.wav",
+      "startFrame": 5790,
+      "durationInFrames": 18,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_cheat_activated.wav",
+      "startFrame": 6173,
+      "durationInFrames": 32,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_data_sector_snap.wav",
+      "startFrame": 6191,
+      "durationInFrames": 18,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 7004,
+      "durationInFrames": 12,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_radio_dial.wav",
+      "startFrame": 7150,
+      "durationInFrames": 26,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_jet_flyby_whoosh.wav",
+      "startFrame": 7761,
+      "durationInFrames": 84,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_retro_document_flip.wav",
+      "startFrame": 8541,
+      "durationInFrames": 18,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_hardware_chip_ping.wav",
+      "startFrame": 8581,
+      "durationInFrames": 18,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_camera_shutter.wav",
+      "startFrame": 9959,
+      "durationInFrames": 20,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 12221,
+      "durationInFrames": 12,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_car_door_lock_alert.wav",
+      "startFrame": 12492,
+      "durationInFrames": 18,
+      "volume": 0.17
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_police_siren_blip.wav",
+      "startFrame": 12857,
+      "durationInFrames": 12,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_door_teleport_chime.wav",
+      "startFrame": 14626,
+      "durationInFrames": 18,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_film_split_whoosh.wav",
+      "startFrame": 15247,
+      "durationInFrames": 20,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_cheat_activated.wav",
+      "startFrame": 16465,
+      "durationInFrames": 32,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_retro_document_flip.wav",
+      "startFrame": 16824,
+      "durationInFrames": 18,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_menu_hover_back.wav",
+      "startFrame": 17530,
+      "durationInFrames": 12,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_memory_card_save_beep.wav",
+      "startFrame": 17965,
+      "durationInFrames": 18,
+      "volume": 0.17
+    },
+    {
+      "src": "sfx/gta_sa_ps2/sfx_gta_sa_respect_stinger.wav",
+      "startFrame": 18077,
+      "durationInFrames": 86,
+      "volume": 0.16
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+<template>
+  <style>
+    .cull-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.24fr 0.76fr;
+      gap: 22px;
+    }
+
+    .fov-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .fov-stage {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .fov-stage svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .stat-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stat-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .stat-big {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 32px;
+    }
+
+    .rule-card {
+      flex: 1;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .rule-item {
+      padding: 12px 14px;
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rk { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-cream); }
+    .rv { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 16px; color: var(--bp-ink); }
+    .sub { font-size: 16px; line-height: 1.38; color: var(--bp-muted); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.2" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">ASTERIX &amp; OBELIX XXL • VD-DEV (2004)</span>
+        </div>
+        <span class="bp-pill">TELA 240 × 160 PX • FRUSTUM CULLING</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">DESCARTE AGRESSIVO: <span class="bp-title-accent">1 MM FORA DA TELA = ZERO</span></h1>
+    </header>
+
+    <div class="cull-grid">
+      <section class="bp-card fov-card" id="left-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="bp-kicker">CÂMERA LIVRE 3D EM VILAREJOS &amp; FLORESTAS (VISTA SUPERIOR)</span>
+          <span class="bp-kicker" style="color:var(--bp-orange);">CONE DE VISÃO DA TELA GBA</span>
+        </div>
+        <div class="fov-stage">
+          <svg viewBox="0 0 1000 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="1000" height="620" fill="#090c11"/>
+
+            <!-- Cone do campo de visao 240x160 -->
+            <polygon id="fov-cone" points="140,310 830,85 830,535" fill="rgba(232,111,36,0.14)" stroke="#e86f24" stroke-width="3"/>
+            <line x1="830" y1="85" x2="830" y2="535" stroke="#cfcb7b" stroke-width="2.5" stroke-dasharray="8 6"/>
+            <text x="645" y="102" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="14" font-weight="700">CAMPO DE VISÃO 240 × 160</text>
+
+            <!-- Camera livre -->
+            <rect x="85" y="282" width="60" height="56" rx="3" fill="#141923" stroke="#e86f24" stroke-width="3"/>
+            <text x="95" y="316" fill="#e86f24" font-family="Silkscreen, monospace" font-size="15" font-weight="700">CAM</text>
+
+            <!-- Objetos DENTRO do cone (Renderizados: +10 Romanos + Vilarejo) -->
+            <g id="in-frustum">
+              <circle cx="430" cy="280" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="510" cy="340" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="560" cy="245" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="620" cy="310" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="675" cy="260" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="685" cy="380" r="22" fill="#e86f24" stroke="#ffffff" stroke-width="2.5"/>
+              <circle cx="745" cy="315" r="22" fill="#cfcb7b" stroke="#0d1117" stroke-width="2.5"/>
+              <text x="415" y="425" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="16" font-weight="700">DENTRO DA TELA: +10 ROMANOS ATIVOS</text>
+            </g>
+
+            <!-- Objetos 1mm FORA das bordas (Cortados imediatamente) -->
+            <g id="out-frustum">
+              <g transform="translate(360,115)">
+                <rect x="-26" y="-26" width="52" height="52" fill="#261416" stroke="#e04f44" stroke-width="2.5" stroke-dasharray="5 3"/>
+                <line x1="-18" y1="-18" x2="18" y2="18" stroke="#e04f44" stroke-width="3"/>
+                <line x1="18" y1="-18" x2="-18" y2="18" stroke="#e04f44" stroke-width="3"/>
+              </g>
+              <g transform="translate(590,92)">
+                <rect x="-26" y="-26" width="52" height="52" fill="#261416" stroke="#e04f44" stroke-width="2.5" stroke-dasharray="5 3"/>
+                <line x1="-18" y1="-18" x2="18" y2="18" stroke="#e04f44" stroke-width="3"/>
+                <line x1="18" y1="-18" x2="-18" y2="18" stroke="#e04f44" stroke-width="3"/>
+              </g>
+              <g transform="translate(460,515)">
+                <rect x="-26" y="-26" width="52" height="52" fill="#261416" stroke="#e04f44" stroke-width="2.5" stroke-dasharray="5 3"/>
+                <line x1="-18" y1="-18" x2="18" y2="18" stroke="#e04f44" stroke-width="3"/>
+                <line x1="18" y1="-18" x2="-18" y2="18" stroke="#e04f44" stroke-width="3"/>
+              </g>
+              <g transform="translate(720,535)">
+                <rect x="-26" y="-26" width="52" height="52" fill="#261416" stroke="#e04f44" stroke-width="2.5" stroke-dasharray="5 3"/>
+                <line x1="-18" y1="-18" x2="18" y2="18" stroke="#e04f44" stroke-width="3"/>
+                <line x1="18" y1="-18" x2="-18" y2="18" stroke="#e04f44" stroke-width="3"/>
+              </g>
+              <rect x="430" y="558" width="420" height="36" rx="2" fill="#261416" stroke="#e04f44" stroke-width="2"/>
+              <text x="448" y="582" fill="#e04f44" font-family="Silkscreen, monospace" font-size="14" font-weight="700">1mm FORA DA BORDA -&gt; IGNORADO (0 CPU)</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="right-col">
+        <div class="bp-card-focus stat-card" id="card-in">
+          <div class="stat-head">
+            <span class="bp-kicker" style="color:var(--bp-cream);">ADVERSÁRIOS NA TELA</span>
+            <span class="stat-big" id="rom-count" style="color:var(--bp-orange);">2</span>
+          </div>
+          <p class="sub">Jogos comuns travavam em <strong>2 ou 3 inimigos</strong>; Asterix GBA mantém <strong>+10 soldados romanos</strong> simultâneos.</p>
+        </div>
+
+        <div class="bp-card-alert stat-card" id="card-out">
+          <div class="stat-head">
+            <span class="bp-kicker" style="color:#ffd5d1;">POLÍGONOS FORA DA TELA</span>
+            <span class="stat-big" style="color:var(--bp-danger);">DESCARTADOS</span>
+          </div>
+          <p class="sub" style="color:#ffd5d1;">Nenhum vértice fora do viewport 240×160 consome RAM ou ciclos.</p>
+        </div>
+
+        <div class="bp-card rule-card" id="rules">
+          <span class="bp-kicker" style="color:var(--bp-cream);">GANHOS DO FRUSTUM CULLING</span>
+          <div class="rule-item"><span class="rk">ORÇAMENTO LIVRE</span><span class="rv">+Animações fluidas</span></div>
+          <div class="rule-item"><span class="rk">CÂMERA</span><span class="rv">100% Livre 3D</span></div>
+          <div class="rule-item"><span class="rk">COMPARAÇÃO</span><span class="rv">PS1 / Sega Saturn</span></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Engenharia cirúrgica da VD-Dev:</strong> só o que os olhos veem dentro dos 240×160 pixels é processado.</p>
+      <span class="bp-footer-badge">ARQUIVO #02 • ASTERIX XXL</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#left-card', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#fov-cone', { opacity: 0.35, scale: 0.94, transformOrigin: '140px 310px' }, { opacity: 1, scale: 1, duration: 0.55, ease: 'power3.out' }, 0.1);
+    tl.fromTo('#in-frustum circle', { scale: 0.4, opacity: 0.2, transformOrigin: 'center center' }, { scale: 1, opacity: 1, stagger: 0.08, duration: 0.3, ease: 'back.out(1.7)' }, 0.35);
+    tl.to('#out-frustum', { opacity: 0.45, duration: 0.4, yoyo: true, repeat: 3, ease: 'power1.inOut' }, 0.85);
+    tl.fromTo(['#card-in', '#card-out', '#rules'], { opacity: 0.9, x: 14 }, { opacity: 1, x: 0, stagger: 0.1, duration: 0.28, ease: 'power3.out' }, 0.05);
+    const rc = { v: 2 };
+    const rcEl = document.getElementById('rom-count');
+    tl.to(rc, {
+      v: 12,
+      duration: 0.9,
+      ease: 'power3.out',
+      onUpdate: () => {
+        const n = Math.round(rc.v);
+        rcEl.textContent = n >= 10 ? `+10 ATIVOS` : `${n} ATIVOS`;
+      }
+    }, 0.35);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

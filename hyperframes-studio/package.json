@@ -1,0 +1,18 @@
+{
+  "name": "hyperframes-studio",
+  "version": "0.1.0",
+  "description": "Subestúdio HyperFrames (HTML/CSS/GSAP/ECharts) para gráficos técnicos animados, intros e overlays do ai-video-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "hyperframes preview",
+    "lint": "hyperframes lint",
+    "render:poc": "node render-scene.mjs compositions/crash-64kb-window ../remotion-studio/public/broll/crash_ps1/hf_diagram_64kb_spooling.mp4",
+    "render:crash-diagrams": "for pair in crash-ps1-ram-map:hf_diagram_ps1_ram_map.mp4 crash-64kb-window:hf_diagram_64kb_spooling.mp4 crash-cd-spiral-track:hf_diagram_cd_spiral_track.mp4 crash-sgi-visibility:hf_diagram_sgi_visibility.mp4 crash-320-vs-512:hf_diagram_320_vs_512.mp4 crash-532-triangles:hf_diagram_532_triangles.mp4 crash-gool-compiler:hf_diagram_gool_compiler.mp4 crash-direct-registers:hf_diagram_direct_registers.mp4; do c=${pair%%:*}; o=${pair#*:}; node render-scene.mjs compositions/$c ../remotion-studio/public/broll/crash_ps1/$o; done",
+    "render:re2-diagrams": "for pair in re2-storage-ratio:hf_diagram_re2_storage_ratio.mp4 re2-disc-dedup:hf_diagram_re2_disc_dedup.mp4 re2-fmv-pipeline:hf_diagram_re2_fmv_pipeline.mp4 re2-musyx-audio:hf_diagram_re2_musyx_audio.mp4 re2-dynamic-res:hf_diagram_re2_dynamic_res.mp4 re2-legacy-extras:hf_diagram_re2_legacy_extras.mp4; do c=${pair%%:*}; o=${pair#*:}; node render-scene.mjs compositions/$c ../remotion-studio/public/broll/re2_n64/$o; done"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "hyperframes": "^0.9.52"
+  }
+}

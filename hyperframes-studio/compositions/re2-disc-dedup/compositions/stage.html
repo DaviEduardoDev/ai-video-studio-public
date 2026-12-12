@@ -1,0 +1,100 @@
+<template>
+  <style>
+    .dedup-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; }
+    .col-stack { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
+    .disc-card { padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .card-title { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 18px; color: var(--bp-cream); }
+    .pill-muted { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 13px; padding: 4px 10px; background: var(--bp-surface-elev); border: 1px solid var(--bp-border); color: var(--bp-muted); border-radius: 2px; }
+    .pill-warn { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 13px; padding: 4px 10px; background: var(--bp-danger-bg); border: 2px solid var(--bp-danger); color: #ff8a80; border-radius: 2px; }
+    .ledger-row { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--bp-border); font-size: 16px; color: var(--bp-muted); }
+    .ledger-row:last-child { border-bottom: none; }
+    .ledger-row strong { color: var(--bp-ink); }
+    .rom-target { padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+    .route-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 4px; }
+    .route-box { background: var(--bp-surface-elev); border: 2px solid var(--bp-border); padding: 12px 14px; border-radius: 2px; display: flex; flex-direction: column; gap: 5px; }
+    .route-box-active { border-color: var(--bp-orange); }
+    .route-k { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-cream); font-weight: 700; }
+    .route-v { font-size: 15px; line-height: 1.35; color: var(--bp-muted); }
+    .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .stat-cell { background: var(--bp-surface-elev); border: 2px solid var(--bp-border); padding: 14px 14px; border-radius: 2px; display: flex; flex-direction: column; gap: 6px; }
+    .stat-val { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 24px; color: var(--bp-orange); }
+    .stat-lbl { font-family: 'Silkscreen', monospace; font-size: 12px; color: var(--bp-muted); line-height: 1.3; }
+  </style>
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.4" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">DESDUPLICAÇÃO &amp; CÓDIGO • ANGEL STUDIOS</span>
+        </div>
+        <span class="bp-pill">ZERO REDUNDÂNCIA</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">2 CDS REPETIDOS VS <span class="bp-title-accent">200 MIL LINHAS EM C</span></h1>
+    </header>
+    <div class="dedup-layout">
+      <section class="col-stack">
+        <div class="bp-card-alert disc-card" id="disc-ps1">
+          <div class="card-top">
+            <span class="card-title" style="color: #ffffff;">PS1 • DISCO 1 (LEON) + DISCO 2 (CLAIRE)</span>
+            <span class="pill-warn">ATIVOS DUPLICADOS</span>
+          </div>
+          <div class="ledger-row"><span>Partida independente por CD</span><strong>Sem troca de disco no meio</strong></div>
+          <div class="ledger-row"><span>Estrutura repetida em ambos</span><strong>Delegacia RPD, inimigos e trilha</strong></div>
+          <div class="ledger-row"><span>Cutscenes compartilhadas</span><strong>Gravadas em dobro nos 2 CDs</strong></div>
+          <div class="ledger-row"><span>Planejamento original Capcom</span><strong>1 CD inicial → estourado para 2</strong></div>
+        </div>
+        <div class="bp-card-focus rom-target" id="rom-box">
+          <div class="card-top">
+            <span class="card-title" style="color: var(--bp-orange);">ROM ÚNICA NO CARTUCHO DE 64 MB</span>
+            <span class="pill-muted" style="color: var(--bp-cream); border-color: var(--bp-cream);">1 CÓPIA POR ATIVO</span>
+          </div>
+          <div class="route-grid">
+            <div class="route-box route-box-active" id="rt-1">
+              <span class="route-k">CENÁRIOS A &amp; B UNIFICADOS</span>
+              <span class="route-v">Cada sala e cena existe 1 única vez na ROM, disparada na ordem da rota.</span>
+            </div>
+            <div class="route-box" id="rt-2">
+              <span class="route-k">CRÉDITOS EM FAIXA ÚNICA</span>
+              <span class="route-v">Sequência final compartilhada e pipeline automático de sprites 2D em lote.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="col-stack">
+        <div class="bp-card disc-card" id="code-box" style="flex: 1;">
+          <div class="card-top">
+            <span class="card-title">ENGENHARIA SOB PRESSÃO • JAMIE BRIANT</span>
+            <span class="pill-muted">12 MESES</span>
+          </div>
+          <div class="stat-strip">
+            <div class="stat-cell" id="st-1"><span class="stat-val">200 MIL</span><span class="stat-lbl">LINHAS EM C ESTILO ASSEMBLY</span></div>
+            <div class="stat-cell" id="st-2"><span class="stat-val" style="color: var(--bp-cream);">JAPONÊS</span><span class="stat-lbl">COMENTÁRIOS DO CÓDIGO PS1</span></div>
+            <div class="stat-cell" id="st-3"><span class="stat-val">SO PRÓPRIO</span><span class="stat-lbl">UNIDADES VETORIAIS LIBERADAS</span></div>
+          </div>
+          <div class="ledger-row"><span>Organização após 1º mês</span><strong>Mesas em semicírculo voltadas para fora</strong></div>
+          <div class="ledger-row"><span>Padronização de equipe</span><strong>Mesmo editor (Visual SlickEdit) e atalhos</strong></div>
+          <div class="ledger-row"><span>Reuso da lógica PS1</span><strong>Rotinas próprias emulando chamadas originais</strong></div>
+          <div class="ledger-row"><span>Memória e performance</span><strong>Evitaram hierarquias pesadas de C++</strong></div>
+        </div>
+      </section>
+    </div>
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Corte imediato de redundâncias:</strong> unir Leon e Claire eliminou cópias duplas antes mesmo de comprimir vídeos e áudio.</p>
+      <span class="bp-footer-badge">LEON + CLAIRE • 1 ROM</span>
+    </footer>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(['#disc-ps1', '#rom-box'], { opacity: 0.9, x: -12 }, { opacity: 1, x: 0, stagger: 0.14, duration: 0.3, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#code-box', { opacity: 0.9, x: 12 }, { opacity: 1, x: 0, duration: 0.3, ease: 'power3.out' }, 0.08);
+    tl.fromTo(['#st-1', '#st-2', '#st-3'], { opacity: 0.75, y: 10 }, { opacity: 1, y: 0, stagger: 0.12, duration: 0.28, ease: 'power3.out' }, 0.25);
+    tl.fromTo(['#rt-1', '#rt-2'], { opacity: 0.75, y: 8 }, { opacity: 1, y: 0, stagger: 0.14, duration: 0.28, ease: 'power3.out' }, 0.45);
+    tl.to('#rom-box', { boxShadow: '6px 6px 0px #000000', duration: 0.4, yoyo: true, repeat: 2, ease: 'power1.inOut' }, 1.1);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

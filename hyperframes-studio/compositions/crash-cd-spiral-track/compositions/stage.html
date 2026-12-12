@@ -1,0 +1,229 @@
+<template>
+  <style>
+    .cd-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 22px;
+    }
+
+    .disc-panel {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 22px;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .disc-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disc-tag {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--bp-bg);
+      background: var(--bp-cream);
+      padding: 5px 12px;
+      border-radius: 2px;
+    }
+
+    .disc-viewport {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .disc-viewport svg {
+      width: 96%;
+      height: 96%;
+      display: block;
+    }
+
+    .cd-ledger {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      min-height: 0;
+    }
+
+    .cd-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cd-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cd-metric-title {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--bp-cream);
+    }
+
+    .cd-metric-val {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 32px;
+      color: var(--bp-ink);
+    }
+
+    .cd-sub {
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--bp-muted);
+    }
+
+    .cd-sub strong { color: var(--bp-ink); }
+
+    .pack-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .pack-cell {
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-orange);
+      border-radius: 2px;
+      padding: 9px 6px;
+      text-align: center;
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--bp-ink);
+    }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="5.9" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">ENGENHARIA DE MÍDIA • CD-ROM 2×</span>
+        </div>
+        <span class="bp-pill">TAXA FIXA: 300 KB/s</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">LEITURA EM <span class="bp-title-accent">ESPIRAL CONTÍNUA</span></h1>
+    </header>
+
+    <div class="cd-grid">
+      <section class="bp-card disc-panel" id="disc-panel">
+        <div class="disc-head">
+          <span class="bp-kicker">RASTREAMENTO FÍSICO NA TRILHA ÓPTICA</span>
+          <span class="disc-tag" id="head-status">TRILHA SEQUENCIAL TRAVADA</span>
+        </div>
+        <div class="disc-viewport">
+          <svg viewBox="0 0 840 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g id="disc-spin">
+              <circle cx="290" cy="290" r="234" fill="#141923" stroke="#2C364A" stroke-width="3" />
+              <circle cx="290" cy="290" r="208" stroke="#2C364A" stroke-width="2" />
+              <circle cx="290" cy="290" r="182" stroke="#CFCB7B" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 6" />
+              <circle cx="290" cy="290" r="156" stroke="#E86F24" stroke-width="5" stroke-opacity="0.72" />
+              <circle cx="290" cy="290" r="130" stroke="#E86F24" stroke-width="4" stroke-dasharray="16 8" />
+              <circle cx="290" cy="290" r="102" stroke="#2C364A" stroke-width="2" />
+              <circle cx="290" cy="290" r="76" stroke="#2C364A" stroke-width="2" />
+              <rect x="284" y="66" width="12" height="24" rx="2" fill="#E86F24" />
+              <rect x="284" y="490" width="12" height="24" rx="2" fill="#CFCB7B" />
+              <circle cx="290" cy="290" r="44" fill="#1A212E" stroke="#9CA7B8" stroke-width="3" />
+              <circle cx="290" cy="290" r="20" fill="#090C11" stroke="#2C364A" stroke-width="2" />
+            </g>
+
+            <!-- Seek salto erro (pulsado brevemente) -->
+            <g id="seek-warn">
+              <path d="M 390 176 L 478 122 L 538 122" stroke="#E04F44" stroke-width="3" stroke-dasharray="6 4" />
+              <rect x="538" y="92" width="276" height="58" rx="2" fill="#261416" stroke="#E04F44" stroke-width="2" />
+              <text x="676" y="127" fill="#F5F7FA" font-family="Silkscreen" font-weight="700" font-size="14" text-anchor="middle">SEEK: 150 ms PERDIDOS</text>
+            </g>
+
+            <!-- Braco servo + leitor laser ativo -->
+            <g id="laser-arm">
+              <line x1="446" y1="290" x2="600" y2="396" stroke="#9CA7B8" stroke-width="10" stroke-linecap="square" />
+              <rect x="422" y="272" width="38" height="36" rx="2" fill="#E86F24" stroke="#090C11" stroke-width="3" />
+              <circle cx="441" cy="290" r="7" fill="#F5F7FA" />
+            </g>
+
+            <!-- Legenda leitura contínua -->
+            <rect x="538" y="424" width="276" height="96" rx="2" fill="#141923" stroke="#E86F24" stroke-width="2" />
+            <text x="558" y="458" fill="#CFCB7B" font-family="Silkscreen" font-weight="700" font-size="15">FLUXO SEQUENCIAL</text>
+            <text x="558" y="496" fill="#E86F24" font-family="Silkscreen" font-weight="700" font-size="24" id="kb-readout">300 KB/s</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="cd-ledger">
+        <div class="bp-card-alert cd-card" id="cd-err">
+          <div class="cd-row">
+            <span class="cd-metric-title" style="color: #f5f7fa;">DISCO FRAGMENTADO</span>
+            <span class="cd-metric-val" style="color: var(--bp-danger);">~150 ms</span>
+          </div>
+          <p class="cd-sub">Mover o canhão óptico entre arquivos espalhados trava a <strong>leitura contínua</strong> e congela a tela.</p>
+        </div>
+
+        <div class="bp-card-focus cd-card" id="cd-sol">
+          <div class="cd-row">
+            <span class="cd-metric-title">ARQUIVO ÚNICO EM ESPIRAL</span>
+            <span class="cd-metric-val" style="color: var(--bp-orange);">18 MB</span>
+          </div>
+          <p class="cd-sub"><strong>Páginas de 64 KB</strong> pré-intercaladas na ordem exata do corredor da fase:</p>
+          <div class="pack-strip">
+            <div class="pack-cell">GEO 3D</div>
+            <div class="pack-cell">TEXTURA</div>
+            <div class="pack-cell">SOM ADPCM</div>
+            <div class="pack-cell">GOOL IA</div>
+          </div>
+        </div>
+
+        <div class="bp-card cd-card" style="margin-top: auto;" id="cd-stat">
+          <div class="cd-row">
+            <span class="cd-metric-title">SALTO DE CABEÇOTE</span>
+            <span class="cd-metric-val" style="color: var(--bp-cream);">0 SEEK</span>
+          </div>
+          <p class="cd-sub">O laser lê sem recuar enquanto o jogador avança — mantendo streaming a <strong>64 KB por tick</strong>.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Segredo físico no CD:</strong> a mesma fase era duplicada na espiral para evitar atrasos mecânicos no drive.</p>
+      <span class="bp-footer-badge">ARQUIVO • CD-ROM STREAMING</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#disc-spin', { rotation: 0, svgOrigin: '290 290' }, { rotation: 1080, duration: 5.8, ease: 'none', svgOrigin: '290 290' }, 0.0);
+    tl.fromTo('#seek-warn', { opacity: 0.9 }, { opacity: 0.28, duration: 0.5, ease: 'power2.out' }, 1.0);
+    tl.fromTo('#laser-arm', { x: -32 }, { x: 0, duration: 1.0, ease: 'power3.out' }, 0.45);
+    tl.to('#laser-arm', { x: -16, duration: 3.4, ease: 'none' }, 1.6);
+    tl.fromTo('#cd-err', { opacity: 0.92, x: 14 }, { opacity: 1, x: 0, duration: 0.35, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#cd-sol', { opacity: 0.92, x: 14 }, { opacity: 1, x: 0, duration: 0.4, ease: 'power3.out' }, 0.2);
+    tl.fromTo('.pack-cell', { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.1, duration: 0.3, ease: 'power3.out' }, 0.55);
+    tl.fromTo('#cd-stat', { opacity: 0.92, x: 14 }, { opacity: 1, x: 0, duration: 0.4, ease: 'power3.out' }, 0.4);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

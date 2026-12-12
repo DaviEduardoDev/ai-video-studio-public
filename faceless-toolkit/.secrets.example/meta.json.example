@@ -1,0 +1,20 @@
+{
+  "app_id": "SEU_META_APP_ID",
+  "app_secret": "SEU_META_APP_SECRET",
+  "graph_api_version": "v21.0",
+  "user_id": "",
+  "user_access_token": "",
+  "user_token_expires_at": "",
+  "fb_page_id": "",
+  "fb_page_name": "",
+  "fb_page_access_token": "",
+  "ig_user_id": "",
+  "ig_username": "seu_instagram",
+  "threads_app_id": "SEU_THREADS_APP_ID",
+  "threads_app_secret": "SEU_THREADS_APP_SECRET",
+  "threads_user_id": "",
+  "threads_access_token": "",
+  "saved_at": "",
+  "threads_username": "seu_threads",
+  "threads_token_expires_at": ""
+}

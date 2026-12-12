@@ -1,0 +1,238 @@
+<template>
+  <style>
+    .iw-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 22px;
+    }
+
+    .bus-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .bus-stage {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bus-stage svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .asm-card {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .asm-block {
+      background: #090c11;
+      border: 2px solid var(--bp-border);
+      border-left: 4px solid var(--bp-cream);
+      padding: 12px 14px;
+      border-radius: 2px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      line-height: 1.48;
+      color: var(--bp-ink);
+    }
+
+    .metric-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .metric-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .fps-big {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 38px;
+      color: var(--bp-orange);
+    }
+
+    .bar-track {
+      height: 16px;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      transform-origin: left center;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .spec-item {
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      padding: 12px 14px;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .spec-k { font-family: 'Silkscreen', monospace; font-size: 12px; color: var(--bp-muted); }
+    .spec-v { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 18px; color: var(--bp-ink); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.2" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">V-RALLY 3 • FERNANDO VELEZ &amp; GUILLAUME DUBAIL (VD-DEV)</span>
+        </div>
+        <span class="bp-pill">ARM ASSEMBLY • 0 WAIT-STATES</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">MOTOR CRÍTICO DENTRO DA <span class="bp-title-accent">IWRAM DE 32 KB</span></h1>
+    </header>
+
+    <div class="iw-grid">
+      <section class="bp-card bus-card" id="left-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="bp-kicker">ROTEAMENTO DE MEMÓRIA NO SILÍCIO ARM7TDMI</span>
+          <span class="bp-kicker" style="color:var(--bp-orange);">BARRAMENTO 32-BIT INTERNO</span>
+        </div>
+        <div class="bus-stage">
+          <svg viewBox="0 0 1000 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="1000" height="620" fill="#090c11"/>
+
+            <!-- Foto do chip ARM real com overlay esquematico -->
+            <image href="assets/gba_arm7_chip_closeup.jpg" x="30" y="30" width="940" height="560" preserveAspectRatio="xMidYMid slice" opacity="0.22"/>
+            <rect x="30" y="30" width="940" height="560" fill="rgba(9,12,17,0.72)" stroke="#2c364a" stroke-width="2"/>
+
+            <!-- LENTO: Cartucho ROM & EWRAM -->
+            <g id="slow-bus">
+              <rect x="70" y="88" width="330" height="125" rx="3" fill="#1a212e" stroke="#ff8a80" stroke-width="2.5"/>
+              <text x="90" y="124" fill="#ff8a80" font-family="Silkscreen, monospace" font-size="16" font-weight="700">ROM CARTUCHO / EWRAM</text>
+              <text x="90" y="154" fill="#9ca7b8" font-family="Inter, sans-serif" font-size="16">Barramento 16-bit externo</text>
+              <text x="90" y="182" fill="#ffd5d1" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">GARGALO: 3 a 8 ciclos de espera</text>
+              <line x1="400" y1="150" x2="545" y2="270" stroke="#ff8a80" stroke-width="3" stroke-dasharray="8 8"/>
+              <text x="435" y="180" fill="#ff8a80" font-family="Silkscreen, monospace" font-size="13">ATRASO</text>
+            </g>
+
+            <!-- BLOCO INTERNO: CPU ARM7 + 32 KB IWRAM -->
+            <g id="chip-die">
+              <rect x="495" y="110" width="445" height="420" rx="4" fill="#141923" stroke="#cfcb7b" stroke-width="3"/>
+              <text x="520" y="148" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="17" font-weight="700">DENTRO DO CHIP CPU AGB-A</text>
+
+              <!-- 32 KB IWRAM Box -->
+              <rect id="iwram-box" x="525" y="185" width="385" height="135" rx="3" fill="rgba(232,111,36,0.22)" stroke="#e86f24" stroke-width="3"/>
+              <text x="548" y="222" fill="#e86f24" font-family="Silkscreen, monospace" font-size="19" font-weight="700">IWRAM INTERNA: 32 KB</text>
+              <text x="548" y="254" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="16">Código Assembly crítico no boot</text>
+              <text x="548" y="286" fill="#cfcb7b" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">BUS 32-BIT • 0 WAIT-STATES</text>
+
+              <!-- Pipeline Direct -->
+              <path id="fast-path" d="M 718 320 L 718 388" stroke="#e86f24" stroke-width="7"/>
+              <polygon points="704,378 732,378 718,398" fill="#e86f24"/>
+              <rect x="525" y="400" width="385" height="98" rx="3" fill="#1a212e" stroke="#cfcb7b" stroke-width="2.5"/>
+              <text x="548" y="438" fill="#ffffff" font-family="Silkscreen, monospace" font-size="18" font-weight="700">NÚCLEO ARM7 @ 16,78 MHz</text>
+              <text x="548" y="470" fill="#cfcb7b" font-family="JetBrains Mono, monospace" font-size="15">1 instrução por ciclo sem pausas (V-Rally 3D)</text>
+            </g>
+
+            <!-- Pacote animado -->
+            <g id="packet-fast">
+              <rect x="65" y="365" width="335" height="130" rx="3" fill="#141923" stroke="#e86f24" stroke-width="2.5"/>
+              <text x="85" y="402" fill="#e86f24" font-family="Silkscreen, monospace" font-size="16" font-weight="700">CARGA BOOT -&gt; IWRAM</text>
+              <text x="85" y="434" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="16">• Malha da pista 3D</text>
+              <text x="85" y="460" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="16">• Partículas poeira + painel interno</text>
+              <path d="M 400 430 L 520 430" stroke="#e86f24" stroke-width="4" stroke-dasharray="10 6"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="right-col">
+        <div class="bp-card asm-card" id="asm-card">
+          <span class="bp-kicker" style="color:var(--bp-cream);">LINGUAGEM ASSEMBLY ARM PURO</span>
+          <div class="asm-block">
+            MOV  r0, #IWRAM_BASE  ; 0x03000000<br/>
+            LDMIA r1!, {r2-r9}    ; 8 regs / rajada<br/>
+            MLA  r4, r2, r3, r4   ; polígono 32-bit
+          </div>
+          <p style="font-size:15px;color:var(--bp-muted);line-height:1.38;">Sem compilador C desperdiçando ciclos: cada instrução escrita à mão para rodar no limite do silício.</p>
+        </div>
+
+        <div class="bp-card-focus metric-card" id="fps-card">
+          <div class="metric-top">
+            <span class="bp-kicker" style="color:var(--bp-cream);">DESEMPENHO REAL V-RALLY 3</span>
+            <span class="fps-big" id="vr-fps">12 FPS</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" id="vr-bar" style="width:100%;background:var(--bp-orange);"></div></div>
+          <p style="font-size:15px;color:var(--bp-muted);">Estabilidade constante mesmo com cockpit e limpador de para-brisa em movimento.</p>
+        </div>
+
+        <div class="spec-grid" id="specs">
+          <div class="spec-item"><span class="spec-k">TAMANHO IWRAM</span><span class="spec-v" style="color:var(--bp-cream);">32 KB EXATOS</span></div>
+          <div class="spec-item"><span class="spec-k">EQUIPE DIJON</span><span class="spec-v" style="color:var(--bp-orange);">2 PESSOAS</span></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>V-Rally 3 (2002):</strong> trocou o Modo 7 plano por subidas íngremes e curvas 3D rodando a 30 FPS cravados.</p>
+      <span class="bp-footer-badge">ARQUIVO #03 • V-RALLY 3</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#left-card', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#slow-bus', { opacity: 0.35, x: -10 }, { opacity: 1, x: 0, duration: 0.35, ease: 'power2.out' }, 0.15);
+    tl.fromTo('#chip-die', { opacity: 0.85, scale: 0.98 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'power3.out' }, 0.25);
+    tl.fromTo('#packet-fast', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 0.45);
+    tl.to('#iwram-box', { scale: 1.02, duration: 0.35, yoyo: true, repeat: 3, ease: 'power2.inOut', transformOrigin: 'center center' }, 0.9);
+    tl.fromTo(['#asm-card', '#fps-card', '#specs'], { opacity: 0.9, x: 14 }, { opacity: 1, x: 0, stagger: 0.1, duration: 0.28, ease: 'power3.out' }, 0.05);
+    tl.fromTo('#vr-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: 'power3.out' }, 0.4);
+    const fpsV = { v: 12 };
+    const fpsE = document.getElementById('vr-fps');
+    tl.to(fpsV, {
+      v: 30,
+      duration: 0.8,
+      ease: 'power3.out',
+      onUpdate: () => { fpsE.textContent = `${Math.round(fpsV.v)} FPS`; }
+    }, 0.4);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

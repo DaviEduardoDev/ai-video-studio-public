@@ -1,0 +1,36 @@
+/* Bear Pixel — Tokens e utilitarios compartilhados para HyperFrames Studio */
+:root {
+  --bp-bg-void: #090c11;
+  --bp-bg: #0d1117;
+  --bp-surface: #141923;
+  --bp-surface-elev: #1a212e;
+  --bp-surface-hi: #222b3b;
+  --bp-border: #2c364a;
+  --bp-hairline: rgba(245, 247, 250, 0.11);
+
+  --bp-ink: #f5f7fa;
+  --bp-muted: #9ca7b8;
+
+  --bp-orange: #e86f24;
+  --bp-orange-cap: #df7126;
+  --bp-orange-tan: #bd8966;
+  --bp-cream: #cfcb7b;
+  --bp-cream-sub: #dfd782;
+
+  --bp-danger: #e04f44;
+  --bp-danger-bg: #261416;
+
+  --bp-shadow-hard: 4px 4px 0px #000000;
+  --bp-radius-hardware: 2px;
+}
+
+/* Padrao xadrez 2-tons exato do bone do mascote Bear Pixel (pixelated) */
+.bp-checker-bar {
+  height: 8px;
+  background-image: repeating-conic-gradient(
+    var(--bp-orange-cap) 0% 25%,
+    var(--bp-orange-tan) 0% 50%
+  );
+  background-size: 8px 8px;
+  image-rendering: pixelated;
+}

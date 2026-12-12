@@ -1,0 +1,63 @@
+.aider*
+!.aiderignore
+
+# Variáveis de ambiente e chaves de API
+.env
+.env.*
+!.env.example
+**/.env
+!**/.env.example
+client_secret*.json
+youtube_token*.json
+faceless-toolkit/.secrets/
+integrations-api/data/
+publica-dashboard/data/
+**/youtube_credentials/
+
+# Sistema e caches gerais
+.DS_Store
+Thumbs.db
+**/__pycache__/
+*.pyc
+*.pyo
+*.tsbuildinfo
+
+# Ambientes e dependências locais (recriados via ./setup.sh)
+**/node_modules/
+**/.venv/
+**/.hyperframes/
+manim-studio/.conda-env/
+.remotion/
+
+# Builds, renders finais, stills e vídeos gerados localmente
+remotion-studio/build
+remotion-studio/out/
+remotion-studio/audit_stills/
+remotion-studio/*.png
+manim-studio/media/
+hyperframes-studio/renders/
+
+# Mídias temporárias e artefatos por episódio (preserva placeholders e assets reutilizáveis)
+remotion-studio/public/broll/*
+!remotion-studio/public/broll/.gitkeep
+remotion-studio/public/music/
+remotion-studio/public/shorts/
+remotion-studio/public/*voiceover*
+remotion-studio/public/voiceover*
+remotion-studio/public/voice_chapters*.json
+remotion-studio/public/broll-timeline.json
+bear-pixel-br/plates/
+
+# Gravações brutas e intermediários gerados no toolkit (mantém assets/arnndn/ e sh.rnnn)
+faceless-toolkit/recordings/
+faceless-toolkit/assets/*.mp3
+faceless-toolkit/assets/*.wav
+faceless-toolkit/assets/*.srt
+faceless-toolkit/assets/*.json
+
+# Artefatos locais do rea-video e referências extraídas para o Remotion
+rea-video/out/
+rea-video/.cache/
+rea-video/*.egg-info/
+remotion-studio/public/reference/
+.opencode/skills/rea-video

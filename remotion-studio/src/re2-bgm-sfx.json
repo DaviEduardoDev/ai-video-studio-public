@@ -1,0 +1,156 @@
+{
+  "bgmTracks": [
+    {
+      "src": "music/re2_n64/bgm_01_b1_raccoon_lab_dark_synth.mp3",
+      "startFrame": 0,
+      "durationInFrames": 4465,
+      "baseVolume": 0.56
+    },
+    {
+      "src": "music/re2_n64/bgm_02_b2_data_dedup_pulse.mp3",
+      "startFrame": 4435,
+      "durationInFrames": 2819,
+      "baseVolume": 0.55
+    },
+    {
+      "src": "music/re2_n64/bgm_03_b3_fmv_tension_escalation.mp3",
+      "startFrame": 7224,
+      "durationInFrames": 3459,
+      "baseVolume": 0.52
+    },
+    {
+      "src": "music/re2_n64/bgm_04_b4_somber_echo_suspense.mp3",
+      "startFrame": 10653,
+      "durationInFrames": 2469,
+      "baseVolume": 0.5
+    },
+    {
+      "src": "music/re2_n64/bgm_05_b5_expansion_pak_tech_drive.mp3",
+      "startFrame": 13092,
+      "durationInFrames": 3627,
+      "baseVolume": 0.5
+    },
+    {
+      "src": "music/re2_n64/bgm_06_b6_legacy_contemplative_outro.mp3",
+      "startFrame": 16689,
+      "durationInFrames": 2211,
+      "baseVolume": 0.55
+    }
+  ],
+  "sfxEvents": [
+    {
+      "src": "sfx/re2_n64/sfx_re2_title_announce.wav",
+      "startFrame": 4,
+      "durationInFrames": 110,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/re2_n64/sfx_ps1_boot_startup.wav",
+      "startFrame": 1167,
+      "durationInFrames": 180,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/re2_n64/sfx_n64_cartridge_insert.wav",
+      "startFrame": 2103,
+      "durationInFrames": 64,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_inventory_close.wav",
+      "startFrame": 2805,
+      "durationInFrames": 15,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/image_pop.wav",
+      "startFrame": 2805,
+      "durationInFrames": 30,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/image_pop.wav",
+      "startFrame": 5078,
+      "durationInFrames": 30,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_self_destruct_alert.wav",
+      "startFrame": 5487,
+      "durationInFrames": 75,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_compression_scan.wav",
+      "startFrame": 5614,
+      "durationInFrames": 24,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_compression_scan.wav",
+      "startFrame": 8823,
+      "durationInFrames": 24,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/image_pop.wav",
+      "startFrame": 10981,
+      "durationInFrames": 30,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_menu_cursor_select.wav",
+      "startFrame": 11463,
+      "durationInFrames": 20,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/re2_n64/sfx_n64_expansion_pak_snap.wav",
+      "startFrame": 14384,
+      "durationInFrames": 20,
+      "volume": 0.2
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_zombie_groan.wav",
+      "startFrame": 15084,
+      "durationInFrames": 54,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_door_creak_open.wav",
+      "startFrame": 15187,
+      "durationInFrames": 75,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_page_turn_ex_file.wav",
+      "startFrame": 16167,
+      "durationInFrames": 32,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_menu_cursor_select.wav",
+      "startFrame": 16666,
+      "durationInFrames": 20,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/image_pop.wav",
+      "startFrame": 16820,
+      "durationInFrames": 30,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/re2_n64/sfx_re2_typewriter_hit.wav",
+      "startFrame": 18195,
+      "durationInFrames": 20,
+      "volume": 0.19
+    },
+    {
+      "src": "sfx/image_pop.wav",
+      "startFrame": 18701,
+      "durationInFrames": 30,
+      "volume": 0.14
+    }
+  ]
+}

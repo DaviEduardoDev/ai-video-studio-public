@@ -1,0 +1,300 @@
+{
+  "bgmTracks": [
+    {
+      "src": "music/gta5_ps3/bgm_00_cold_open_gta5_loading.mp3",
+      "startFrame": 12,
+      "durationInFrames": 690,
+      "baseVolume": 0.42
+    },
+    {
+      "src": "music/gta5_ps3/bgm_01_b1_vinewood_pulse_night.mp3",
+      "startFrame": 695,
+      "durationInFrames": 2833,
+      "baseVolume": 0.38
+    },
+    {
+      "src": "music/gta5_ps3/bgm_02_b2_streaming_data_drive.mp3",
+      "startFrame": 3498,
+      "durationInFrames": 3991,
+      "baseVolume": 0.36
+    },
+    {
+      "src": "music/gta5_ps3/bgm_03_b3_aerial_horizon_glide.mp3",
+      "startFrame": 7459,
+      "durationInFrames": 3088,
+      "baseVolume": 0.36
+    },
+    {
+      "src": "music/gta5_ps3/bgm_04_b4_neon_reflections_groove.mp3",
+      "startFrame": 10517,
+      "durationInFrames": 3377,
+      "baseVolume": 0.36
+    },
+    {
+      "src": "music/gta5_ps3/bgm_05_b5_traffic_battle_tech.mp3",
+      "startFrame": 13864,
+      "durationInFrames": 3332,
+      "baseVolume": 0.36
+    },
+    {
+      "src": "music/gta5_ps3/bgm_06_b6_legacy_sunset_outro.mp3",
+      "startFrame": 17166,
+      "durationInFrames": 2476,
+      "baseVolume": 0.38
+    }
+  ],
+  "sfxEvents": [
+    {
+      "src": "sfx/gta5_ps3/sfx_ps3_beep_poweron.wav",
+      "startFrame": 4,
+      "durationInFrames": 28,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 200,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 300,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 429,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_alert_disc_warning.wav",
+      "startFrame": 777,
+      "durationInFrames": 13,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 1184,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 1354,
+      "durationInFrames": 13,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 2369,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 2465,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 3155,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 3797,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 3952,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_data_sector_snap.wav",
+      "startFrame": 4327,
+      "durationInFrames": 21,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 4579,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 5421,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 5870,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_glitch_popin_buzz.wav",
+      "startFrame": 5995,
+      "durationInFrames": 11,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 6294,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 6835,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 7110,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 7949,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 8259,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_camera_punchin_click.wav",
+      "startFrame": 8611,
+      "durationInFrames": 15,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 8800,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 8900,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_jet_flyby_whoosh.wav",
+      "startFrame": 9240,
+      "durationInFrames": 80,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 9672,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_satellite_zoom_pulse.wav",
+      "startFrame": 10112,
+      "durationInFrames": 48,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 11069,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 11405,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 11510,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 11671,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 12397,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 12501,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 12736,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_camera_punchin_click.wav",
+      "startFrame": 12985,
+      "durationInFrames": 15,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+      "startFrame": 13204,
+      "durationInFrames": 13,
+      "volume": 0.1
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_retro_document_flip.wav",
+      "startFrame": 13446,
+      "durationInFrames": 16,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_explosion_heavy_bass.wav",
+      "startFrame": 15462,
+      "durationInFrames": 40,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_film_split_whoosh.wav",
+      "startFrame": 15688,
+      "durationInFrames": 16,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_memory_card_save_beep.wav",
+      "startFrame": 18972,
+      "durationInFrames": 12,
+      "volume": 0.17
+    },
+    {
+      "src": "sfx/gta5_ps3/sfx_gta5_mission_passed.wav",
+      "startFrame": 18997,
+      "durationInFrames": 90,
+      "volume": 0.15
+    }
+  ]
+}

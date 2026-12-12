@@ -1,0 +1,185 @@
+<template>
+  <style>
+    .wc-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .panel {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .svg-box {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .svg-box svg { width: 100%; height: 100%; display: block; }
+
+    .lut-grid {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lut-table {
+      background: #090c11;
+      border: 2px solid var(--bp-orange);
+      border-radius: 2px;
+      padding: 14px 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      line-height: 1.52;
+      color: var(--bp-cream);
+    }
+
+    .cmp-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .cmp-cell {
+      padding: 14px 16px;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .cell-dead { background: var(--bp-danger-bg); border: 2px solid var(--bp-danger); }
+    .cell-fast { background: var(--bp-surface-elev); border: 2px solid var(--bp-orange); }
+
+    .cell-k { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-muted); }
+    .cell-v { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 20px; }
+    .sub { font-size: 16px; line-height: 1.38; color: var(--bp-muted); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.4" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">WING COMMANDER PROPHECY • ENGINE BLUE ROSES (RAYLIGHT)</span>
+        </div>
+        <span class="bp-pill">GOURAUD SHADING + ROM LUT</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">ILUMINAÇÃO <span class="bp-title-accent">GOURAUD</span> + TABELAS SEN/COS</h1>
+    </header>
+
+    <div class="wc-grid">
+      <section class="bp-card panel" id="left-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="bp-kicker">SUPERFÍCIES CURVAS E METÁLICAS NAS NAVES 3D</span>
+          <span class="bp-kicker" style="color:var(--bp-orange);">SEM FPU DE PONTO FLUTUANTE</span>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 860 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gouraudWing" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f5f7fa"/>
+                <stop offset="45%" stop-color="#6a85a8"/>
+                <stop offset="100%" stop-color="#141c28"/>
+              </linearGradient>
+              <linearGradient id="gouraudNose" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#e86f24"/>
+                <stop offset="50%" stop-color="#cfcb7b"/>
+                <stop offset="100%" stop-color="#1c2536"/>
+              </linearGradient>
+            </defs>
+            <rect width="860" height="540" fill="#090c11"/>
+
+            <!-- LADO ESQUERDO: FLAT FACETADO -->
+            <g id="flat-hull">
+              <text x="48" y="54" fill="#9ca7b8" font-family="Silkscreen, monospace" font-size="16" font-weight="700">1. FLAT SHADING (FACETADO)</text>
+              <polygon points="90,260 220,165 360,260" fill="#3b4d66" stroke="#9ca7b8" stroke-width="2"/>
+              <polygon points="90,260 220,355 360,260" fill="#1e2736" stroke="#9ca7b8" stroke-width="2"/>
+              <polygon points="220,165 360,260 220,260" fill="#526785" stroke="#9ca7b8" stroke-width="1.5"/>
+              <text x="64" y="425" fill="#9ca7b8" font-family="Inter, sans-serif" font-size="16">Cor sólida por triângulo:</text>
+              <text x="64" y="452" fill="#e04f44" font-family="Silkscreen, monospace" font-size="14">BORDAS DURAS &amp; PLANAS</text>
+            </g>
+
+            <!-- SETA CONVERSAO -->
+            <g id="arrow-conv">
+              <line x1="395" y1="260" x2="455" y2="260" stroke="#e86f24" stroke-width="4"/>
+              <polygon points="450,248 474,260 450,272" fill="#e86f24"/>
+            </g>
+
+            <!-- LADO DIREITO: GOURAUD SHADING SUAVE -->
+            <g id="gouraud-hull">
+              <text x="488" y="54" fill="#e86f24" font-family="Silkscreen, monospace" font-size="14" font-weight="700">2. GOURAUD SHADING (GBA)</text>
+              <polygon points="495,260 645,155 795,260" fill="url(#gouraudWing)" stroke="#cfcb7b" stroke-width="2"/>
+              <polygon points="495,260 645,365 795,260" fill="url(#gouraudWing)" stroke="#cfcb7b" stroke-width="2"/>
+              <polygon points="550,260 660,212 775,260 660,308" fill="url(#gouraudNose)" stroke="#ffffff" stroke-width="2"/>
+              <!-- Vetores de iluminacao nos vertices -->
+              <circle cx="495" cy="260" r="6" fill="#cfcb7b"/>
+              <circle cx="645" cy="155" r="6" fill="#ffffff"/>
+              <circle cx="795" cy="260" r="6" fill="#e86f24"/>
+              <text x="488" y="425" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="15">Gradiente entre vértices:</text>
+              <text x="488" y="452" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="13">METAL CURVO E LUZ SUAVE</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="bp-card panel" id="right-card">
+        <span class="bp-kicker" style="color:var(--bp-cream);">BYPASS DA FALTA DE PONTO FLUTUANTE (FPU)</span>
+        <div class="lut-grid">
+          <div class="cmp-row">
+            <div class="cmp-cell cell-dead" id="cell-float">
+              <span class="cell-k">EM TEMPO REAL (SIN/COS)</span>
+              <span class="cell-v" style="color:var(--bp-danger);">TRAVA CPU</span>
+            </div>
+            <div class="cmp-cell cell-fast" id="cell-lut">
+              <span class="cell-k">TABELA ESTÁTICA NA ROM</span>
+              <span class="cell-v" style="color:var(--bp-orange);">LEITURA O(1)</span>
+            </div>
+          </div>
+
+          <div class="lut-table" id="lut-code">
+            // Pré-calculado antes do lançamento<br/>
+            const int16 SIN_LUT[360] = { 0, 4, 9, ... 256 };<br/>
+            const int16 COS_LUT[360] = { 256, 255, ... 0 };<br/>
+            <span style="color:#9ca7b8;">// Rotação de naves + lasers sem contas decimais!</span>
+          </div>
+
+          <p class="sub">Em vez de calcular matrizes complexas no meio da batalha espacial, a engine <strong>Blue Roses</strong> consultava milhares de valores trigonométricos prontos direto no cartucho.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Sem chip acelerador no cartucho:</strong> engenheiros da Nintendo chegaram a duvidar que rodava num GBA comum.</p>
+      <span class="bp-footer-badge">ARQUIVO #01 • WING COMMANDER (2003)</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(['#left-card', '#right-card'], { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, stagger: 0.1, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#flat-hull', { opacity: 0.4, x: -10 }, { opacity: 1, x: 0, duration: 0.4, ease: 'power2.out' }, 0.15);
+    tl.fromTo('#arrow-conv', { opacity: 0, x: -8 }, { opacity: 1, x: 0, duration: 0.3, ease: 'power2.out' }, 0.5);
+    tl.fromTo('#gouraud-hull', { opacity: 0, scale: 0.94, transformOrigin: 'center center' }, { opacity: 1, scale: 1, duration: 0.55, ease: 'power3.out' }, 0.65);
+    tl.to('#gouraud-hull circle', { scale: 1.35, duration: 0.35, yoyo: true, repeat: 3, stagger: 0.1, transformOrigin: 'center center' }, 1.25);
+    tl.fromTo(['#cell-float', '#cell-lut', '#lut-code'], { opacity: 0.35, y: 10 }, { opacity: 1, y: 0, stagger: 0.18, duration: 0.35, ease: 'power3.out' }, 0.25);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

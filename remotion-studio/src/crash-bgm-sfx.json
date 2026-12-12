@@ -1,0 +1,168 @@
+{
+  "bgmTracks": [
+    {
+      "src": "music/crash_ps1/bgm_01_b1_investigative_dark_synth.mp3",
+      "startFrame": 0,
+      "durationInFrames": 3357,
+      "baseVolume": 0.495
+    },
+    {
+      "src": "music/crash_ps1/bgm_02_b2_tech_data_stream_pulse.mp3",
+      "startFrame": 3321,
+      "durationInFrames": 4519,
+      "baseVolume": 0.502
+    },
+    {
+      "src": "music/crash_ps1/bgm_03_b3_sgi_lab_minimal_beat.mp3",
+      "startFrame": 7804,
+      "durationInFrames": 2522,
+      "baseVolume": 0.541
+    },
+    {
+      "src": "music/crash_ps1/bgm_04_b4_vibrant_retro_pixel_groove.mp3",
+      "startFrame": 10290,
+      "durationInFrames": 3346,
+      "baseVolume": 0.491
+    },
+    {
+      "src": "music/crash_ps1/bgm_05_b5_tense_studio_investigation.mp3",
+      "startFrame": 13600,
+      "durationInFrames": 2831,
+      "baseVolume": 0.479
+    },
+    {
+      "src": "music/crash_ps1/bgm_06_b6_retro_contemplative_finale.mp3",
+      "startFrame": 16395,
+      "durationInFrames": 2002,
+      "baseVolume": 0.568
+    }
+  ],
+  "sfxEvents": [
+    {
+      "src": "sfx/crash_ps1/sfx_ps1_boot_startup.wav",
+      "startFrame": 2,
+      "durationInFrames": 180,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 1054,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 3321,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 7804,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 10290,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 13600,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/rank_transition.wav",
+      "startFrame": 16395,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_ps1_lid_latch_snap.wav",
+      "startFrame": 3555,
+      "durationInFrames": 30,
+      "volume": 0.18
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_cdrom_disc_spinup_seek.wav",
+      "startFrame": 3766,
+      "durationInFrames": 160,
+      "volume": 0.12
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_cdrom_disc_spinup_seek.wav",
+      "startFrame": 3936,
+      "durationInFrames": 160,
+      "volume": 0.12
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_wumpa_collect.wav",
+      "startFrame": 4786,
+      "durationInFrames": 40,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_crystal_collect.wav",
+      "startFrame": 6058,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_sgi_occlusion_scan.wav",
+      "startFrame": 9392,
+      "durationInFrames": 30,
+      "volume": 0.16
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_extra_life.wav",
+      "startFrame": 11896,
+      "durationInFrames": 70,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_bounce_crate.wav",
+      "startFrame": 12416,
+      "durationInFrames": 30,
+      "volume": 0.14
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_spin_attack.wav",
+      "startFrame": 13417,
+      "durationInFrames": 30,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_crate_smash.wav",
+      "startFrame": 13900,
+      "durationInFrames": 30,
+      "volume": 0.15
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_tnt_countdown_boom.wav",
+      "startFrame": 14020,
+      "durationInFrames": 120,
+      "volume": 0.11
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_aku_aku_mask.wav",
+      "startFrame": 14403,
+      "durationInFrames": 60,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/tech_hud_beep.wav",
+      "startFrame": 16199,
+      "durationInFrames": 30,
+      "volume": 0.13
+    },
+    {
+      "src": "sfx/crash_ps1/sfx_crash_crystal_collect.wav",
+      "startFrame": 17537,
+      "durationInFrames": 60,
+      "volume": 0.13
+    }
+  ]
+}

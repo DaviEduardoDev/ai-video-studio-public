@@ -1,0 +1,189 @@
+<template>
+  <style>
+    .tri-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+    }
+
+    .wire-panel {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 22px;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .wire-box {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wire-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: contrast(1.08) brightness(0.92);
+    }
+
+    .wire-sweep {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent 0%, rgba(232, 111, 36, 0.14) 50%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .wire-badge {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      background: rgba(13, 17, 23, 0.92);
+      border: 2px solid var(--bp-orange);
+      border-radius: 2px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .tri-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .tri-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tri-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .tri-label {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--bp-cream);
+    }
+
+    .tri-val {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 32px;
+      color: var(--bp-ink);
+    }
+
+    .tri-desc {
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--bp-muted);
+    }
+
+    .tri-desc strong { color: var(--bp-ink); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="6.2" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">PERSONAGEM 3D • PS1 GPU RENDER</span>
+        </div>
+        <span class="bp-pill">ZERO BYTES DE TEXTURA</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">O MODELO DE <span class="bp-title-accent">532 TRIÂNGULOS</span></h1>
+    </header>
+
+    <div class="tri-grid">
+      <section class="bp-card wire-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="bp-kicker">MALHA ORIGINAL SEM MAPEAMENTO UV</span>
+          <span style="font-family:'Silkscreen',monospace; font-size:14px; background:var(--bp-cream); color:#0d1117; font-weight:700; padding:4px 10px;">GOURAUD SHADING</span>
+        </div>
+        <div class="wire-box">
+          <img src="assets/crash1_wireframe_model.jpg" alt="Modelo 3D de 532 triângulos de Crash Bandicoot" />
+          <div class="wire-sweep" id="wire-sweep"></div>
+          <div class="wire-badge">
+            <span style="font-family:'Silkscreen',monospace; font-size:16px; font-weight:700; color:var(--bp-cream);">COR POR VÉRTICE</span>
+            <span style="font-family:'Silkscreen',monospace; font-size:18px; font-weight:700; color:var(--bp-orange);">532 POLÍGONOS INTERPOLADOS</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="tri-col">
+        <div class="bp-card-focus tri-card" id="t-poly">
+          <div class="tri-top">
+            <span class="tri-label">ORÇAMENTO GEOMÉTRICO</span>
+            <span class="tri-val" style="color:var(--bp-orange);" id="tri-count">0 TRI</span>
+          </div>
+          <p class="tri-desc">Muito acima dos bonecos de 150–250 polígonos da época, mantendo animação facial expressiva em tempo real.</p>
+        </div>
+
+        <div class="bp-card tri-card" id="t-vram">
+          <div class="tri-top">
+            <span class="tri-label">PESO EM TEXTURAS</span>
+            <span class="tri-val" style="color:var(--bp-cream);">0 BYTES</span>
+          </div>
+          <p class="tri-desc">Em vez de imagens bitmap coladas na pele, cada vértice carregava sua própria <strong>cor RGB iluminada</strong>.</p>
+        </div>
+
+        <div class="bp-card tri-card" style="margin-top:auto;" id="t-win">
+          <div class="tri-top">
+            <span class="tri-label">GANHO NA GPU</span>
+            <span class="tri-val" style="color:var(--bp-ink);">VRAM LIVRE</span>
+          </div>
+          <p class="tri-desc">Sem leitura de textura no personagem, sobrava largura de banda para cenários ricos de selva e templo.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer">
+      <p class="bp-footer-text"><strong>Solução genial:</strong> cor interpolada nos vértices elimina <strong>100% da textura</strong> do protagonista.</p>
+      <span class="bp-footer-badge">ARQUIVO • GOURAUD PS1</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cnt = { v: 120 };
+    const el = document.getElementById('tri-count');
+    el.textContent = '120 TRI';
+
+    tl.to(cnt, {
+      v: 532,
+      duration: 1.0,
+      ease: 'power3.out',
+      onUpdate: () => {
+        el.textContent = `${Math.round(cnt.v)} TRI`;
+      },
+    }, 0.2);
+
+    tl.fromTo('#wire-sweep', { x: -450 }, { x: 450, duration: 2.8, ease: 'none', repeat: 1 }, 0.3);
+    tl.fromTo(['#t-poly', '#t-vram', '#t-win'], { opacity: 0.9, x: 14 }, { opacity: 1, x: 0, stagger: 0.14, duration: 0.35, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

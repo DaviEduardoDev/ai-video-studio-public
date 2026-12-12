@@ -1,0 +1,4895 @@
+[
+  {
+    "id": "gta5_short_01",
+    "compositionId": "GTA5Short01",
+    "slot_type": "youtube_short",
+    "target_platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "facebook"
+    ],
+    "hide_cta_arrow": false,
+    "output_filename": "gta5_short_01.mp4",
+    "thumbnail_file": "remotion-studio/out/thumbnails/gta5_short_01_thumb_nao_instale.png",
+    "hook_title": "A ROCKSTAR PROIBIU INSTALAR GTA 5 NO HD?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gta5_short_01.mp3",
+    "bgm_file": "music/gta5_ps3/bgm_02_b2_streaming_data_drive.mp3",
+    "bgm_volume": 0.11,
+    "sfx_events": [
+      {
+        "src": "sfx/gta5_ps3/sfx_alert_disc_warning.wav",
+        "start_frame": 4,
+        "duration_in_frames": 13,
+        "volume": 0.16
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_data_sector_snap.wav",
+        "start_frame": 600,
+        "duration_in_frames": 20,
+        "volume": 0.15
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_glitch_popin_buzz.wav",
+        "start_frame": 813,
+        "duration_in_frames": 11,
+        "volume": 0.14
+      }
+    ],
+    "accent_color": "#38BDF8",
+    "total_frames": 1360,
+    "duration_sec": 45.12,
+    "words": [
+      {
+        "word": "Muita",
+        "start_frame": 0,
+        "end_frame": 2
+      },
+      {
+        "word": "gente",
+        "start_frame": 2,
+        "end_frame": 11
+      },
+      {
+        "word": "quebrou",
+        "start_frame": 11,
+        "end_frame": 26
+      },
+      {
+        "word": "GTA",
+        "start_frame": 26,
+        "end_frame": 32
+      },
+      {
+        "word": "V",
+        "start_frame": 32,
+        "end_frame": 46
+      },
+      {
+        "word": "no",
+        "start_frame": 46,
+        "end_frame": 52
+      },
+      {
+        "word": "lançamento,",
+        "start_frame": 52,
+        "end_frame": 71
+      },
+      {
+        "word": "exatamente",
+        "start_frame": 75,
+        "end_frame": 82
+      },
+      {
+        "word": "porque",
+        "start_frame": 82,
+        "end_frame": 98
+      },
+      {
+        "word": "ignorou",
+        "start_frame": 98,
+        "end_frame": 113
+      },
+      {
+        "word": "esse",
+        "start_frame": 113,
+        "end_frame": 118
+      },
+      {
+        "word": "aviso",
+        "start_frame": 118,
+        "end_frame": 127
+      },
+      {
+        "word": "da",
+        "start_frame": 127,
+        "end_frame": 131
+      },
+      {
+        "word": "Rockstar.",
+        "start_frame": 131,
+        "end_frame": 143
+      },
+      {
+        "word": "No",
+        "start_frame": 149,
+        "end_frame": 154
+      },
+      {
+        "word": "Xbox",
+        "start_frame": 154,
+        "end_frame": 165
+      },
+      {
+        "word": "360,",
+        "start_frame": 165,
+        "end_frame": 185
+      },
+      {
+        "word": "o",
+        "start_frame": 206,
+        "end_frame": 208
+      },
+      {
+        "word": "disco",
+        "start_frame": 208,
+        "end_frame": 214
+      },
+      {
+        "word": "1",
+        "start_frame": 214,
+        "end_frame": 226
+      },
+      {
+        "word": "instalava",
+        "start_frame": 226,
+        "end_frame": 244
+      },
+      {
+        "word": "7",
+        "start_frame": 244,
+        "end_frame": 255
+      },
+      {
+        "word": ",7",
+        "start_frame": 255,
+        "end_frame": 275
+      },
+      {
+        "word": "GB",
+        "start_frame": 275,
+        "end_frame": 286
+      },
+      {
+        "word": "no",
+        "start_frame": 286,
+        "end_frame": 302
+      },
+      {
+        "word": "HD",
+        "start_frame": 302,
+        "end_frame": 313
+      },
+      {
+        "word": "e",
+        "start_frame": 313,
+        "end_frame": 325
+      },
+      {
+        "word": "o",
+        "start_frame": 325,
+        "end_frame": 327
+      },
+      {
+        "word": "disco",
+        "start_frame": 327,
+        "end_frame": 334
+      },
+      {
+        "word": "2,",
+        "start_frame": 334,
+        "end_frame": 347
+      },
+      {
+        "word": "de",
+        "start_frame": 349,
+        "end_frame": 356
+      },
+      {
+        "word": "7",
+        "start_frame": 356,
+        "end_frame": 364
+      },
+      {
+        "word": ",8",
+        "start_frame": 364,
+        "end_frame": 380
+      },
+      {
+        "word": "GB,",
+        "start_frame": 380,
+        "end_frame": 398
+      },
+      {
+        "word": "rodava",
+        "start_frame": 409,
+        "end_frame": 416
+      },
+      {
+        "word": "direto",
+        "start_frame": 416,
+        "end_frame": 428
+      },
+      {
+        "word": "no",
+        "start_frame": 428,
+        "end_frame": 432
+      },
+      {
+        "word": "leitor",
+        "start_frame": 432,
+        "end_frame": 440
+      },
+      {
+        "word": "de",
+        "start_frame": 440,
+        "end_frame": 445
+      },
+      {
+        "word": "DVD.",
+        "start_frame": 445,
+        "end_frame": 454
+      },
+      {
+        "word": "Quando",
+        "start_frame": 464,
+        "end_frame": 470
+      },
+      {
+        "word": "os",
+        "start_frame": 470,
+        "end_frame": 475
+      },
+      {
+        "word": "jogadores",
+        "start_frame": 475,
+        "end_frame": 487
+      },
+      {
+        "word": "instalavam",
+        "start_frame": 487,
+        "end_frame": 505
+      },
+      {
+        "word": "também",
+        "start_frame": 505,
+        "end_frame": 515
+      },
+      {
+        "word": "o",
+        "start_frame": 515,
+        "end_frame": 524
+      },
+      {
+        "word": "disco",
+        "start_frame": 524,
+        "end_frame": 529
+      },
+      {
+        "word": "2",
+        "start_frame": 529,
+        "end_frame": 538
+      },
+      {
+        "word": "no",
+        "start_frame": 538,
+        "end_frame": 543
+      },
+      {
+        "word": "HD",
+        "start_frame": 543,
+        "end_frame": 554
+      },
+      {
+        "word": "do",
+        "start_frame": 554,
+        "end_frame": 559
+      },
+      {
+        "word": "Xbox",
+        "start_frame": 559,
+        "end_frame": 566
+      },
+      {
+        "word": "360,",
+        "start_frame": 566,
+        "end_frame": 583
+      },
+      {
+        "word": "os",
+        "start_frame": 602,
+        "end_frame": 606
+      },
+      {
+        "word": "dois",
+        "start_frame": 606,
+        "end_frame": 610
+      },
+      {
+        "word": "fluxos",
+        "start_frame": 610,
+        "end_frame": 619
+      },
+      {
+        "word": "passavam",
+        "start_frame": 619,
+        "end_frame": 634
+      },
+      {
+        "word": "a",
+        "start_frame": 634,
+        "end_frame": 637
+      },
+      {
+        "word": "disputar",
+        "start_frame": 637,
+        "end_frame": 652
+      },
+      {
+        "word": "o",
+        "start_frame": 652,
+        "end_frame": 655
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 655,
+        "end_frame": 659
+      },
+      {
+        "word": "disco",
+        "start_frame": 659,
+        "end_frame": 670
+      },
+      {
+        "word": "magnético.",
+        "start_frame": 670,
+        "end_frame": 688
+      },
+      {
+        "word": "Nos",
+        "start_frame": 692,
+        "end_frame": 696
+      },
+      {
+        "word": "testes",
+        "start_frame": 696,
+        "end_frame": 712
+      },
+      {
+        "word": "de",
+        "start_frame": 712,
+        "end_frame": 716
+      },
+      {
+        "word": "Thomas",
+        "start_frame": 716,
+        "end_frame": 723
+      },
+      {
+        "word": "Morgan",
+        "start_frame": 723,
+        "end_frame": 739
+      },
+      {
+        "word": "na",
+        "start_frame": 739,
+        "end_frame": 745
+      },
+      {
+        "word": "Digital",
+        "start_frame": 745,
+        "end_frame": 757
+      },
+      {
+        "word": "Foundry,",
+        "start_frame": 757,
+        "end_frame": 775
+      },
+      {
+        "word": "o",
+        "start_frame": 781,
+        "end_frame": 782
+      },
+      {
+        "word": "resultado",
+        "start_frame": 781,
+        "end_frame": 788
+      },
+      {
+        "word": "apareceu",
+        "start_frame": 788,
+        "end_frame": 803
+      },
+      {
+        "word": "na",
+        "start_frame": 803,
+        "end_frame": 806
+      },
+      {
+        "word": "hora.",
+        "start_frame": 806,
+        "end_frame": 816
+      },
+      {
+        "word": "A",
+        "start_frame": 816,
+        "end_frame": 823
+      },
+      {
+        "word": "praia",
+        "start_frame": 823,
+        "end_frame": 834
+      },
+      {
+        "word": "de",
+        "start_frame": 834,
+        "end_frame": 836
+      },
+      {
+        "word": "abertura,",
+        "start_frame": 836,
+        "end_frame": 853
+      },
+      {
+        "word": "o",
+        "start_frame": 859,
+        "end_frame": 860
+      },
+      {
+        "word": "corrimão",
+        "start_frame": 859,
+        "end_frame": 869
+      },
+      {
+        "word": "do",
+        "start_frame": 869,
+        "end_frame": 872
+      },
+      {
+        "word": "píer",
+        "start_frame": 872,
+        "end_frame": 885
+      },
+      {
+        "word": "e",
+        "start_frame": 885,
+        "end_frame": 894
+      },
+      {
+        "word": "até",
+        "start_frame": 894,
+        "end_frame": 899
+      },
+      {
+        "word": "a",
+        "start_frame": 899,
+        "end_frame": 903
+      },
+      {
+        "word": "roda",
+        "start_frame": 903,
+        "end_frame": 912
+      },
+      {
+        "word": "gigante",
+        "start_frame": 912,
+        "end_frame": 926
+      },
+      {
+        "word": "sumiam",
+        "start_frame": 926,
+        "end_frame": 943
+      },
+      {
+        "word": "e",
+        "start_frame": 943,
+        "end_frame": 947
+      },
+      {
+        "word": "brotavam",
+        "start_frame": 947,
+        "end_frame": 963
+      },
+      {
+        "word": "atrasados",
+        "start_frame": 963,
+        "end_frame": 978
+      },
+      {
+        "word": "na",
+        "start_frame": 978,
+        "end_frame": 982
+      },
+      {
+        "word": "tela.",
+        "start_frame": 982,
+        "end_frame": 991
+      },
+      {
+        "word": "E",
+        "start_frame": 998,
+        "end_frame": 1000
+      },
+      {
+        "word": "pelo",
+        "start_frame": 1000,
+        "end_frame": 1005
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 1005,
+        "end_frame": 1012
+      },
+      {
+        "word": "motivo,",
+        "start_frame": 1012,
+        "end_frame": 1025
+      },
+      {
+        "word": "a",
+        "start_frame": 1033,
+        "end_frame": 1035
+      },
+      {
+        "word": "própria",
+        "start_frame": 1035,
+        "end_frame": 1042
+      },
+      {
+        "word": "Digital",
+        "start_frame": 1042,
+        "end_frame": 1054
+      },
+      {
+        "word": "Foundry",
+        "start_frame": 1054,
+        "end_frame": 1072
+      },
+      {
+        "word": "desaconselhou",
+        "start_frame": 1072,
+        "end_frame": 1093
+      },
+      {
+        "word": "comprar",
+        "start_frame": 1093,
+        "end_frame": 1099
+      },
+      {
+        "word": "GTA",
+        "start_frame": 1105,
+        "end_frame": 1109
+      },
+      {
+        "word": "5",
+        "start_frame": 1109,
+        "end_frame": 1122
+      },
+      {
+        "word": "digital",
+        "start_frame": 1122,
+        "end_frame": 1138
+      },
+      {
+        "word": "na",
+        "start_frame": 1138,
+        "end_frame": 1143
+      },
+      {
+        "word": "PSN",
+        "start_frame": 1143,
+        "end_frame": 1160
+      },
+      {
+        "word": "do",
+        "start_frame": 1160,
+        "end_frame": 1164
+      },
+      {
+        "word": "PS3.",
+        "start_frame": 1164,
+        "end_frame": 1181
+      },
+      {
+        "word": "Porque",
+        "start_frame": 1187,
+        "end_frame": 1193
+      },
+      {
+        "word": "sem",
+        "start_frame": 1193,
+        "end_frame": 1201
+      },
+      {
+        "word": "um",
+        "start_frame": 1201,
+        "end_frame": 1204
+      },
+      {
+        "word": "Blu-ray",
+        "start_frame": 1204,
+        "end_frame": 1210
+      },
+      {
+        "word": "girando",
+        "start_frame": 1216,
+        "end_frame": 1231
+      },
+      {
+        "word": "ao",
+        "start_frame": 1231,
+        "end_frame": 1234
+      },
+      {
+        "word": "lado",
+        "start_frame": 1234,
+        "end_frame": 1241
+      },
+      {
+        "word": "do",
+        "start_frame": 1241,
+        "end_frame": 1246
+      },
+      {
+        "word": "HD,",
+        "start_frame": 1246,
+        "end_frame": 1256
+      },
+      {
+        "word": "todo",
+        "start_frame": 1264,
+        "end_frame": 1267
+      },
+      {
+        "word": "o",
+        "start_frame": 1267,
+        "end_frame": 1271
+      },
+      {
+        "word": "peso",
+        "start_frame": 1271,
+        "end_frame": 1277
+      },
+      {
+        "word": "caiu",
+        "start_frame": 1277,
+        "end_frame": 1291
+      },
+      {
+        "word": "no",
+        "start_frame": 1291,
+        "end_frame": 1292
+      },
+      {
+        "word": "único",
+        "start_frame": 1292,
+        "end_frame": 1300
+      },
+      {
+        "word": "disco",
+        "start_frame": 1300,
+        "end_frame": 1309
+      },
+      {
+        "word": "rígido.",
+        "start_frame": 1309,
+        "end_frame": 1322
+      },
+      {
+        "word": "Provando",
+        "start_frame": 1325,
+        "end_frame": 1337
+      },
+      {
+        "word": "por que...",
+        "start_frame": 1337,
+        "end_frame": 1344
+      }
+    ],
+    "scenes": [
+      {
+        "id": "rockstar_hd_warning_2013",
+        "src": "broll/gta5_ps3/rockstar_hd_warning_2013.png",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/16_b4_gta5_ps3_clouds_sun_shadows.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 176,
+        "start_frame": 0,
+        "end_frame": 146,
+        "scene_label": "ROCKSTAR SUPPORT • 16 SET 2013"
+      },
+      {
+        "id": "01_b1_gta5_ps3_los_santos_skyline_aerial",
+        "src": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 80,
+        "start_frame": 146,
+        "end_frame": 222,
+        "scene_label": "XBOX 360 • DOIS DISCOS DE JOGO"
+      },
+      {
+        "id": "05_b1_gta5_ps3_highway_sunset_chase",
+        "src": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 93,
+        "start_frame": 222,
+        "end_frame": 311,
+        "scene_label": "DISCO 1 • 7,7 GB NO HD"
+      },
+      {
+        "id": "13_b3_gta5_ps3_jet_high_speed_flight",
+        "src": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 152,
+        "start_frame": 311,
+        "end_frame": 459,
+        "scene_label": "DISCO 2 RODAVA DIRETO NO DVD"
+      },
+      {
+        "id": "15_b4_gta5_ps3_tunnel_exit_hdr_bloom",
+        "src": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 145,
+        "start_frame": 459,
+        "end_frame": 600,
+        "scene_label": "SE INSTALAR O DISCO 2 NO HD..."
+      },
+      {
+        "id": "hf_diagram_gta5_dual_streaming",
+        "src": "broll/gta5_ps3/hf_diagram_gta5_dual_streaming.mp4",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 89,
+        "start_frame": 600,
+        "end_frame": 689,
+        "scene_label": "DIAGRAMA • AGULHA EM CONFLITO"
+      },
+      {
+        "id": "doc_thomas_morgan_digital_foundry",
+        "src": "broll/gta5_ps3/doc_thomas_morgan_digital_foundry.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_thomas_morgan_digital_foundry.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 128,
+        "start_frame": 689,
+        "end_frame": 813,
+        "scene_label": "THOMAS MORGAN • DIGITAL FOUNDRY"
+      },
+      {
+        "id": "02_b1_gta5_360_popin_pier_glitch_preview",
+        "src": "broll/gta5_ps3/02_b1_gta5_360_popin_pier_glitch_preview.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/02_b1_gta5_360_popin_pier_glitch_preview.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 47,
+        "start_frame": 813,
+        "end_frame": 856,
+        "scene_label": "PRAIA DE ABERTURA • POP-IN (360)"
+      },
+      {
+        "id": "08_b2_gta5_360_missing_pier_ferris_wheel_popin",
+        "src": "broll/gta5_ps3/08_b2_gta5_360_missing_pier_ferris_wheel_popin.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/08_b2_gta5_360_missing_pier_ferris_wheel_popin.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 143,
+        "start_frame": 856,
+        "end_frame": 995,
+        "scene_label": "PÍER E RODA-GIGANTE SUMIAM"
+      },
+      {
+        "id": "thomas_morgan_digital_foundry",
+        "src": "broll/gta5_ps3/thomas_morgan_digital_foundry.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 125,
+        "start_frame": 995,
+        "end_frame": 1090,
+        "scene_label": "VEREDITO DIGITAL FOUNDRY"
+      },
+      {
+        "id": "09_b2_gta5_ps3_usb_and_psn_warning",
+        "src": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 98,
+        "start_frame": 1090,
+        "end_frame": 1184,
+        "scene_label": "PS3 DISC VS PS3 DIGITAL (PSN)"
+      },
+      {
+        "id": "24_b6_gta5_ps3_night_drive_vinewood_legacy",
+        "src": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 143,
+        "start_frame": 1184,
+        "end_frame": 1323,
+        "scene_label": "SEM BLU-RAY • TUDO NO MESMO HD"
+      },
+      {
+        "id": "11_b3_gta5_ps3_cuban800_vinewood_flight",
+        "src": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 41,
+        "start_frame": 1323,
+        "end_frame": 1360,
+        "scene_label": "LEITURA PARALELA SALVAVA O MAPA"
+      }
+    ]
+  },
+  {
+    "id": "gta5_short_02",
+    "compositionId": "GTA5Short02",
+    "slot_type": "youtube_short",
+    "target_platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "facebook"
+    ],
+    "hide_cta_arrow": false,
+    "output_filename": "gta5_short_02.mp4",
+    "thumbnail_file": "remotion-studio/out/thumbnails/gta5_short_02_thumb_reflexos.png",
+    "hook_title": "CARROS E PESSOAS SOMEM DOS REFLEXOS EM GTA 5?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gta5_short_02.mp3",
+    "bgm_file": "music/gta5_ps3/bgm_04_b4_neon_reflections_groove.mp3",
+    "bgm_volume": 0.11,
+    "sfx_events": [
+      {
+        "src": "sfx/gta5_ps3/sfx_camera_punchin_click.wav",
+        "start_frame": 6,
+        "duration_in_frames": 15,
+        "volume": 0.16
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+        "start_frame": 928,
+        "duration_in_frames": 13,
+        "volume": 0.15
+      }
+    ],
+    "accent_color": "#38BDF8",
+    "total_frames": 1293,
+    "duration_sec": 42.888,
+    "words": [
+      {
+        "word": "Olha",
+        "start_frame": 0,
+        "end_frame": 5
+      },
+      {
+        "word": "bem",
+        "start_frame": 5,
+        "end_frame": 14
+      },
+      {
+        "word": "na",
+        "start_frame": 14,
+        "end_frame": 19
+      },
+      {
+        "word": "pintura",
+        "start_frame": 19,
+        "end_frame": 29
+      },
+      {
+        "word": "de",
+        "start_frame": 29,
+        "end_frame": 33
+      },
+      {
+        "word": "qualquer",
+        "start_frame": 33,
+        "end_frame": 39
+      },
+      {
+        "word": "carro",
+        "start_frame": 39,
+        "end_frame": 56
+      },
+      {
+        "word": "em",
+        "start_frame": 56,
+        "end_frame": 60
+      },
+      {
+        "word": "GTA",
+        "start_frame": 60,
+        "end_frame": 65
+      },
+      {
+        "word": "V",
+        "start_frame": 65,
+        "end_frame": 79
+      },
+      {
+        "word": "no",
+        "start_frame": 79,
+        "end_frame": 85
+      },
+      {
+        "word": "PS3,",
+        "start_frame": 85,
+        "end_frame": 101
+      },
+      {
+        "word": "tem",
+        "start_frame": 109,
+        "end_frame": 112
+      },
+      {
+        "word": "gente",
+        "start_frame": 112,
+        "end_frame": 122
+      },
+      {
+        "word": "e",
+        "start_frame": 122,
+        "end_frame": 128
+      },
+      {
+        "word": "trânsito",
+        "start_frame": 128,
+        "end_frame": 141
+      },
+      {
+        "word": "faltando",
+        "start_frame": 141,
+        "end_frame": 155
+      },
+      {
+        "word": "ali.",
+        "start_frame": 155,
+        "end_frame": 162
+      },
+      {
+        "word": "Os",
+        "start_frame": 167,
+        "end_frame": 171
+      },
+      {
+        "word": "prédios",
+        "start_frame": 171,
+        "end_frame": 184
+      },
+      {
+        "word": "e",
+        "start_frame": 184,
+        "end_frame": 188
+      },
+      {
+        "word": "as",
+        "start_frame": 188,
+        "end_frame": 193
+      },
+      {
+        "word": "árvores",
+        "start_frame": 193,
+        "end_frame": 204
+      },
+      {
+        "word": "aparecem",
+        "start_frame": 204,
+        "end_frame": 220
+      },
+      {
+        "word": "refletidos",
+        "start_frame": 220,
+        "end_frame": 237
+      },
+      {
+        "word": "na",
+        "start_frame": 237,
+        "end_frame": 242
+      },
+      {
+        "word": "pintura,",
+        "start_frame": 242,
+        "end_frame": 257
+      },
+      {
+        "word": "mas",
+        "start_frame": 261,
+        "end_frame": 266
+      },
+      {
+        "word": "os",
+        "start_frame": 266,
+        "end_frame": 271
+      },
+      {
+        "word": "carros",
+        "start_frame": 271,
+        "end_frame": 281
+      },
+      {
+        "word": "do",
+        "start_frame": 281,
+        "end_frame": 286
+      },
+      {
+        "word": "lado",
+        "start_frame": 286,
+        "end_frame": 295
+      },
+      {
+        "word": "e",
+        "start_frame": 295,
+        "end_frame": 299
+      },
+      {
+        "word": "os",
+        "start_frame": 299,
+        "end_frame": 302
+      },
+      {
+        "word": "pedestres",
+        "start_frame": 302,
+        "end_frame": 318
+      },
+      {
+        "word": "somem.",
+        "start_frame": 318,
+        "end_frame": 334
+      },
+      {
+        "word": "Segundo",
+        "start_frame": 337,
+        "end_frame": 347
+      },
+      {
+        "word": "o",
+        "start_frame": 347,
+        "end_frame": 350
+      },
+      {
+        "word": "estudo",
+        "start_frame": 350,
+        "end_frame": 358
+      },
+      {
+        "word": "de",
+        "start_frame": 358,
+        "end_frame": 364
+      },
+      {
+        "word": "Adrian,",
+        "start_frame": 364,
+        "end_frame": 376
+      },
+      {
+        "word": "o",
+        "start_frame": 382,
+        "end_frame": 386
+      },
+      {
+        "word": "cubemap,",
+        "start_frame": 386,
+        "end_frame": 400
+      },
+      {
+        "word": "usado",
+        "start_frame": 403,
+        "end_frame": 410
+      },
+      {
+        "word": "para",
+        "start_frame": 410,
+        "end_frame": 418
+      },
+      {
+        "word": "reflexos,",
+        "start_frame": 418,
+        "end_frame": 440
+      },
+      {
+        "word": "só",
+        "start_frame": 445,
+        "end_frame": 449
+      },
+      {
+        "word": "desenhava",
+        "start_frame": 449,
+        "end_frame": 462
+      },
+      {
+        "word": "o",
+        "start_frame": 462,
+        "end_frame": 466
+      },
+      {
+        "word": "cenário",
+        "start_frame": 466,
+        "end_frame": 476
+      },
+      {
+        "word": "estático",
+        "start_frame": 476,
+        "end_frame": 491
+      },
+      {
+        "word": "básico",
+        "start_frame": 491,
+        "end_frame": 505
+      },
+      {
+        "word": "em",
+        "start_frame": 505,
+        "end_frame": 508
+      },
+      {
+        "word": "versões",
+        "start_frame": 508,
+        "end_frame": 518
+      },
+      {
+        "word": "ultra",
+        "start_frame": 518,
+        "end_frame": 530
+      },
+      {
+        "word": "simplificadas,",
+        "start_frame": 530,
+        "end_frame": 555
+      },
+      {
+        "word": "gastando",
+        "start_frame": 559,
+        "end_frame": 569
+      },
+      {
+        "word": "cerca",
+        "start_frame": 569,
+        "end_frame": 577
+      },
+      {
+        "word": "de",
+        "start_frame": 577,
+        "end_frame": 584
+      },
+      {
+        "word": "30",
+        "start_frame": 584,
+        "end_frame": 593
+      },
+      {
+        "word": "chamadas",
+        "start_frame": 593,
+        "end_frame": 609
+      },
+      {
+        "word": "de",
+        "start_frame": 609,
+        "end_frame": 614
+      },
+      {
+        "word": "desenho",
+        "start_frame": 614,
+        "end_frame": 628
+      },
+      {
+        "word": "por",
+        "start_frame": 628,
+        "end_frame": 632
+      },
+      {
+        "word": "face",
+        "start_frame": 632,
+        "end_frame": 645
+      },
+      {
+        "word": "no",
+        "start_frame": 645,
+        "end_frame": 651
+      },
+      {
+        "word": "início",
+        "start_frame": 651,
+        "end_frame": 659
+      },
+      {
+        "word": "de",
+        "start_frame": 659,
+        "end_frame": 664
+      },
+      {
+        "word": "cada",
+        "start_frame": 664,
+        "end_frame": 670
+      },
+      {
+        "word": "quadro.",
+        "start_frame": 670,
+        "end_frame": 684
+      },
+      {
+        "word": "Na",
+        "start_frame": 688,
+        "end_frame": 691
+      },
+      {
+        "word": "água",
+        "start_frame": 691,
+        "end_frame": 695
+      },
+      {
+        "word": "das",
+        "start_frame": 695,
+        "end_frame": 701
+      },
+      {
+        "word": "piscinas",
+        "start_frame": 701,
+        "end_frame": 717
+      },
+      {
+        "word": "e",
+        "start_frame": 717,
+        "end_frame": 722
+      },
+      {
+        "word": "do",
+        "start_frame": 722,
+        "end_frame": 725
+      },
+      {
+        "word": "mar,",
+        "start_frame": 725,
+        "end_frame": 733
+      },
+      {
+        "word": "o",
+        "start_frame": 742,
+        "end_frame": 743
+      },
+      {
+        "word": "jogo",
+        "start_frame": 742,
+        "end_frame": 748
+      },
+      {
+        "word": "poupava",
+        "start_frame": 748,
+        "end_frame": 762
+      },
+      {
+        "word": "ainda",
+        "start_frame": 762,
+        "end_frame": 769
+      },
+      {
+        "word": "mais.",
+        "start_frame": 769,
+        "end_frame": 779
+      },
+      {
+        "word": "Em",
+        "start_frame": 779,
+        "end_frame": 790
+      },
+      {
+        "word": "vez",
+        "start_frame": 790,
+        "end_frame": 794
+      },
+      {
+        "word": "de",
+        "start_frame": 794,
+        "end_frame": 797
+      },
+      {
+        "word": "refletir",
+        "start_frame": 797,
+        "end_frame": 815
+      },
+      {
+        "word": "tudo",
+        "start_frame": 815,
+        "end_frame": 818
+      },
+      {
+        "word": "em",
+        "start_frame": 818,
+        "end_frame": 824
+      },
+      {
+        "word": "alta",
+        "start_frame": 824,
+        "end_frame": 829
+      },
+      {
+        "word": "resolução,",
+        "start_frame": 829,
+        "end_frame": 848
+      },
+      {
+        "word": "ele",
+        "start_frame": 860,
+        "end_frame": 862
+      },
+      {
+        "word": "desenhava",
+        "start_frame": 862,
+        "end_frame": 875
+      },
+      {
+        "word": "uma",
+        "start_frame": 875,
+        "end_frame": 878
+      },
+      {
+        "word": "passagem",
+        "start_frame": 878,
+        "end_frame": 893
+      },
+      {
+        "word": "invertida",
+        "start_frame": 893,
+        "end_frame": 909
+      },
+      {
+        "word": "minúscula",
+        "start_frame": 909,
+        "end_frame": 928
+      },
+      {
+        "word": "de",
+        "start_frame": 928,
+        "end_frame": 934
+      },
+      {
+        "word": "apenas",
+        "start_frame": 934,
+        "end_frame": 943
+      },
+      {
+        "word": "240×120",
+        "start_frame": 943,
+        "end_frame": 994
+      },
+      {
+        "word": "pixels,",
+        "start_frame": 994,
+        "end_frame": 1006
+      },
+      {
+        "word": "que",
+        "start_frame": 1015,
+        "end_frame": 1017
+      },
+      {
+        "word": "era",
+        "start_frame": 1017,
+        "end_frame": 1020
+      },
+      {
+        "word": "pequena",
+        "start_frame": 1020,
+        "end_frame": 1035
+      },
+      {
+        "word": "demais",
+        "start_frame": 1035,
+        "end_frame": 1044
+      },
+      {
+        "word": "para",
+        "start_frame": 1044,
+        "end_frame": 1050
+      },
+      {
+        "word": "pesar,",
+        "start_frame": 1050,
+        "end_frame": 1061
+      },
+      {
+        "word": "mas",
+        "start_frame": 1072,
+        "end_frame": 1075
+      },
+      {
+        "word": "suficiente",
+        "start_frame": 1075,
+        "end_frame": 1091
+      },
+      {
+        "word": "para",
+        "start_frame": 1091,
+        "end_frame": 1101
+      },
+      {
+        "word": "você",
+        "start_frame": 1101,
+        "end_frame": 1108
+      },
+      {
+        "word": "enxergar",
+        "start_frame": 1108,
+        "end_frame": 1124
+      },
+      {
+        "word": "personagens",
+        "start_frame": 1124,
+        "end_frame": 1147
+      },
+      {
+        "word": "e",
+        "start_frame": 1147,
+        "end_frame": 1152
+      },
+      {
+        "word": "escadas",
+        "start_frame": 1152,
+        "end_frame": 1168
+      },
+      {
+        "word": "balançando",
+        "start_frame": 1168,
+        "end_frame": 1192
+      },
+      {
+        "word": "nas",
+        "start_frame": 1192,
+        "end_frame": 1197
+      },
+      {
+        "word": "ondas",
+        "start_frame": 1197,
+        "end_frame": 1210
+      },
+      {
+        "word": "simuladas",
+        "start_frame": 1210,
+        "end_frame": 1226
+      },
+      {
+        "word": "fisicamente.",
+        "start_frame": 1226,
+        "end_frame": 1246
+      },
+      {
+        "word": "E",
+        "start_frame": 1253,
+        "end_frame": 1255
+      },
+      {
+        "word": "é",
+        "start_frame": 1255,
+        "end_frame": 1258
+      },
+      {
+        "word": "por",
+        "start_frame": 1258,
+        "end_frame": 1261
+      },
+      {
+        "word": "isso",
+        "start_frame": 1261,
+        "end_frame": 1268
+      },
+      {
+        "word": "que",
+        "start_frame": 1268,
+        "end_frame": 1271
+      },
+      {
+        "word": "quando",
+        "start_frame": 1271,
+        "end_frame": 1276
+      },
+      {
+        "word": "você...",
+        "start_frame": 1276,
+        "end_frame": 1285
+      }
+    ],
+    "scenes": [
+      {
+        "id": "17_b4_intervention_3_freeze_punchin_reflections",
+        "src": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 169,
+        "start_frame": 0,
+        "end_frame": 165,
+        "scene_label": "REFLEXO NA PINTURA NO PS3"
+      },
+      {
+        "id": "courreges_cubemap_static",
+        "src": "broll/gta5_ps3/courreges_cubemap_static.png",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 130,
+        "start_frame": 165,
+        "end_frame": 265,
+        "scene_label": "PRÉDIOS E ÁRVORES REFLETIDOS"
+      },
+      {
+        "id": "19_b5_gta5_ps3_traffic_clones_and_pedestrians",
+        "src": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 97,
+        "start_frame": 265,
+        "end_frame": 358,
+        "scene_label": "CARROS E PEDESTRES SOMEM"
+      },
+      {
+        "id": "adrian_courreges_github_avatar",
+        "src": "broll/gta5_ps3/adrian_courreges_github_avatar.png",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 132,
+        "start_frame": 358,
+        "end_frame": 460,
+        "scene_label": "ADRIAN COURRÈGES • GRAPHICS STUDY"
+      },
+      {
+        "id": "courreges_cubemap_box",
+        "src": "broll/gta5_ps3/courreges_cubemap_box.png",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 148,
+        "start_frame": 460,
+        "end_frame": 578,
+        "scene_label": "CUBEMAP SÓ COM CENÁRIO ESTÁTICO"
+      },
+      {
+        "id": "01_b1_gta5_ps3_los_santos_skyline_aerial",
+        "src": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 107,
+        "start_frame": 578,
+        "end_frame": 681,
+        "scene_label": "~30 DRAW CALLS POR FACE"
+      },
+      {
+        "id": "18_b4_gta5_ps3_ocean_pool_and_franklin_mirror",
+        "src": "broll/gta5_ps3/18_b4_gta5_ps3_ocean_pool_and_franklin_mirror.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/18_b4_gta5_ps3_ocean_pool_and_franklin_mirror.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 107,
+        "start_frame": 681,
+        "end_frame": 784,
+        "scene_label": "ÁGUA DAS PISCINAS E DO MAR"
+      },
+      {
+        "id": "courreges_pool_final",
+        "src": "broll/gta5_ps3/courreges_pool_final.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 174,
+        "start_frame": 784,
+        "end_frame": 928,
+        "scene_label": "SEM REFLEXO EM ALTA RESOLUÇÃO"
+      },
+      {
+        "id": "hf_diagram_gta5_reflexos_240x120",
+        "src": "broll/gta5_ps3/hf_diagram_gta5_reflexos_240x120.mp4",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/16_b4_gta5_ps3_clouds_sun_shadows.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 141,
+        "start_frame": 928,
+        "end_frame": 1069,
+        "scene_label": "DIAGRAMA • ÁGUA EM 240×120 PX"
+      },
+      {
+        "id": "courreges_water_240x120",
+        "src": "broll/gta5_ps3/courreges_water_240x120.png",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 152,
+        "start_frame": 1069,
+        "end_frame": 1191,
+        "scene_label": "3,1% DOS PIXELS • 256 MB VRAM"
+      },
+      {
+        "id": "09_b2_gta5_ps3_usb_and_psn_warning",
+        "src": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 61,
+        "start_frame": 1191,
+        "end_frame": 1248,
+        "scene_label": "ONDAS SIMULADAS FISICAMENTE"
+      },
+      {
+        "id": "22_b5_gta5_ps3_sharp_sidewalk_victory",
+        "src": "broll/gta5_ps3/22_b5_gta5_ps3_sharp_sidewalk_victory.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/22_b5_gta5_ps3_sharp_sidewalk_victory.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 49,
+        "start_frame": 1248,
+        "end_frame": 1293,
+        "scene_label": "TRUQUE INVISÍVEL NO PS3"
+      }
+    ]
+  },
+  {
+    "id": "gta5_short_03",
+    "compositionId": "GTA5Short03",
+    "slot_type": "youtube_short",
+    "target_platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "facebook"
+    ],
+    "hide_cta_arrow": false,
+    "output_filename": "gta5_short_03.mp4",
+    "thumbnail_file": "remotion-studio/out/thumbnails/gta5_short_03_thumb_ps3_vs_360.png",
+    "hook_title": "PS3 OU XBOX 360: QUAL RODAVA GTA 5 MELHOR?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gta5_short_03.mp3",
+    "bgm_file": "music/gta5_ps3/bgm_05_b5_traffic_battle_tech.mp3",
+    "bgm_volume": 0.11,
+    "sfx_events": [
+      {
+        "src": "sfx/gta5_ps3/sfx_film_split_whoosh.wav",
+        "start_frame": 6,
+        "duration_in_frames": 16,
+        "volume": 0.16
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_glitch_popin_buzz.wav",
+        "start_frame": 866,
+        "duration_in_frames": 11,
+        "volume": 0.14
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_gta5_ui_confirm.wav",
+        "start_frame": 1367,
+        "duration_in_frames": 12,
+        "volume": 0.15
+      }
+    ],
+    "accent_color": "#38BDF8",
+    "total_frames": 1526,
+    "duration_sec": 50.664,
+    "words": [
+      {
+        "word": "A",
+        "start_frame": 2,
+        "end_frame": 5
+      },
+      {
+        "word": "briga",
+        "start_frame": 5,
+        "end_frame": 14
+      },
+      {
+        "word": "sobre",
+        "start_frame": 14,
+        "end_frame": 21
+      },
+      {
+        "word": "qual",
+        "start_frame": 21,
+        "end_frame": 30
+      },
+      {
+        "word": "console",
+        "start_frame": 30,
+        "end_frame": 44
+      },
+      {
+        "word": "rodava",
+        "start_frame": 44,
+        "end_frame": 59
+      },
+      {
+        "word": "GTA",
+        "start_frame": 59,
+        "end_frame": 68
+      },
+      {
+        "word": "V",
+        "start_frame": 68,
+        "end_frame": 80
+      },
+      {
+        "word": "melhor",
+        "start_frame": 80,
+        "end_frame": 94
+      },
+      {
+        "word": "tem",
+        "start_frame": 94,
+        "end_frame": 104
+      },
+      {
+        "word": "uma",
+        "start_frame": 104,
+        "end_frame": 109
+      },
+      {
+        "word": "resposta",
+        "start_frame": 109,
+        "end_frame": 124
+      },
+      {
+        "word": "que",
+        "start_frame": 124,
+        "end_frame": 129
+      },
+      {
+        "word": "muita",
+        "start_frame": 129,
+        "end_frame": 136
+      },
+      {
+        "word": "gente",
+        "start_frame": 136,
+        "end_frame": 145
+      },
+      {
+        "word": "erra",
+        "start_frame": 145,
+        "end_frame": 155
+      },
+      {
+        "word": "até",
+        "start_frame": 155,
+        "end_frame": 161
+      },
+      {
+        "word": "hoje.",
+        "start_frame": 161,
+        "end_frame": 171
+      },
+      {
+        "word": "Os",
+        "start_frame": 179,
+        "end_frame": 185
+      },
+      {
+        "word": "testes",
+        "start_frame": 185,
+        "end_frame": 197
+      },
+      {
+        "word": "de",
+        "start_frame": 197,
+        "end_frame": 200
+      },
+      {
+        "word": "Thomas",
+        "start_frame": 200,
+        "end_frame": 211
+      },
+      {
+        "word": "derrubaram",
+        "start_frame": 211,
+        "end_frame": 234
+      },
+      {
+        "word": "um",
+        "start_frame": 234,
+        "end_frame": 238
+      },
+      {
+        "word": "mito",
+        "start_frame": 238,
+        "end_frame": 244
+      },
+      {
+        "word": "gigante,",
+        "start_frame": 244,
+        "end_frame": 259
+      },
+      {
+        "word": "nada",
+        "start_frame": 266,
+        "end_frame": 273
+      },
+      {
+        "word": "de",
+        "start_frame": 273,
+        "end_frame": 279
+      },
+      {
+        "word": "640p",
+        "start_frame": 279,
+        "end_frame": 315
+      },
+      {
+        "word": "borrado",
+        "start_frame": 315,
+        "end_frame": 332
+      },
+      {
+        "word": "como",
+        "start_frame": 332,
+        "end_frame": 340
+      },
+      {
+        "word": "no",
+        "start_frame": 340,
+        "end_frame": 343
+      },
+      {
+        "word": "GTA",
+        "start_frame": 343,
+        "end_frame": 352
+      },
+      {
+        "word": "IV.",
+        "start_frame": 352,
+        "end_frame": 367
+      },
+      {
+        "word": "Os",
+        "start_frame": 373,
+        "end_frame": 376
+      },
+      {
+        "word": "dois",
+        "start_frame": 376,
+        "end_frame": 380
+      },
+      {
+        "word": "consoles",
+        "start_frame": 380,
+        "end_frame": 395
+      },
+      {
+        "word": "entregavam",
+        "start_frame": 395,
+        "end_frame": 413
+      },
+      {
+        "word": "1",
+        "start_frame": 413,
+        "end_frame": 418
+      },
+      {
+        "word": ".280x720",
+        "start_frame": 418,
+        "end_frame": 473
+      },
+      {
+        "word": "nativos,",
+        "start_frame": 473,
+        "end_frame": 498
+      },
+      {
+        "word": "com",
+        "start_frame": 505,
+        "end_frame": 509
+      },
+      {
+        "word": "filtro",
+        "start_frame": 509,
+        "end_frame": 519
+      },
+      {
+        "word": "FXAA",
+        "start_frame": 519,
+        "end_frame": 557
+      },
+      {
+        "word": "limpo",
+        "start_frame": 557,
+        "end_frame": 572
+      },
+      {
+        "word": "e",
+        "start_frame": 572,
+        "end_frame": 575
+      },
+      {
+        "word": "exatamente",
+        "start_frame": 575,
+        "end_frame": 584
+      },
+      {
+        "word": "a",
+        "start_frame": 584,
+        "end_frame": 595
+      },
+      {
+        "word": "mesma",
+        "start_frame": 595,
+        "end_frame": 601
+      },
+      {
+        "word": "distância",
+        "start_frame": 601,
+        "end_frame": 617
+      },
+      {
+        "word": "de",
+        "start_frame": 617,
+        "end_frame": 623
+      },
+      {
+        "word": "sombras",
+        "start_frame": 623,
+        "end_frame": 635
+      },
+      {
+        "word": "em",
+        "start_frame": 635,
+        "end_frame": 640
+      },
+      {
+        "word": "cascata.",
+        "start_frame": 640,
+        "end_frame": 653
+      },
+      {
+        "word": "O",
+        "start_frame": 660,
+        "end_frame": 661
+      },
+      {
+        "word": "Xbox",
+        "start_frame": 661,
+        "end_frame": 673
+      },
+      {
+        "word": "360",
+        "start_frame": 673,
+        "end_frame": 697
+      },
+      {
+        "word": "mantinha",
+        "start_frame": 697,
+        "end_frame": 722
+      },
+      {
+        "word": "2",
+        "start_frame": 722,
+        "end_frame": 730
+      },
+      {
+        "word": "FPS",
+        "start_frame": 730,
+        "end_frame": 741
+      },
+      {
+        "word": "extras",
+        "start_frame": 741,
+        "end_frame": 758
+      },
+      {
+        "word": "em",
+        "start_frame": 758,
+        "end_frame": 763
+      },
+      {
+        "word": "algumas",
+        "start_frame": 763,
+        "end_frame": 769
+      },
+      {
+        "word": "cenas",
+        "start_frame": 769,
+        "end_frame": 781
+      },
+      {
+        "word": "de",
+        "start_frame": 781,
+        "end_frame": 785
+      },
+      {
+        "word": "corte,",
+        "start_frame": 785,
+        "end_frame": 800
+      },
+      {
+        "word": "palmeiras",
+        "start_frame": 803,
+        "end_frame": 814
+      },
+      {
+        "word": "mais",
+        "start_frame": 814,
+        "end_frame": 820
+      },
+      {
+        "word": "cheias",
+        "start_frame": 820,
+        "end_frame": 832
+      },
+      {
+        "word": "e",
+        "start_frame": 832,
+        "end_frame": 837
+      },
+      {
+        "word": "espelhos",
+        "start_frame": 837,
+        "end_frame": 849
+      },
+      {
+        "word": "mais",
+        "start_frame": 849,
+        "end_frame": 854
+      },
+      {
+        "word": "nítidos.",
+        "start_frame": 854,
+        "end_frame": 868
+      },
+      {
+        "word": "Porém",
+        "start_frame": 868,
+        "end_frame": 884
+      },
+      {
+        "word": "sofria",
+        "start_frame": 884,
+        "end_frame": 902
+      },
+      {
+        "word": "com",
+        "start_frame": 902,
+        "end_frame": 906
+      },
+      {
+        "word": "um",
+        "start_frame": 906,
+        "end_frame": 908
+      },
+      {
+        "word": "bug chato",
+        "start_frame": 908,
+        "end_frame": 926
+      },
+      {
+        "word": "de",
+        "start_frame": 926,
+        "end_frame": 930
+      },
+      {
+        "word": "filtragem",
+        "start_frame": 930,
+        "end_frame": 952
+      },
+      {
+        "word": "que",
+        "start_frame": 952,
+        "end_frame": 953
+      },
+      {
+        "word": "deixava",
+        "start_frame": 953,
+        "end_frame": 968
+      },
+      {
+        "word": "as",
+        "start_frame": 968,
+        "end_frame": 976
+      },
+      {
+        "word": "texturas",
+        "start_frame": 976,
+        "end_frame": 990
+      },
+      {
+        "word": "do",
+        "start_frame": 990,
+        "end_frame": 995
+      },
+      {
+        "word": "asfalto",
+        "start_frame": 995,
+        "end_frame": 1015
+      },
+      {
+        "word": "e",
+        "start_frame": 1015,
+        "end_frame": 1019
+      },
+      {
+        "word": "da",
+        "start_frame": 1019,
+        "end_frame": 1022
+      },
+      {
+        "word": "calçada",
+        "start_frame": 1022,
+        "end_frame": 1039
+      },
+      {
+        "word": "completamente",
+        "start_frame": 1039,
+        "end_frame": 1052
+      },
+      {
+        "word": "borradas",
+        "start_frame": 1052,
+        "end_frame": 1074
+      },
+      {
+        "word": "apenas",
+        "start_frame": 1074,
+        "end_frame": 1087
+      },
+      {
+        "word": "um",
+        "start_frame": 1087,
+        "end_frame": 1098
+      },
+      {
+        "word": "metro",
+        "start_frame": 1098,
+        "end_frame": 1106
+      },
+      {
+        "word": "à",
+        "start_frame": 1106,
+        "end_frame": 1110
+      },
+      {
+        "word": "frente",
+        "start_frame": 1110,
+        "end_frame": 1117
+      },
+      {
+        "word": "do",
+        "start_frame": 1117,
+        "end_frame": 1122
+      },
+      {
+        "word": "jogador.",
+        "start_frame": 1122,
+        "end_frame": 1135
+      },
+      {
+        "word": "Por",
+        "start_frame": 1139,
+        "end_frame": 1144
+      },
+      {
+        "word": "causa",
+        "start_frame": 1144,
+        "end_frame": 1153
+      },
+      {
+        "word": "da",
+        "start_frame": 1153,
+        "end_frame": 1159
+      },
+      {
+        "word": "essa",
+        "start_frame": 1159,
+        "end_frame": 1161
+      },
+      {
+        "word": "nitidez",
+        "start_frame": 1161,
+        "end_frame": 1174
+      },
+      {
+        "word": "constante",
+        "start_frame": 1174,
+        "end_frame": 1192
+      },
+      {
+        "word": "no",
+        "start_frame": 1192,
+        "end_frame": 1200
+      },
+      {
+        "word": "chão",
+        "start_frame": 1200,
+        "end_frame": 1212
+      },
+      {
+        "word": "e",
+        "start_frame": 1212,
+        "end_frame": 1217
+      },
+      {
+        "word": "das",
+        "start_frame": 1217,
+        "end_frame": 1221
+      },
+      {
+        "word": "quedas",
+        "start_frame": 1221,
+        "end_frame": 1234
+      },
+      {
+        "word": "parecidas",
+        "start_frame": 1234,
+        "end_frame": 1255
+      },
+      {
+        "word": "em",
+        "start_frame": 1255,
+        "end_frame": 1261
+      },
+      {
+        "word": "ação",
+        "start_frame": 1261,
+        "end_frame": 1268
+      },
+      {
+        "word": "pesada,",
+        "start_frame": 1268,
+        "end_frame": 1286
+      },
+      {
+        "word": "a",
+        "start_frame": 1289,
+        "end_frame": 1291
+      },
+      {
+        "word": "própria",
+        "start_frame": 1291,
+        "end_frame": 1297
+      },
+      {
+        "word": "Digital",
+        "start_frame": 1297,
+        "end_frame": 1308
+      },
+      {
+        "word": "Foundry",
+        "start_frame": 1308,
+        "end_frame": 1327
+      },
+      {
+        "word": "concluiu",
+        "start_frame": 1327,
+        "end_frame": 1342
+      },
+      {
+        "word": "na",
+        "start_frame": 1342,
+        "end_frame": 1347
+      },
+      {
+        "word": "época",
+        "start_frame": 1347,
+        "end_frame": 1359
+      },
+      {
+        "word": "que",
+        "start_frame": 1359,
+        "end_frame": 1369
+      },
+      {
+        "word": "a",
+        "start_frame": 1369,
+        "end_frame": 1372
+      },
+      {
+        "word": "edição",
+        "start_frame": 1372,
+        "end_frame": 1383
+      },
+      {
+        "word": "física",
+        "start_frame": 1383,
+        "end_frame": 1396
+      },
+      {
+        "word": "do",
+        "start_frame": 1396,
+        "end_frame": 1401
+      },
+      {
+        "word": "PlayStation",
+        "start_frame": 1401,
+        "end_frame": 1409
+      },
+      {
+        "word": "3",
+        "start_frame": 1409,
+        "end_frame": 1427
+      },
+      {
+        "word": "era",
+        "start_frame": 1427,
+        "end_frame": 1436
+      },
+      {
+        "word": "a",
+        "start_frame": 1436,
+        "end_frame": 1439
+      },
+      {
+        "word": "melhor",
+        "start_frame": 1439,
+        "end_frame": 1445
+      },
+      {
+        "word": "versão",
+        "start_frame": 1445,
+        "end_frame": 1456
+      },
+      {
+        "word": "visual",
+        "start_frame": 1456,
+        "end_frame": 1469
+      },
+      {
+        "word": "daquela",
+        "start_frame": 1469,
+        "end_frame": 1478
+      },
+      {
+        "word": "geração.",
+        "start_frame": 1478,
+        "end_frame": 1495
+      },
+      {
+        "word": "E",
+        "start_frame": 1499,
+        "end_frame": 1502
+      },
+      {
+        "word": "é",
+        "start_frame": 1502,
+        "end_frame": 1504
+      },
+      {
+        "word": "por",
+        "start_frame": 1504,
+        "end_frame": 1508
+      },
+      {
+        "word": "isso",
+        "start_frame": 1508,
+        "end_frame": 1516
+      },
+      {
+        "word": "que",
+        "start_frame": 1516,
+        "end_frame": 1518
+      }
+    ],
+    "scenes": [
+      {
+        "id": "13_b3_gta5_ps3_jet_high_speed_flight",
+        "src": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 96,
+        "start_frame": 0,
+        "end_frame": 92,
+        "scene_label": "PS3 VS XBOX 360 • QUEM VENCEU?"
+      },
+      {
+        "id": "19_b5_gta5_ps3_traffic_clones_and_pedestrians",
+        "src": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 87,
+        "start_frame": 92,
+        "end_frame": 175,
+        "scene_label": "RESPOSTA QUE MUITA GENTE ERRA"
+      },
+      {
+        "id": "doc_thomas_morgan_digital_foundry",
+        "src": "broll/gta5_ps3/doc_thomas_morgan_digital_foundry.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_thomas_morgan_digital_foundry.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 92,
+        "start_frame": 175,
+        "end_frame": 263,
+        "scene_label": "DIGITAL FOUNDRY • TESTE DE 2013"
+      },
+      {
+        "id": "04_b1_xbox_360_vs_ps3_gta4_comparison",
+        "src": "broll/gta5_ps3/04_b1_xbox_360_vs_ps3_gta4_comparison.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/04_b1_xbox_360_vs_ps3_gta4_comparison.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 111,
+        "start_frame": 263,
+        "end_frame": 370,
+        "scene_label": "MITO DOS 640P DE GTA IV DERRUBADO"
+      },
+      {
+        "id": "01_b1_gta5_ps3_los_santos_skyline_aerial",
+        "src": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 136,
+        "start_frame": 370,
+        "end_frame": 502,
+        "scene_label": "1280×720 NATIVOS NOS DOIS"
+      },
+      {
+        "id": "15_b4_gta5_ps3_tunnel_exit_hdr_bloom",
+        "src": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 158,
+        "start_frame": 502,
+        "end_frame": 656,
+        "scene_label": "FXAA + MESMA DISTÂNCIA DE SOMBRAS"
+      },
+      {
+        "id": "05_b1_gta5_ps3_highway_sunset_chase",
+        "src": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 148,
+        "start_frame": 656,
+        "end_frame": 800,
+        "scene_label": "XBOX 360: +2 FPS EM CUTSCENES"
+      },
+      {
+        "id": "courreges_franklin_mirror",
+        "src": "broll/gta5_ps3/courreges_franklin_mirror.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/16_b4_gta5_ps3_clouds_sun_shadows.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 96,
+        "start_frame": 800,
+        "end_frame": 866,
+        "scene_label": "PALMEIRAS E ESPELHOS NO 360"
+      },
+      {
+        "id": "21_b5_intervention_4_split_ps3_vs_360_ground",
+        "src": "broll/gta5_ps3/21_b5_intervention_4_split_ps3_vs_360_ground.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/21_b5_intervention_4_split_ps3_vs_360_ground.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 125,
+        "start_frame": 866,
+        "end_frame": 987,
+        "scene_label": "BUG DE FILTRAGEM NO XBOX 360"
+      },
+      {
+        "id": "22_b5_gta5_ps3_sharp_sidewalk_victory",
+        "src": "broll/gta5_ps3/22_b5_gta5_ps3_sharp_sidewalk_victory.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/22_b5_gta5_ps3_sharp_sidewalk_victory.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 154,
+        "start_frame": 987,
+        "end_frame": 1137,
+        "scene_label": "CHÃO BORRADO A 1 METRO NO 360"
+      },
+      {
+        "id": "24_b6_gta5_ps3_night_drive_vinewood_legacy",
+        "src": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 80,
+        "start_frame": 1137,
+        "end_frame": 1213,
+        "scene_label": "NITIDEZ CONSTANTE NO SOLO DO PS3"
+      },
+      {
+        "id": "20_b5_gta5_ps3_oneil_farm_explosion_20fps",
+        "src": "broll/gta5_ps3/20_b5_gta5_ps3_oneil_farm_explosion_20fps.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/20_b5_gta5_ps3_oneil_farm_explosion_20fps.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 78,
+        "start_frame": 1213,
+        "end_frame": 1287,
+        "scene_label": "QUEDAS PARECIDAS A ~20 FPS"
+      },
+      {
+        "id": "thomas_morgan_digital_foundry",
+        "src": "broll/gta5_ps3/thomas_morgan_digital_foundry.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/18_b4_gta5_ps3_ocean_pool_and_franklin_mirror.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 110,
+        "start_frame": 1287,
+        "end_frame": 1367,
+        "scene_label": "VEREDITO DIGITAL FOUNDRY"
+      },
+      {
+        "id": "06_b2_gta5_ps3_beach_pier_opening",
+        "src": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 134,
+        "start_frame": 1367,
+        "end_frame": 1497,
+        "scene_label": "PS3 VENCEU NA EDIÇÃO FÍSICA"
+      },
+      {
+        "id": "11_b3_gta5_ps3_cuban800_vinewood_flight",
+        "src": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 33,
+        "start_frame": 1497,
+        "end_frame": 1526,
+        "scene_label": "ÁPICE VISUAL DA GERAÇÃO"
+      }
+    ]
+  },
+  {
+    "id": "gta5_tiktok_01",
+    "compositionId": "GTA5TikTok01",
+    "slot_type": "tiktok_extra",
+    "target_platforms": [
+      "tiktok",
+      "instagram",
+      "facebook"
+    ],
+    "hide_cta_arrow": true,
+    "output_filename": "gta5_tiktok_01.mp4",
+    "thumbnail_file": "remotion-studio/out/thumbnails/gta5_tiktok_01_thumb_256mb.png",
+    "hook_title": "COMO 17,4 GB DE GTA 5 COUBERAM NUM PS3 DE 2006?!",
+    "cta_text": "VÍDEO COMPLETO NO YOUTUBE • BEAR PIXEL BR",
+    "audio_file": "shorts/gta5_tiktok_01.mp3",
+    "bgm_file": "music/gta5_ps3/bgm_01_b1_vinewood_pulse_night.mp3",
+    "bgm_volume": 0.11,
+    "sfx_events": [
+      {
+        "src": "sfx/gta5_ps3/sfx_ps3_beep_poweron.wav",
+        "start_frame": 4,
+        "duration_in_frames": 24,
+        "volume": 0.14
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_hardware_chip_ping.wav",
+        "start_frame": 330,
+        "duration_in_frames": 13,
+        "volume": 0.15
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_data_sector_snap.wav",
+        "start_frame": 1510,
+        "duration_in_frames": 20,
+        "volume": 0.15
+      }
+    ],
+    "accent_color": "#38BDF8",
+    "total_frames": 2069,
+    "duration_sec": 68.736,
+    "words": [
+      {
+        "word": "O",
+        "start_frame": 0,
+        "end_frame": 8
+      },
+      {
+        "word": "PlayStation",
+        "start_frame": 8,
+        "end_frame": 9
+      },
+      {
+        "word": "3",
+        "start_frame": 8,
+        "end_frame": 23
+      },
+      {
+        "word": "tinha",
+        "start_frame": 23,
+        "end_frame": 31
+      },
+      {
+        "word": "menos",
+        "start_frame": 31,
+        "end_frame": 39
+      },
+      {
+        "word": "memória",
+        "start_frame": 39,
+        "end_frame": 53
+      },
+      {
+        "word": "do",
+        "start_frame": 53,
+        "end_frame": 59
+      },
+      {
+        "word": "que",
+        "start_frame": 59,
+        "end_frame": 62
+      },
+      {
+        "word": "uma",
+        "start_frame": 62,
+        "end_frame": 67
+      },
+      {
+        "word": "aba",
+        "start_frame": 67,
+        "end_frame": 73
+      },
+      {
+        "word": "aberta",
+        "start_frame": 73,
+        "end_frame": 84
+      },
+      {
+        "word": "do",
+        "start_frame": 84,
+        "end_frame": 90
+      },
+      {
+        "word": "seu",
+        "start_frame": 90,
+        "end_frame": 94
+      },
+      {
+        "word": "navegador",
+        "start_frame": 94,
+        "end_frame": 112
+      },
+      {
+        "word": "e,",
+        "start_frame": 112,
+        "end_frame": 121
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 122,
+        "end_frame": 127
+      },
+      {
+        "word": "assim,",
+        "start_frame": 127,
+        "end_frame": 135
+      },
+      {
+        "word": "rodou",
+        "start_frame": 136,
+        "end_frame": 143
+      },
+      {
+        "word": "GTA",
+        "start_frame": 143,
+        "end_frame": 148
+      },
+      {
+        "word": "V",
+        "start_frame": 148,
+        "end_frame": 161
+      },
+      {
+        "word": "inteiro.",
+        "start_frame": 161,
+        "end_frame": 175
+      },
+      {
+        "word": "Mas",
+        "start_frame": 179,
+        "end_frame": 184
+      },
+      {
+        "word": "aqueles",
+        "start_frame": 184,
+        "end_frame": 192
+      },
+      {
+        "word": "512",
+        "start_frame": 192,
+        "end_frame": 218
+      },
+      {
+        "word": "MB",
+        "start_frame": 218,
+        "end_frame": 233
+      },
+      {
+        "word": "totais",
+        "start_frame": 233,
+        "end_frame": 260
+      },
+      {
+        "word": "eram",
+        "start_frame": 260,
+        "end_frame": 268
+      },
+      {
+        "word": "cortados",
+        "start_frame": 268,
+        "end_frame": 285
+      },
+      {
+        "word": "em",
+        "start_frame": 285,
+        "end_frame": 290
+      },
+      {
+        "word": "dois",
+        "start_frame": 290,
+        "end_frame": 296
+      },
+      {
+        "word": "blocos",
+        "start_frame": 296,
+        "end_frame": 308
+      },
+      {
+        "word": "isolados,",
+        "start_frame": 308,
+        "end_frame": 326
+      },
+      {
+        "word": "256",
+        "start_frame": 334,
+        "end_frame": 351
+      },
+      {
+        "word": "MB",
+        "start_frame": 351,
+        "end_frame": 388
+      },
+      {
+        "word": "XDR",
+        "start_frame": 388,
+        "end_frame": 417
+      },
+      {
+        "word": "para",
+        "start_frame": 417,
+        "end_frame": 428
+      },
+      {
+        "word": "o",
+        "start_frame": 428,
+        "end_frame": 431
+      },
+      {
+        "word": "sistema",
+        "start_frame": 431,
+        "end_frame": 442
+      },
+      {
+        "word": "e",
+        "start_frame": 442,
+        "end_frame": 454
+      },
+      {
+        "word": "256",
+        "start_frame": 454,
+        "end_frame": 468
+      },
+      {
+        "word": "MB",
+        "start_frame": 468,
+        "end_frame": 507
+      },
+      {
+        "word": "GDDR3",
+        "start_frame": 507,
+        "end_frame": 545
+      },
+      {
+        "word": "exclusivos",
+        "start_frame": 545,
+        "end_frame": 570
+      },
+      {
+        "word": "para",
+        "start_frame": 570,
+        "end_frame": 578
+      },
+      {
+        "word": "GPU",
+        "start_frame": 578,
+        "end_frame": 591
+      },
+      {
+        "word": "RSX,",
+        "start_frame": 591,
+        "end_frame": 625
+      },
+      {
+        "word": "descontando",
+        "start_frame": 631,
+        "end_frame": 649
+      },
+      {
+        "word": "que",
+        "start_frame": 649,
+        "end_frame": 657
+      },
+      {
+        "word": "o",
+        "start_frame": 657,
+        "end_frame": 661
+      },
+      {
+        "word": "próprio",
+        "start_frame": 661,
+        "end_frame": 668
+      },
+      {
+        "word": "menu",
+        "start_frame": 668,
+        "end_frame": 679
+      },
+      {
+        "word": "do",
+        "start_frame": 679,
+        "end_frame": 683
+      },
+      {
+        "word": "console",
+        "start_frame": 683,
+        "end_frame": 694
+      },
+      {
+        "word": "reservava",
+        "start_frame": 694,
+        "end_frame": 718
+      },
+      {
+        "word": "sobravam",
+        "start_frame": 718,
+        "end_frame": 739
+      },
+      {
+        "word": "entre",
+        "start_frame": 739,
+        "end_frame": 745
+      },
+      {
+        "word": "432",
+        "start_frame": 745,
+        "end_frame": 781
+      },
+      {
+        "word": "a",
+        "start_frame": 781,
+        "end_frame": 793
+      },
+      {
+        "word": "480",
+        "start_frame": 793,
+        "end_frame": 822
+      },
+      {
+        "word": "MB",
+        "start_frame": 822,
+        "end_frame": 837
+      },
+      {
+        "word": "úteis,",
+        "start_frame": 837,
+        "end_frame": 856
+      },
+      {
+        "word": "ou",
+        "start_frame": 862,
+        "end_frame": 864
+      },
+      {
+        "word": "seja,",
+        "start_frame": 864,
+        "end_frame": 877
+      },
+      {
+        "word": "GTA",
+        "start_frame": 887,
+        "end_frame": 894
+      },
+      {
+        "word": "5",
+        "start_frame": 894,
+        "end_frame": 910
+      },
+      {
+        "word": "era",
+        "start_frame": 910,
+        "end_frame": 917
+      },
+      {
+        "word": "37",
+        "start_frame": 917,
+        "end_frame": 940
+      },
+      {
+        "word": "a",
+        "start_frame": 940,
+        "end_frame": 949
+      },
+      {
+        "word": "41",
+        "start_frame": 949,
+        "end_frame": 959
+      },
+      {
+        "word": "vezes",
+        "start_frame": 959,
+        "end_frame": 976
+      },
+      {
+        "word": "maior",
+        "start_frame": 976,
+        "end_frame": 991
+      },
+      {
+        "word": "do",
+        "start_frame": 991,
+        "end_frame": 1001
+      },
+      {
+        "word": "que",
+        "start_frame": 1001,
+        "end_frame": 1004
+      },
+      {
+        "word": "toda",
+        "start_frame": 1004,
+        "end_frame": 1013
+      },
+      {
+        "word": "a",
+        "start_frame": 1013,
+        "end_frame": 1019
+      },
+      {
+        "word": "memória",
+        "start_frame": 1019,
+        "end_frame": 1027
+      },
+      {
+        "word": "viva",
+        "start_frame": 1027,
+        "end_frame": 1036
+      },
+      {
+        "word": "do",
+        "start_frame": 1036,
+        "end_frame": 1040
+      },
+      {
+        "word": "videogame.",
+        "start_frame": 1040,
+        "end_frame": 1057
+      },
+      {
+        "word": "O",
+        "start_frame": 1062,
+        "end_frame": 1066
+      },
+      {
+        "word": "leitor",
+        "start_frame": 1066,
+        "end_frame": 1073
+      },
+      {
+        "word": "Blu-ray",
+        "start_frame": 1073,
+        "end_frame": 1081
+      },
+      {
+        "word": "2x",
+        "start_frame": 1087,
+        "end_frame": 1103
+      },
+      {
+        "word": "do",
+        "start_frame": 1103,
+        "end_frame": 1109
+      },
+      {
+        "word": "PlayStation",
+        "start_frame": 1109,
+        "end_frame": 1116
+      },
+      {
+        "word": "3",
+        "start_frame": 1116,
+        "end_frame": 1133
+      },
+      {
+        "word": "entregava",
+        "start_frame": 1133,
+        "end_frame": 1153
+      },
+      {
+        "word": "só",
+        "start_frame": 1153,
+        "end_frame": 1162
+      },
+      {
+        "word": "9",
+        "start_frame": 1162,
+        "end_frame": 1172
+      },
+      {
+        "word": "MB",
+        "start_frame": 1172,
+        "end_frame": 1184
+      },
+      {
+        "word": "por",
+        "start_frame": 1184,
+        "end_frame": 1192
+      },
+      {
+        "word": "segundo.",
+        "start_frame": 1192,
+        "end_frame": 1204
+      },
+      {
+        "word": "A",
+        "start_frame": 1210,
+        "end_frame": 1213
+      },
+      {
+        "word": "saída",
+        "start_frame": 1213,
+        "end_frame": 1220
+      },
+      {
+        "word": "do",
+        "start_frame": 1220,
+        "end_frame": 1224
+      },
+      {
+        "word": "motor",
+        "start_frame": 1224,
+        "end_frame": 1231
+      },
+      {
+        "word": "RAGE",
+        "start_frame": 1231,
+        "end_frame": 1246
+      },
+      {
+        "word": "foi",
+        "start_frame": 1246,
+        "end_frame": 1252
+      },
+      {
+        "word": "dividir",
+        "start_frame": 1252,
+        "end_frame": 1265
+      },
+      {
+        "word": "o",
+        "start_frame": 1265,
+        "end_frame": 1267
+      },
+      {
+        "word": "jogo",
+        "start_frame": 1267,
+        "end_frame": 1272
+      },
+      {
+        "word": "ao",
+        "start_frame": 1272,
+        "end_frame": 1277
+      },
+      {
+        "word": "meio",
+        "start_frame": 1277,
+        "end_frame": 1287
+      },
+      {
+        "word": "e",
+        "start_frame": 1287,
+        "end_frame": 1297
+      },
+      {
+        "word": "ler",
+        "start_frame": 1297,
+        "end_frame": 1299
+      },
+      {
+        "word": "duas",
+        "start_frame": 1299,
+        "end_frame": 1309
+      },
+      {
+        "word": "fontes",
+        "start_frame": 1309,
+        "end_frame": 1319
+      },
+      {
+        "word": "ao",
+        "start_frame": 1319,
+        "end_frame": 1323
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 1323,
+        "end_frame": 1328
+      },
+      {
+        "word": "tempo.",
+        "start_frame": 1328,
+        "end_frame": 1342
+      },
+      {
+        "word": "No",
+        "start_frame": 1346,
+        "end_frame": 1348
+      },
+      {
+        "word": "PS3,",
+        "start_frame": 1348,
+        "end_frame": 1366
+      },
+      {
+        "word": "a",
+        "start_frame": 1373,
+        "end_frame": 1374
+      },
+      {
+        "word": "instalação",
+        "start_frame": 1374,
+        "end_frame": 1389
+      },
+      {
+        "word": "obrigatória",
+        "start_frame": 1389,
+        "end_frame": 1411
+      },
+      {
+        "word": "gravava",
+        "start_frame": 1411,
+        "end_frame": 1426
+      },
+      {
+        "word": "8486",
+        "start_frame": 1426,
+        "end_frame": 1487
+      },
+      {
+        "word": "MB,",
+        "start_frame": 1487,
+        "end_frame": 1501
+      },
+      {
+        "word": "cerca",
+        "start_frame": 1514,
+        "end_frame": 1524
+      },
+      {
+        "word": "de",
+        "start_frame": 1524,
+        "end_frame": 1531
+      },
+      {
+        "word": "8",
+        "start_frame": 1531,
+        "end_frame": 1536
+      },
+      {
+        "word": ",3",
+        "start_frame": 1536,
+        "end_frame": 1558
+      },
+      {
+        "word": "GB",
+        "start_frame": 1558,
+        "end_frame": 1565
+      },
+      {
+        "word": "no",
+        "start_frame": 1565,
+        "end_frame": 1588
+      },
+      {
+        "word": "disco",
+        "start_frame": 1588,
+        "end_frame": 1595
+      },
+      {
+        "word": "rígido",
+        "start_frame": 1595,
+        "end_frame": 1604
+      },
+      {
+        "word": "do",
+        "start_frame": 1604,
+        "end_frame": 1607
+      },
+      {
+        "word": "interno.",
+        "start_frame": 1607,
+        "end_frame": 1624
+      },
+      {
+        "word": "Enquanto",
+        "start_frame": 1625,
+        "end_frame": 1636
+      },
+      {
+        "word": "o",
+        "start_frame": 1636,
+        "end_frame": 1637
+      },
+      {
+        "word": "restante",
+        "start_frame": 1637,
+        "end_frame": 1654
+      },
+      {
+        "word": "dos",
+        "start_frame": 1654,
+        "end_frame": 1659
+      },
+      {
+        "word": "17",
+        "start_frame": 1659,
+        "end_frame": 1682
+      },
+      {
+        "word": ",4",
+        "start_frame": 1682,
+        "end_frame": 1707
+      },
+      {
+        "word": "GB",
+        "start_frame": 1707,
+        "end_frame": 1719
+      },
+      {
+        "word": "continuava",
+        "start_frame": 1719,
+        "end_frame": 1744
+      },
+      {
+        "word": "vindo",
+        "start_frame": 1744,
+        "end_frame": 1753
+      },
+      {
+        "word": "ao",
+        "start_frame": 1753,
+        "end_frame": 1756
+      },
+      {
+        "word": "vivo",
+        "start_frame": 1756,
+        "end_frame": 1764
+      },
+      {
+        "word": "do",
+        "start_frame": 1764,
+        "end_frame": 1769
+      },
+      {
+        "word": "Blu-ray",
+        "start_frame": 1769,
+        "end_frame": 1777
+      },
+      {
+        "word": "isso",
+        "start_frame": 1786,
+        "end_frame": 1793
+      },
+      {
+        "word": "não",
+        "start_frame": 1793,
+        "end_frame": 1801
+      },
+      {
+        "word": "dobrava",
+        "start_frame": 1801,
+        "end_frame": 1820
+      },
+      {
+        "word": "magicamente",
+        "start_frame": 1820,
+        "end_frame": 1837
+      },
+      {
+        "word": "os",
+        "start_frame": 1837,
+        "end_frame": 1842
+      },
+      {
+        "word": "megabytes",
+        "start_frame": 1842,
+        "end_frame": 1856
+      },
+      {
+        "word": "no",
+        "start_frame": 1856,
+        "end_frame": 1861
+      },
+      {
+        "word": "papel,",
+        "start_frame": 1861,
+        "end_frame": 1871
+      },
+      {
+        "word": "mas",
+        "start_frame": 1877,
+        "end_frame": 1881
+      },
+      {
+        "word": "fazia",
+        "start_frame": 1881,
+        "end_frame": 1892
+      },
+      {
+        "word": "algo",
+        "start_frame": 1892,
+        "end_frame": 1895
+      },
+      {
+        "word": "crucial.",
+        "start_frame": 1895,
+        "end_frame": 1910
+      },
+      {
+        "word": "Eliminava",
+        "start_frame": 1918,
+        "end_frame": 1933
+      },
+      {
+        "word": "a",
+        "start_frame": 1933,
+        "end_frame": 1937
+      },
+      {
+        "word": "briga",
+        "start_frame": 1937,
+        "end_frame": 1948
+      },
+      {
+        "word": "da",
+        "start_frame": 1948,
+        "end_frame": 1951
+      },
+      {
+        "word": "agulha,",
+        "start_frame": 1951,
+        "end_frame": 1966
+      },
+      {
+        "word": "tentando",
+        "start_frame": 1967,
+        "end_frame": 1976
+      },
+      {
+        "word": "buscar",
+        "start_frame": 1976,
+        "end_frame": 1983
+      },
+      {
+        "word": "duas",
+        "start_frame": 1983,
+        "end_frame": 1994
+      },
+      {
+        "word": "coisas",
+        "start_frame": 1994,
+        "end_frame": 2009
+      },
+      {
+        "word": "no",
+        "start_frame": 2009,
+        "end_frame": 2015
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 2015,
+        "end_frame": 2022
+      },
+      {
+        "word": "lugar,",
+        "start_frame": 2022,
+        "end_frame": 2034
+      },
+      {
+        "word": "mostrando",
+        "start_frame": 2039,
+        "end_frame": 2050
+      },
+      {
+        "word": "como",
+        "start_frame": 2050,
+        "end_frame": 2057
+      }
+    ],
+    "scenes": [
+      {
+        "id": "01_b1_gta5_ps3_los_santos_skyline_aerial",
+        "src": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 124,
+        "start_frame": 0,
+        "end_frame": 120,
+        "scene_label": "PS3 (2006) • MENOS RAM QUE 1 ABA"
+      },
+      {
+        "id": "19_b5_gta5_ps3_traffic_clones_and_pedestrians",
+        "src": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 61,
+        "start_frame": 120,
+        "end_frame": 177,
+        "scene_label": "RODOU 17,4 GB DE GTA V INTEIRO"
+      },
+      {
+        "id": "03_b1_ps3_fat_motherboard_xdr_gddr3_blur",
+        "src": "broll/gta5_ps3/03_b1_ps3_fat_motherboard_xdr_gddr3_blur.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 183,
+        "start_frame": 177,
+        "end_frame": 330,
+        "scene_label": "CELL/B.E. • 512 MB EM 2 BLOCOS"
+      },
+      {
+        "id": "hf_diagram_gta5_mem_split",
+        "src": "broll/gta5_ps3/hf_diagram_gta5_mem_split.mp4",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/16_b4_gta5_ps3_clouds_sun_shadows.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 122,
+        "start_frame": 330,
+        "end_frame": 452,
+        "scene_label": "DIAGRAMA • 256 MB XDR (SISTEMA)"
+      },
+      {
+        "id": "07_b2_intervention_1_dual_streaming_blur",
+        "src": "broll/gta5_ps3/07_b2_intervention_1_dual_streaming_blur.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/21_b5_intervention_4_split_ps3_vs_360_ground.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 185,
+        "start_frame": 452,
+        "end_frame": 628,
+        "scene_label": "CHIP GRÁFICO RSX • 256 MB GDDR3"
+      },
+      {
+        "id": "doc_rockstar_north_studio_archive",
+        "src": "broll/gta5_ps3/doc_rockstar_north_studio_archive.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_rockstar_north_studio_archive.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 90,
+        "start_frame": 628,
+        "end_frame": 714,
+        "scene_label": "MENU DO CONSOLE RESERVAVA RAM"
+      },
+      {
+        "id": "15_b4_gta5_ps3_tunnel_exit_hdr_bloom",
+        "src": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 173,
+        "start_frame": 714,
+        "end_frame": 883,
+        "scene_label": "SOBRAVAM 432 A 480 MB ÚTEIS"
+      },
+      {
+        "id": "06_b2_gta5_ps3_beach_pier_opening",
+        "src": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 180,
+        "start_frame": 883,
+        "end_frame": 1059,
+        "scene_label": "JOGO 37X A 41X MAIOR QUE A RAM"
+      },
+      {
+        "id": "doc_alastair_macgregor_gdc2014",
+        "src": "broll/gta5_ps3/doc_alastair_macgregor_gdc2014.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_alastair_macgregor_gdc2014.mp4",
+        "background_clip_frames": 351,
+        "clip_frames": 152,
+        "start_frame": 1059,
+        "end_frame": 1207,
+        "scene_label": "LEITOR BLU-RAY 2X: SÓ 9 MB/S"
+      },
+      {
+        "id": "10_b2_aaron_garbut_rockstar_north_blur",
+        "src": "broll/gta5_ps3/10_b2_aaron_garbut_rockstar_north_blur.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/22_b5_gta5_ps3_sharp_sidewalk_victory.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 167,
+        "start_frame": 1207,
+        "end_frame": 1344,
+        "scene_label": "MOTOR RAGE DIVIDIU A LEITURA"
+      },
+      {
+        "id": "05_b1_gta5_ps3_highway_sunset_chase",
+        "src": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 170,
+        "start_frame": 1344,
+        "end_frame": 1510,
+        "scene_label": "INSTALAÇÃO OBRIGATÓRIA DE 8,3 GB"
+      },
+      {
+        "id": "hf_diagram_gta5_dual_streaming",
+        "src": "broll/gta5_ps3/hf_diagram_gta5_dual_streaming.mp4",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 113,
+        "start_frame": 1510,
+        "end_frame": 1623,
+        "scene_label": "DIAGRAMA • 8,3 GB NO HD INTERNO"
+      },
+      {
+        "id": "13_b3_gta5_ps3_jet_high_speed_flight",
+        "src": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 163,
+        "start_frame": 1623,
+        "end_frame": 1782,
+        "scene_label": "RESTO DOS 17,4 GB VINHA DO DISCO"
+      },
+      {
+        "id": "17_b4_intervention_3_freeze_punchin_reflections",
+        "src": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 136,
+        "start_frame": 1782,
+        "end_frame": 1914,
+        "scene_label": "DUAS FONTES LENDO AO VIVO"
+      },
+      {
+        "id": "11_b3_gta5_ps3_cuban800_vinewood_flight",
+        "src": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 125,
+        "start_frame": 1914,
+        "end_frame": 2035,
+        "scene_label": "SEM BRIGA DA AGULHA NO MESMO HD"
+      },
+      {
+        "id": "14_b3_gta5_ps3_character_switch_satellite_zoom",
+        "src": "broll/gta5_ps3/14_b3_gta5_ps3_character_switch_satellite_zoom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/14_b3_gta5_ps3_character_switch_satellite_zoom.mp4",
+        "background_clip_frames": 444,
+        "clip_frames": 38,
+        "start_frame": 2035,
+        "end_frame": 2069,
+        "scene_label": "ENGENHARIA EXTREMA NO PS3"
+      }
+    ]
+  },
+  {
+    "id": "gta5_tiktok_02",
+    "compositionId": "GTA5TikTok02",
+    "slot_type": "tiktok_extra",
+    "target_platforms": [
+      "tiktok",
+      "instagram",
+      "facebook"
+    ],
+    "hide_cta_arrow": true,
+    "output_filename": "gta5_tiktok_02.mp4",
+    "thumbnail_file": "remotion-studio/out/thumbnails/gta5_tiktok_02_thumb_zoom_sky.png",
+    "hook_title": "O SEGREDO DAS MONTANHAS E DO ZOOM EM GTA 5!",
+    "cta_text": "VÍDEO COMPLETO NO YOUTUBE • BEAR PIXEL BR",
+    "audio_file": "shorts/gta5_tiktok_02.mp3",
+    "bgm_file": "music/gta5_ps3/bgm_03_b3_aerial_horizon_glide.mp3",
+    "bgm_volume": 0.11,
+    "sfx_events": [
+      {
+        "src": "sfx/gta5_ps3/sfx_camera_punchin_click.wav",
+        "start_frame": 418,
+        "duration_in_frames": 15,
+        "volume": 0.15
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_jet_flyby_whoosh.wav",
+        "start_frame": 982,
+        "duration_in_frames": 70,
+        "volume": 0.13
+      },
+      {
+        "src": "sfx/gta5_ps3/sfx_satellite_zoom_pulse.wav",
+        "start_frame": 1698,
+        "duration_in_frames": 45,
+        "volume": 0.16
+      }
+    ],
+    "accent_color": "#38BDF8",
+    "total_frames": 2108,
+    "duration_sec": 70.056,
+    "words": [
+      {
+        "word": "Trocar",
+        "start_frame": 0,
+        "end_frame": 8
+      },
+      {
+        "word": "de",
+        "start_frame": 8,
+        "end_frame": 13
+      },
+      {
+        "word": "personagem",
+        "start_frame": 13,
+        "end_frame": 24
+      },
+      {
+        "word": "GTA",
+        "start_frame": 24,
+        "end_frame": 40
+      },
+      {
+        "word": "V",
+        "start_frame": 40,
+        "end_frame": 55
+      },
+      {
+        "word": "nunca",
+        "start_frame": 55,
+        "end_frame": 66
+      },
+      {
+        "word": "foi",
+        "start_frame": 66,
+        "end_frame": 75
+      },
+      {
+        "word": "só",
+        "start_frame": 75,
+        "end_frame": 82
+      },
+      {
+        "word": "estilo.",
+        "start_frame": 82,
+        "end_frame": 94
+      },
+      {
+        "word": "Aquele",
+        "start_frame": 100,
+        "end_frame": 109
+      },
+      {
+        "word": "zoom",
+        "start_frame": 109,
+        "end_frame": 120
+      },
+      {
+        "word": "no",
+        "start_frame": 120,
+        "end_frame": 124
+      },
+      {
+        "word": "satélite",
+        "start_frame": 124,
+        "end_frame": 142
+      },
+      {
+        "word": "era",
+        "start_frame": 142,
+        "end_frame": 148
+      },
+      {
+        "word": "um",
+        "start_frame": 148,
+        "end_frame": 152
+      },
+      {
+        "word": "truque",
+        "start_frame": 152,
+        "end_frame": 161
+      },
+      {
+        "word": "genial",
+        "start_frame": 161,
+        "end_frame": 174
+      },
+      {
+        "word": "de",
+        "start_frame": 174,
+        "end_frame": 179
+      },
+      {
+        "word": "memória.",
+        "start_frame": 179,
+        "end_frame": 192
+      },
+      {
+        "word": "Olhar",
+        "start_frame": 196,
+        "end_frame": 204
+      },
+      {
+        "word": "do",
+        "start_frame": 196,
+        "end_frame": 204
+      },
+      {
+        "word": "alto",
+        "start_frame": 204,
+        "end_frame": 216
+      },
+      {
+        "word": "de",
+        "start_frame": 216,
+        "end_frame": 222
+      },
+      {
+        "word": "Vinewood",
+        "start_frame": 222,
+        "end_frame": 236
+      },
+      {
+        "word": "Hills",
+        "start_frame": 236,
+        "end_frame": 248
+      },
+      {
+        "word": "para",
+        "start_frame": 248,
+        "end_frame": 258
+      },
+      {
+        "word": "toda",
+        "start_frame": 258,
+        "end_frame": 265
+      },
+      {
+        "word": "Los",
+        "start_frame": 265,
+        "end_frame": 272
+      },
+      {
+        "word": "Santos",
+        "start_frame": 272,
+        "end_frame": 286
+      },
+      {
+        "word": "iluminada",
+        "start_frame": 286,
+        "end_frame": 307
+      },
+      {
+        "word": "à",
+        "start_frame": 307,
+        "end_frame": 311
+      },
+      {
+        "word": "noite,",
+        "start_frame": 311,
+        "end_frame": 320
+      },
+      {
+        "word": "é",
+        "start_frame": 328,
+        "end_frame": 331
+      },
+      {
+        "word": "uma",
+        "start_frame": 331,
+        "end_frame": 332
+      },
+      {
+        "word": "das",
+        "start_frame": 331,
+        "end_frame": 335
+      },
+      {
+        "word": "cenas",
+        "start_frame": 335,
+        "end_frame": 343
+      },
+      {
+        "word": "mais",
+        "start_frame": 343,
+        "end_frame": 355
+      },
+      {
+        "word": "impressionantes",
+        "start_frame": 355,
+        "end_frame": 376
+      },
+      {
+        "word": "da",
+        "start_frame": 376,
+        "end_frame": 382
+      },
+      {
+        "word": "geração",
+        "start_frame": 382,
+        "end_frame": 395
+      },
+      {
+        "word": "PS3.",
+        "start_frame": 395,
+        "end_frame": 413
+      },
+      {
+        "word": "Já",
+        "start_frame": 422,
+        "end_frame": 430
+      },
+      {
+        "word": "cadeias",
+        "start_frame": 430,
+        "end_frame": 445
+      },
+      {
+        "word": "gigantes",
+        "start_frame": 445,
+        "end_frame": 461
+      },
+      {
+        "word": "como",
+        "start_frame": 461,
+        "end_frame": 469
+      },
+      {
+        "word": "Vinewood",
+        "start_frame": 469,
+        "end_frame": 484
+      },
+      {
+        "word": "Hills",
+        "start_frame": 484,
+        "end_frame": 497
+      },
+      {
+        "word": "eram",
+        "start_frame": 497,
+        "end_frame": 507
+      },
+      {
+        "word": "comprimidas",
+        "start_frame": 507,
+        "end_frame": 530
+      },
+      {
+        "word": "em",
+        "start_frame": 530,
+        "end_frame": 535
+      },
+      {
+        "word": "uma",
+        "start_frame": 535,
+        "end_frame": 539
+      },
+      {
+        "word": "única",
+        "start_frame": 539,
+        "end_frame": 547
+      },
+      {
+        "word": "chamada",
+        "start_frame": 547,
+        "end_frame": 561
+      },
+      {
+        "word": "de",
+        "start_frame": 561,
+        "end_frame": 565
+      },
+      {
+        "word": "desenho",
+        "start_frame": 565,
+        "end_frame": 577
+      },
+      {
+        "word": "simplificada,",
+        "start_frame": 577,
+        "end_frame": 600
+      },
+      {
+        "word": "salpicada",
+        "start_frame": 605,
+        "end_frame": 625
+      },
+      {
+        "word": "por",
+        "start_frame": 625,
+        "end_frame": 631
+      },
+      {
+        "word": "dezenas",
+        "start_frame": 631,
+        "end_frame": 649
+      },
+      {
+        "word": "de",
+        "start_frame": 649,
+        "end_frame": 653
+      },
+      {
+        "word": "milhares",
+        "start_frame": 653,
+        "end_frame": 668
+      },
+      {
+        "word": "de",
+        "start_frame": 668,
+        "end_frame": 672
+      },
+      {
+        "word": "luzes",
+        "start_frame": 672,
+        "end_frame": 688
+      },
+      {
+        "word": "reais",
+        "start_frame": 688,
+        "end_frame": 700
+      },
+      {
+        "word": "feitas",
+        "start_frame": 700,
+        "end_frame": 717
+      },
+      {
+        "word": "em",
+        "start_frame": 717,
+        "end_frame": 723
+      },
+      {
+        "word": "quadradinhos",
+        "start_frame": 723,
+        "end_frame": 742
+      },
+      {
+        "word": "de",
+        "start_frame": 742,
+        "end_frame": 749
+      },
+      {
+        "word": "32x32,",
+        "start_frame": 749,
+        "end_frame": 789
+      },
+      {
+        "word": "agrupados",
+        "start_frame": 799,
+        "end_frame": 814
+      },
+      {
+        "word": "de",
+        "start_frame": 814,
+        "end_frame": 818
+      },
+      {
+        "word": "uma",
+        "start_frame": 818,
+        "end_frame": 821
+      },
+      {
+        "word": "vez",
+        "start_frame": 821,
+        "end_frame": 827
+      },
+      {
+        "word": "só,",
+        "start_frame": 827,
+        "end_frame": 835
+      },
+      {
+        "word": "que",
+        "start_frame": 837,
+        "end_frame": 841
+      },
+      {
+        "word": "só",
+        "start_frame": 843,
+        "end_frame": 848
+      },
+      {
+        "word": "viravam",
+        "start_frame": 848,
+        "end_frame": 863
+      },
+      {
+        "word": "postes",
+        "start_frame": 863,
+        "end_frame": 881
+      },
+      {
+        "word": "e",
+        "start_frame": 881,
+        "end_frame": 884
+      },
+      {
+        "word": "faróis",
+        "start_frame": 884,
+        "end_frame": 898
+      },
+      {
+        "word": "de",
+        "start_frame": 898,
+        "end_frame": 902
+      },
+      {
+        "word": "verdade",
+        "start_frame": 902,
+        "end_frame": 915
+      },
+      {
+        "word": "quando",
+        "start_frame": 915,
+        "end_frame": 926
+      },
+      {
+        "word": "você",
+        "start_frame": 926,
+        "end_frame": 935
+      },
+      {
+        "word": "descia",
+        "start_frame": 935,
+        "end_frame": 953
+      },
+      {
+        "word": "perto",
+        "start_frame": 953,
+        "end_frame": 963
+      },
+      {
+        "word": "do",
+        "start_frame": 963,
+        "end_frame": 970
+      },
+      {
+        "word": "chão.",
+        "start_frame": 970,
+        "end_frame": 979
+      },
+      {
+        "word": "E",
+        "start_frame": 985,
+        "end_frame": 987
+      },
+      {
+        "word": "se",
+        "start_frame": 987,
+        "end_frame": 990
+      },
+      {
+        "word": "você",
+        "start_frame": 990,
+        "end_frame": 997
+      },
+      {
+        "word": "subisse",
+        "start_frame": 997,
+        "end_frame": 1015
+      },
+      {
+        "word": "no",
+        "start_frame": 1015,
+        "end_frame": 1019
+      },
+      {
+        "word": "avião",
+        "start_frame": 1019,
+        "end_frame": 1028
+      },
+      {
+        "word": "como",
+        "start_frame": 1028,
+        "end_frame": 1037
+      },
+      {
+        "word": "o",
+        "start_frame": 1037,
+        "end_frame": 1043
+      },
+      {
+        "word": "Cuban",
+        "start_frame": 1043,
+        "end_frame": 1052
+      },
+      {
+        "word": "800",
+        "start_frame": 1052,
+        "end_frame": 1065
+      },
+      {
+        "word": "ou",
+        "start_frame": 1065,
+        "end_frame": 1078
+      },
+      {
+        "word": "um",
+        "start_frame": 1078,
+        "end_frame": 1082
+      },
+      {
+        "word": "jato",
+        "start_frame": 1082,
+        "end_frame": 1093
+      },
+      {
+        "word": "em",
+        "start_frame": 1093,
+        "end_frame": 1097
+      },
+      {
+        "word": "velocidade",
+        "start_frame": 1097,
+        "end_frame": 1107
+      },
+      {
+        "word": "máxima,",
+        "start_frame": 1107,
+        "end_frame": 1129
+      },
+      {
+        "word": "o",
+        "start_frame": 1133,
+        "end_frame": 1134
+      },
+      {
+        "word": "jogo",
+        "start_frame": 1133,
+        "end_frame": 1138
+      },
+      {
+        "word": "ativava",
+        "start_frame": 1138,
+        "end_frame": 1155
+      },
+      {
+        "word": "outra",
+        "start_frame": 1162,
+        "end_frame": 1170
+      },
+      {
+        "word": "trava",
+        "start_frame": 1170,
+        "end_frame": 1178
+      },
+      {
+        "word": "discreta.",
+        "start_frame": 1178,
+        "end_frame": 1197
+      },
+      {
+        "word": "Ele",
+        "start_frame": 1201,
+        "end_frame": 1205
+      },
+      {
+        "word": "reduzia",
+        "start_frame": 1205,
+        "end_frame": 1224
+      },
+      {
+        "word": "automaticamente",
+        "start_frame": 1224,
+        "end_frame": 1252
+      },
+      {
+        "word": "o",
+        "start_frame": 1252,
+        "end_frame": 1257
+      },
+      {
+        "word": "detalhe",
+        "start_frame": 1257,
+        "end_frame": 1270
+      },
+      {
+        "word": "das",
+        "start_frame": 1270,
+        "end_frame": 1275
+      },
+      {
+        "word": "malhas",
+        "start_frame": 1275,
+        "end_frame": 1288
+      },
+      {
+        "word": "no",
+        "start_frame": 1288,
+        "end_frame": 1294
+      },
+      {
+        "word": "ar",
+        "start_frame": 1294,
+        "end_frame": 1300
+      },
+      {
+        "word": "para",
+        "start_frame": 1300,
+        "end_frame": 1305
+      },
+      {
+        "word": "não",
+        "start_frame": 1305,
+        "end_frame": 1310
+      },
+      {
+        "word": "saturar",
+        "start_frame": 1310,
+        "end_frame": 1323
+      },
+      {
+        "word": "os",
+        "start_frame": 1323,
+        "end_frame": 1328
+      },
+      {
+        "word": "9",
+        "start_frame": 1328,
+        "end_frame": 1334
+      },
+      {
+        "word": "MB",
+        "start_frame": 1334,
+        "end_frame": 1348
+      },
+      {
+        "word": "por",
+        "start_frame": 1348,
+        "end_frame": 1360
+      },
+      {
+        "word": "segundo",
+        "start_frame": 1360,
+        "end_frame": 1370
+      },
+      {
+        "word": "do",
+        "start_frame": 1370,
+        "end_frame": 1376
+      },
+      {
+        "word": "Blu-ray",
+        "start_frame": 1376,
+        "end_frame": 1382
+      },
+      {
+        "word": "Mas",
+        "start_frame": 1393,
+        "end_frame": 1398
+      },
+      {
+        "word": "o",
+        "start_frame": 1398,
+        "end_frame": 1402
+      },
+      {
+        "word": "disfarce",
+        "start_frame": 1402,
+        "end_frame": 1414
+      },
+      {
+        "word": "mais",
+        "start_frame": 1414,
+        "end_frame": 1421
+      },
+      {
+        "word": "elegante",
+        "start_frame": 1421,
+        "end_frame": 1435
+      },
+      {
+        "word": "da",
+        "start_frame": 1435,
+        "end_frame": 1440
+      },
+      {
+        "word": "memória",
+        "start_frame": 1440,
+        "end_frame": 1451
+      },
+      {
+        "word": "estava",
+        "start_frame": 1451,
+        "end_frame": 1463
+      },
+      {
+        "word": "no",
+        "start_frame": 1463,
+        "end_frame": 1468
+      },
+      {
+        "word": "recurso",
+        "start_frame": 1468,
+        "end_frame": 1484
+      },
+      {
+        "word": "que",
+        "start_frame": 1484,
+        "end_frame": 1488
+      },
+      {
+        "word": "virou",
+        "start_frame": 1488,
+        "end_frame": 1495
+      },
+      {
+        "word": "a",
+        "start_frame": 1495,
+        "end_frame": 1499
+      },
+      {
+        "word": "cara",
+        "start_frame": 1499,
+        "end_frame": 1505
+      },
+      {
+        "word": "do",
+        "start_frame": 1505,
+        "end_frame": 1510
+      },
+      {
+        "word": "jogo,",
+        "start_frame": 1510,
+        "end_frame": 1519
+      },
+      {
+        "word": "trocar",
+        "start_frame": 1522,
+        "end_frame": 1530
+      },
+      {
+        "word": "entre",
+        "start_frame": 1530,
+        "end_frame": 1537
+      },
+      {
+        "word": "Michael,",
+        "start_frame": 1537,
+        "end_frame": 1550
+      },
+      {
+        "word": "Franklin",
+        "start_frame": 1561,
+        "end_frame": 1570
+      },
+      {
+        "word": "e",
+        "start_frame": 1570,
+        "end_frame": 1582
+      },
+      {
+        "word": "Trevor.",
+        "start_frame": 1582,
+        "end_frame": 1591
+      },
+      {
+        "word": "Quando",
+        "start_frame": 1591,
+        "end_frame": 1603
+      },
+      {
+        "word": "a",
+        "start_frame": 1603,
+        "end_frame": 1608
+      },
+      {
+        "word": "câmera",
+        "start_frame": 1608,
+        "end_frame": 1619
+      },
+      {
+        "word": "disparava",
+        "start_frame": 1619,
+        "end_frame": 1643
+      },
+      {
+        "word": "para",
+        "start_frame": 1643,
+        "end_frame": 1648
+      },
+      {
+        "word": "o",
+        "start_frame": 1648,
+        "end_frame": 1649
+      },
+      {
+        "word": "céu",
+        "start_frame": 1649,
+        "end_frame": 1657
+      },
+      {
+        "word": "em",
+        "start_frame": 1657,
+        "end_frame": 1662
+      },
+      {
+        "word": "três",
+        "start_frame": 1662,
+        "end_frame": 1672
+      },
+      {
+        "word": "ou",
+        "start_frame": 1672,
+        "end_frame": 1675
+      },
+      {
+        "word": "quatro",
+        "start_frame": 1675,
+        "end_frame": 1684
+      },
+      {
+        "word": "estágios",
+        "start_frame": 1684,
+        "end_frame": 1701
+      },
+      {
+        "word": "até",
+        "start_frame": 1701,
+        "end_frame": 1708
+      },
+      {
+        "word": "o",
+        "start_frame": 1708,
+        "end_frame": 1711
+      },
+      {
+        "word": "satélite",
+        "start_frame": 1711,
+        "end_frame": 1729
+      },
+      {
+        "word": "mergulhava",
+        "start_frame": 1729,
+        "end_frame": 1750
+      },
+      {
+        "word": "no",
+        "start_frame": 1750,
+        "end_frame": 1754
+      },
+      {
+        "word": "outro",
+        "start_frame": 1754,
+        "end_frame": 1762
+      },
+      {
+        "word": "lado",
+        "start_frame": 1762,
+        "end_frame": 1768
+      },
+      {
+        "word": "do",
+        "start_frame": 1768,
+        "end_frame": 1774
+      },
+      {
+        "word": "estado,",
+        "start_frame": 1774,
+        "end_frame": 1786
+      },
+      {
+        "word": "aquela",
+        "start_frame": 1793,
+        "end_frame": 1798
+      },
+      {
+        "word": "animação",
+        "start_frame": 1798,
+        "end_frame": 1815
+      },
+      {
+        "word": "servia",
+        "start_frame": 1815,
+        "end_frame": 1831
+      },
+      {
+        "word": "de",
+        "start_frame": 1831,
+        "end_frame": 1832
+      },
+      {
+        "word": "pausa",
+        "start_frame": 1832,
+        "end_frame": 1845
+      },
+      {
+        "word": "disfarçada",
+        "start_frame": 1845,
+        "end_frame": 1870
+      },
+      {
+        "word": "para",
+        "start_frame": 1870,
+        "end_frame": 1879
+      },
+      {
+        "word": "esvaziar",
+        "start_frame": 1879,
+        "end_frame": 1900
+      },
+      {
+        "word": "a",
+        "start_frame": 1900,
+        "end_frame": 1901
+      },
+      {
+        "word": "memória",
+        "start_frame": 1901,
+        "end_frame": 1912
+      },
+      {
+        "word": "RAM",
+        "start_frame": 1912,
+        "end_frame": 1924
+      },
+      {
+        "word": "do",
+        "start_frame": 1924,
+        "end_frame": 1927
+      },
+      {
+        "word": "bairro",
+        "start_frame": 1927,
+        "end_frame": 1933
+      },
+      {
+        "word": "antigo",
+        "start_frame": 1933,
+        "end_frame": 1949
+      },
+      {
+        "word": "e",
+        "start_frame": 1949,
+        "end_frame": 1955
+      },
+      {
+        "word": "encher",
+        "start_frame": 1955,
+        "end_frame": 1961
+      },
+      {
+        "word": "tudo",
+        "start_frame": 1961,
+        "end_frame": 1971
+      },
+      {
+        "word": "com",
+        "start_frame": 1971,
+        "end_frame": 1976
+      },
+      {
+        "word": "o",
+        "start_frame": 1976,
+        "end_frame": 1978
+      },
+      {
+        "word": "novo",
+        "start_frame": 1978,
+        "end_frame": 1982
+      },
+      {
+        "word": "setor,",
+        "start_frame": 1982,
+        "end_frame": 1997
+      },
+      {
+        "word": "sem",
+        "start_frame": 1999,
+        "end_frame": 2006
+      },
+      {
+        "word": "quebrar",
+        "start_frame": 2006,
+        "end_frame": 2018
+      },
+      {
+        "word": "a",
+        "start_frame": 2018,
+        "end_frame": 2023
+      },
+      {
+        "word": "imersão",
+        "start_frame": 2023,
+        "end_frame": 2039
+      },
+      {
+        "word": "com",
+        "start_frame": 2039,
+        "end_frame": 2045
+      },
+      {
+        "word": "a",
+        "start_frame": 2045,
+        "end_frame": 2048
+      },
+      {
+        "word": "barra",
+        "start_frame": 2048,
+        "end_frame": 2057
+      },
+      {
+        "word": "de",
+        "start_frame": 2057,
+        "end_frame": 2060
+      },
+      {
+        "word": "carregamento,",
+        "start_frame": 2060,
+        "end_frame": 2079
+      },
+      {
+        "word": "provando",
+        "start_frame": 2084,
+        "end_frame": 2095
+      },
+      {
+        "word": "que...",
+        "start_frame": 2095,
+        "end_frame": 2100
+      }
+    ],
+    "scenes": [
+      {
+        "id": "17_b4_intervention_3_freeze_punchin_reflections",
+        "src": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/17_b4_intervention_3_freeze_punchin_reflections.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 102,
+        "start_frame": 0,
+        "end_frame": 98,
+        "scene_label": "TROCA DE PERSONAGEM • LOADING OCULTO"
+      },
+      {
+        "id": "14_b3_gta5_ps3_character_switch_satellite_zoom",
+        "src": "broll/gta5_ps3/14_b3_gta5_ps3_character_switch_satellite_zoom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/14_b3_gta5_ps3_character_switch_satellite_zoom.mp4",
+        "background_clip_frames": 444,
+        "clip_frames": 100,
+        "start_frame": 98,
+        "end_frame": 194,
+        "scene_label": "ZOOM NO SATÉLITE LIMPAVA A RAM"
+      },
+      {
+        "id": "24_b6_gta5_ps3_night_drive_vinewood_legacy",
+        "src": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 135,
+        "start_frame": 194,
+        "end_frame": 325,
+        "scene_label": "VINEWOOD HILLS À NOITE NO PS3"
+      },
+      {
+        "id": "12_b3_intervention_2_freeze_punchin_vinewood_lod",
+        "src": "broll/gta5_ps3/12_b3_intervention_2_freeze_punchin_vinewood_lod.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/12_b3_intervention_2_freeze_punchin_vinewood_lod.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 97,
+        "start_frame": 325,
+        "end_frame": 418,
+        "scene_label": "HORIZONTE ILUMINADO SEM CARREGAR"
+      },
+      {
+        "id": "05_b1_gta5_ps3_highway_sunset_chase",
+        "src": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/05_b1_gta5_ps3_highway_sunset_chase.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 114,
+        "start_frame": 418,
+        "end_frame": 528,
+        "scene_label": "VINEWOOD HILLS • CADEIAS GIGANTES"
+      },
+      {
+        "id": "courreges_vinewood_terrain",
+        "src": "broll/gta5_ps3/courreges_vinewood_terrain.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/16_b4_gta5_ps3_clouds_sun_shadows.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 104,
+        "start_frame": 528,
+        "end_frame": 602,
+        "scene_label": "1 ÚNICA DRAW CALL SIMPLIFICADA"
+      },
+      {
+        "id": "courreges_light_quads",
+        "src": "broll/gta5_ps3/courreges_light_quads.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/09_b2_gta5_ps3_usb_and_psn_warning.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 126,
+        "start_frame": 602,
+        "end_frame": 698,
+        "scene_label": "DEZENAS DE MILHARES DE LUZES"
+      },
+      {
+        "id": "courreges_light_wireframe",
+        "src": "broll/gta5_ps3/courreges_light_wireframe.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/02_b1_gta5_360_popin_pier_glitch_preview.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 168,
+        "start_frame": 698,
+        "end_frame": 836,
+        "scene_label": "QUADRADINHOS 32×32 AGRUPADOS"
+      },
+      {
+        "id": "19_b5_gta5_ps3_traffic_clones_and_pedestrians",
+        "src": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 150,
+        "start_frame": 836,
+        "end_frame": 982,
+        "scene_label": "POSTES E FARÓIS SÓ PERTO DO CHÃO"
+      },
+      {
+        "id": "11_b3_gta5_ps3_cuban800_vinewood_flight",
+        "src": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/11_b3_gta5_ps3_cuban800_vinewood_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 152,
+        "start_frame": 982,
+        "end_frame": 1130,
+        "scene_label": "CUBAN 800 E JATOS NO CÉU"
+      },
+      {
+        "id": "13_b3_gta5_ps3_jet_high_speed_flight",
+        "src": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/13_b3_gta5_ps3_jet_high_speed_flight.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 73,
+        "start_frame": 1130,
+        "end_frame": 1199,
+        "scene_label": "TRAVA DISCRETA DE VELOCIDADE"
+      },
+      {
+        "id": "courreges_reversed_z_depth",
+        "src": "broll/gta5_ps3/courreges_reversed_z_depth.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/08_b2_gta5_360_missing_pier_ferris_wheel_popin.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 129,
+        "start_frame": 1199,
+        "end_frame": 1298,
+        "scene_label": "DETALHE DAS MALHAS REDUZIDO NO AR"
+      },
+      {
+        "id": "doc_alastair_macgregor_gdc2014",
+        "src": "broll/gta5_ps3/doc_alastair_macgregor_gdc2014.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_alastair_macgregor_gdc2014.mp4",
+        "background_clip_frames": 351,
+        "clip_frames": 95,
+        "start_frame": 1298,
+        "end_frame": 1389,
+        "scene_label": "POUPANDO OS 9 MB/S DO BLU-RAY"
+      },
+      {
+        "id": "aaron_garbut_rockstar_north",
+        "src": "broll/gta5_ps3/aaron_garbut_rockstar_north.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/21_b5_intervention_4_split_ps3_vs_360_ground.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 161,
+        "start_frame": 1389,
+        "end_frame": 1520,
+        "scene_label": "O DISFARCE MAIS ELEGANTE DA RAM"
+      },
+      {
+        "id": "15_b4_gta5_ps3_tunnel_exit_hdr_bloom",
+        "src": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 73,
+        "start_frame": 1520,
+        "end_frame": 1589,
+        "scene_label": "MICHAEL, FRANKLIN E TREVOR"
+      },
+      {
+        "id": "01_b1_gta5_ps3_los_santos_skyline_aerial",
+        "src": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/01_b1_gta5_ps3_los_santos_skyline_aerial.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 113,
+        "start_frame": 1589,
+        "end_frame": 1698,
+        "scene_label": "CÂMERA SUBIA AO CÉU EM 4 ESTÁGIOS"
+      },
+      {
+        "id": "hf_diagram_gta5_vinewood_lod",
+        "src": "broll/gta5_ps3/hf_diagram_gta5_vinewood_lod.mp4",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/18_b4_gta5_ps3_ocean_pool_and_franklin_mirror.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 170,
+        "start_frame": 1698,
+        "end_frame": 1868,
+        "scene_label": "DIAGRAMA • ZOOM ESVAZIAVA A RAM"
+      },
+      {
+        "id": "doc_rockstar_north_studio_archive",
+        "src": "broll/gta5_ps3/doc_rockstar_north_studio_archive.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/doc_rockstar_north_studio_archive.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 133,
+        "start_frame": 1868,
+        "end_frame": 1997,
+        "scene_label": "LIMPA BAIRRO ANTIGO • CARREGA NOVO"
+      },
+      {
+        "id": "06_b2_gta5_ps3_beach_pier_opening",
+        "src": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "media_type": "video",
+        "background_video": "broll/gta5_ps3/06_b2_gta5_ps3_beach_pier_opening.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 87,
+        "start_frame": 1997,
+        "end_frame": 2080,
+        "scene_label": "ZERO BARRA DE CARREGAMENTO"
+      },
+      {
+        "id": "10_b2_aaron_garbut_rockstar_north_blur",
+        "src": "broll/gta5_ps3/10_b2_aaron_garbut_rockstar_north_blur.jpg",
+        "media_type": "image",
+        "background_video": "broll/gta5_ps3/20_b5_gta5_ps3_oneil_farm_explosion_20fps.mp4",
+        "background_clip_frames": 413,
+        "clip_frames": 58,
+        "start_frame": 2080,
+        "end_frame": 2108,
+        "scene_label": "ENGENHARIA INVISÍVEL NO PS3"
+      }
+    ]
+  }
+]

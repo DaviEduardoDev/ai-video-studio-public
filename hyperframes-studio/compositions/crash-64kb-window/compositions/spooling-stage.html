@@ -1,0 +1,1063 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Silkscreen';
+      src: url('assets/fonts/Silkscreen-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'Silkscreen';
+      src: url('assets/fonts/Silkscreen-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'VT323';
+      src: url('assets/fonts/VT323-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background:
+        linear-gradient(rgba(28, 36, 52, 0.55) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(28, 36, 52, 0.55) 1px, transparent 1px),
+        #0d1117;
+      background-size: 32px 32px, 32px 32px, 100% 100%;
+      color: #f5f7fa;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      padding: 36px 52px 38px 52px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-sizing: border-box;
+    }
+
+    #root * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    /* Faixa superior inspirada diretamente no banner Bear Pixel BR */
+    .bp-header {
+      position: relative;
+      background: #141923;
+      border: 2px solid #2c364a;
+      border-radius: 2px;
+      padding: 20px 28px 22px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .bp-header-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .bp-brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .bp-mascot-chip {
+      width: 30px;
+      height: 30px;
+      image-rendering: pixelated;
+      flex-shrink: 0;
+    }
+
+    .bp-brand-name {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 1px;
+      color: #cfcb7b;
+    }
+
+    .bp-meta-sep {
+      color: #9ca7b8;
+      font-weight: 700;
+    }
+
+    .bp-topic-tag {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      color: #9ca7b8;
+      text-transform: uppercase;
+    }
+
+    .bp-right-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Assinatura xadrez 2-tons do boné do mascote Bear Pixel BR */
+    .bp-checker-strip {
+      width: 72px;
+      height: 8px;
+      background-image: repeating-conic-gradient(#df7126 0% 25%, #bd8966 0% 50%);
+      background-size: 8px 8px;
+      image-rendering: pixelated;
+    }
+
+    .bp-spec-readout {
+      font-family: 'VT323', monospace;
+      font-size: 27px;
+      line-height: 1;
+      letter-spacing: 0.8px;
+      color: #dfd782;
+    }
+
+    .bp-title {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 38px;
+      line-height: 1.18;
+      letter-spacing: 0.6px;
+      color: #f5f7fa;
+      text-shadow: 4px 4px 0px #000000;
+    }
+
+    .bp-title-accent {
+      color: #e86f24;
+    }
+
+    .bp-header-rule {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 4px;
+      background: #e86f24;
+      transform-origin: left center;
+    }
+
+    /* Bloco principal do diagrama de hardware */
+    .bp-spool-panel {
+      background: #141923;
+      border: 2px solid #2c364a;
+      border-radius: 2px;
+      padding: 20px 26px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .bp-panel-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(245, 247, 250, 0.1);
+    }
+
+    .bp-panel-kicker {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.6px;
+      color: #cfcb7b;
+    }
+
+    .bp-panel-sub {
+      font-size: 18px;
+      font-weight: 600;
+      color: #9ca7b8;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bp-flow {
+      display: flex;
+      align-items: stretch;
+      gap: 16px;
+    }
+
+    /* Modulo esquerdo: CD-ROM 2X em estilo DevKit */
+    .bp-cd-card {
+      width: 326px;
+      flex-shrink: 0;
+      background: #1a212e;
+      border: 1.5px solid #2c364a;
+      border-left: 4px solid #e86f24;
+      border-radius: 2px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .bp-cd-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .bp-cd-title {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 20px;
+      color: #cfcb7b;
+      letter-spacing: 0.5px;
+    }
+
+    .bp-cd-rate {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 1.15;
+      color: #f5f7fa;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bp-cd-ledger {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid rgba(245, 247, 250, 0.1);
+    }
+
+    .bp-cd-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(245, 247, 250, 0.08);
+      font-size: 18px;
+    }
+
+    .bp-cd-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .bp-cd-k {
+      color: #9ca7b8;
+      font-weight: 500;
+    }
+
+    .bp-cd-v {
+      color: #f5f7fa;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bp-cd-v.accent {
+      color: #cfcb7b;
+    }
+
+    /* Barramento hairline + pulso unico (padrao diagram.css) */
+    .bp-bus {
+      width: 96px;
+      flex-shrink: 0;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bp-bus-svg {
+      width: 100%;
+      height: 56px;
+      overflow: visible;
+    }
+
+    .bp-pkt {
+      position: absolute;
+      left: 0;
+      padding: 4px 9px;
+      border-radius: 2px;
+      background: #e86f24;
+      border: 1.5px solid #cfcb7b;
+      color: #0d1117;
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.4px;
+      box-shadow: 3px 3px 0px #000000;
+    }
+
+    /* Trilho de RAM (ENTORNO DE CRASH) */
+    .bp-ram-shell {
+      flex: 1;
+      background: #0f141d;
+      border: 1.5px solid #2c364a;
+      border-radius: 2px;
+      padding: 16px 20px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .bp-ram-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .bp-ram-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: #9ca7b8;
+      text-transform: uppercase;
+    }
+
+    .bp-step-badge {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1;
+      padding: 8px 14px;
+      border-radius: 2px;
+      background: #e86f24;
+      color: #0d1117;
+      box-shadow: 3px 3px 0px #000000;
+    }
+
+    .bp-viewport {
+      position: relative;
+      height: 218px;
+      overflow: hidden;
+    }
+
+    /* Janela delimitadora #CFCB7B com cantoneiras laranja */
+    .bp-bracket {
+      position: absolute;
+      top: 0;
+      left: 204px;
+      width: 808px;
+      height: 216px;
+      border: 3px solid #cfcb7b;
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .bp-bracket-pin {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #e86f24;
+    }
+
+    .bp-bracket-pin.tl { top: -3px; left: -3px; }
+    .bp-bracket-pin.tr { top: -3px; right: -3px; }
+    .bp-bracket-pin.bl { bottom: -3px; left: -3px; }
+    .bp-bracket-pin.br { bottom: -3px; right: -3px; }
+
+    .bp-rail {
+      position: absolute;
+      top: 12px;
+      left: 10px;
+      display: flex;
+      gap: 14px;
+    }
+
+    .bp-chunk {
+      width: 188px;
+      height: 192px;
+      flex-shrink: 0;
+      border-radius: 2px;
+      padding: 13px 14px;
+      border: 1.5px solid #2c364a;
+      background: #1a212e;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .bp-chunk.discarded {
+      background: #1c1215;
+      border-color: #b91c1c;
+    }
+
+    .bp-chunk.ram-prev,
+    .bp-chunk.ram-next {
+      background: #1a212e;
+      border-color: #3b475e;
+    }
+
+    .bp-chunk.active-crash {
+      background: #211813;
+      border: 2px solid #e86f24;
+      border-top: 5px solid #e86f24;
+    }
+
+    .bp-chunk.preload {
+      background: #161c28;
+      border-color: #64748b;
+    }
+
+    .bp-chunk.ondisc {
+      background: #111620;
+      border: 1.5px dashed #334155;
+    }
+
+    .bp-chunk-id {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 19px;
+      color: #f5f7fa;
+    }
+
+    .bp-chunk-size {
+      font-family: 'VT323', monospace;
+      font-size: 26px;
+      line-height: 1.05;
+      color: #9ca7b8;
+      margin-top: 3px;
+    }
+
+    .bp-chunk-pill {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 7px 6px;
+      border-radius: 2px;
+      text-align: center;
+      letter-spacing: 0.3px;
+    }
+
+    .discarded .bp-chunk-pill    { background: #b91c1c; color: #ffffff; }
+    .ram-prev .bp-chunk-pill     { background: #263042; color: #f5f7fa; }
+    .active-crash .bp-chunk-pill { background: #e86f24; color: #0d1117; }
+    .ram-next .bp-chunk-pill     { background: #263042; color: #f5f7fa; }
+    .preload .bp-chunk-pill      { background: #141923; border: 1.5px solid #cfcb7b; color: #cfcb7b; }
+    .ondisc .bp-chunk-pill       { background: #1c2432; color: #9ca7b8; }
+
+    .bp-chunk-note {
+      font-size: 18px;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .active-crash .bp-chunk-note {
+      color: #cfcb7b;
+    }
+
+    /* Linha inferior: Ledger tecnico + Telemetria (maximo 2 niveis) */
+    .bp-bottom {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 20px;
+    }
+
+    .bp-panel {
+      border-radius: 2px;
+      padding: 22px 26px;
+      background: #141923;
+      border: 2px solid #2c364a;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bp-panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(245, 247, 250, 0.12);
+    }
+
+    .bp-panel-head {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 19px;
+      line-height: 1.2;
+      color: #f5f7fa;
+      letter-spacing: 0.4px;
+    }
+
+    .bp-panel-head span {
+      color: #cfcb7b;
+    }
+
+    .bp-danger-tag {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 2px;
+      background: #2b1316;
+      border: 1px solid #e04f44;
+      color: #fca5a5;
+    }
+
+    /* Ledger sem caixas triplamente aninhadas */
+    .bp-ledger-list {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-evenly;
+    }
+
+    .bp-ledger-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(245, 247, 250, 0.08);
+    }
+
+    .bp-ledger-item:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .bp-ledger-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .bp-icon-tile {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      background: #1a212e;
+      border: 1.5px solid #2c364a;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bp-item-t {
+      font-size: 20px;
+      font-weight: 700;
+      color: #f5f7fa;
+      margin-bottom: 2px;
+    }
+
+    .bp-item-s {
+      font-size: 18px;
+      color: #9ca7b8;
+    }
+
+    .bp-item-code {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      color: #cfcb7b;
+      flex-shrink: 0;
+      letter-spacing: 0.4px;
+    }
+
+    /* Telemetria Sony vs Crash */
+    .bp-chart {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin: 14px 0 12px 0;
+    }
+
+    .bp-bar-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .bp-bar-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .bp-bar-label {
+      font-size: 19px;
+      font-weight: 700;
+      color: #f5f7fa;
+    }
+
+    .bp-bar-val {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 22px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bp-bar-val.sony  { color: #cfcb7b; }
+    .bp-bar-val.crash { color: #fca5a5; }
+
+    .bp-bar-track {
+      position: relative;
+      height: 44px;
+      border-radius: 2px;
+      background: #0f141d;
+      border: 1.5px solid #2c364a;
+      overflow: hidden;
+    }
+
+    .bp-bar-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      transform-origin: left center;
+    }
+
+    .bp-bar-fill.sony {
+      width: 58.33%;
+      background: #cfcb7b;
+    }
+
+    /* Hard stop visual no ponto exato do limite Sony (58.33%) */
+    .bp-bar-fill.crash {
+      width: 100%;
+      background: linear-gradient(
+        90deg,
+        #e86f24 0%,
+        #e86f24 58.33%,
+        #e04f44 58.33%,
+        #e04f44 100%
+      );
+    }
+
+    .bp-marker {
+      position: absolute;
+      left: 58.33%;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: #f5f7fa;
+    }
+
+    .bp-stress-foot {
+      padding-top: 12px;
+      border-top: 1px solid rgba(245, 247, 250, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .bp-stress-note {
+      font-size: 18px;
+      color: #9ca7b8;
+      line-height: 1.3;
+    }
+
+    .bp-stress-note strong {
+      color: #f5f7fa;
+    }
+  </style>
+
+  <div id="root" data-composition-id="spooling-stage" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL LAB</span>
+          <span class="bp-meta-sep">//</span>
+          <span class="bp-topic-tag">Engenharia PlayStation 1</span>
+        </div>
+        <div class="bp-right-meta">
+          <div class="bp-checker-strip" aria-hidden="true"></div>
+          <span class="bp-spec-readout">RAM 2 MB  •  BLOCOS DE 64 KB</span>
+        </div>
+      </div>
+      <h1 id="hf-title" class="bp-title">
+        A JANELA MÓVEL DE <span class="bp-title-accent">64 KB</span> NA RAM DO PS1
+      </h1>
+      <div id="hf-rule" class="bp-header-rule"></div>
+    </header>
+
+    <section id="hf-spool" class="bp-spool-panel">
+      <div class="bp-panel-bar">
+        <span class="bp-panel-kicker">SPOOLING CONTÍNUO DO CD PARA A MEMÓRIA</span>
+        <span class="bp-panel-sub">FASES &gt;100 MB RODANDO EM 2 MB SEM TELA DE LOADING</span>
+      </div>
+
+      <div class="bp-flow">
+        <div class="bp-cd-card">
+          <div class="bp-cd-head">
+            <div class="bp-cd-title">CD-ROM 2X</div>
+            <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+              <g id="hf-cd-disc">
+                <circle cx="21" cy="21" r="16" fill="#141923" stroke="#9ca7b8" stroke-width="2" />
+                <circle cx="21" cy="21" r="10" fill="none" stroke="#cfcb7b" stroke-width="1.5" stroke-dasharray="10 6" />
+                <circle cx="21" cy="21" r="4" fill="#0d1117" stroke="#e86f24" stroke-width="2.5" />
+              </g>
+            </svg>
+          </div>
+          <div class="bp-cd-rate">300 KB / s</div>
+          <div class="bp-cd-ledger">
+            <div class="bp-cd-row">
+              <span class="bp-cd-k">Página fixa</span>
+              <span class="bp-cd-v accent">64 KB</span>
+            </div>
+            <div class="bp-cd-row">
+              <span class="bp-cd-k">Leitura</span>
+              <span class="bp-cd-v">Em sequência</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-bus" data-layout-allow-overflow>
+          <svg class="bp-bus-svg" viewBox="0 0 96 56" aria-hidden="true">
+            <line x1="0" y1="28" x2="78" y2="28" stroke="#2c364a" stroke-width="3" />
+            <line id="hf-bus-comet" x1="0" y1="28" x2="78" y2="28" stroke="#e86f24" stroke-width="3" stroke-dasharray="28 60" />
+            <polygon points="78,19 94,28 78,37" fill="#e86f24" />
+          </svg>
+          <div id="hf-pkt-1" class="bp-pkt" data-layout-ignore>64K</div>
+          <div id="hf-pkt-2" class="bp-pkt" data-layout-ignore>64K</div>
+        </div>
+
+        <div class="bp-ram-shell">
+          <div class="bp-ram-top">
+            <div class="bp-ram-title">
+              JANELA ATIVA NA RAM DE 2 MB (ENTORNO DE CRASH)
+            </div>
+            <div id="hf-step-badge" class="bp-step-badge">BLOCO #14 ATIVO</div>
+          </div>
+
+          <div class="bp-viewport">
+            <div id="hf-bracket" class="bp-bracket" data-layout-ignore>
+              <span class="bp-bracket-pin tl"></span>
+              <span class="bp-bracket-pin tr"></span>
+              <span class="bp-bracket-pin bl"></span>
+              <span class="bp-bracket-pin br"></span>
+            </div>
+            <div id="hf-rail" class="bp-rail" data-layout-allow-overflow>
+              <div id="hf-chunk-12" class="bp-chunk discarded" data-layout-ignore>
+                <div>
+                  <div class="bp-chunk-id">#12</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div class="bp-chunk-pill">DESCARTADO</div>
+                <div class="bp-chunk-note">Ficou para trás</div>
+              </div>
+              <div id="hf-chunk-13" class="bp-chunk ram-prev">
+                <div>
+                  <div class="bp-chunk-id">#13</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div id="hf-pill-13" class="bp-chunk-pill">NA RAM</div>
+                <div id="hf-note-13" class="bp-chunk-note">Reverso rápido</div>
+              </div>
+              <div id="hf-chunk-14" class="bp-chunk active-crash">
+                <div>
+                  <div class="bp-chunk-id">#14</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div id="hf-pill-14" class="bp-chunk-pill">CRASH ATIVO</div>
+                <div id="hf-note-14" class="bp-chunk-note">Posição atual</div>
+              </div>
+              <div id="hf-chunk-15" class="bp-chunk ram-next">
+                <div>
+                  <div class="bp-chunk-id">#15</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div id="hf-pill-15" class="bp-chunk-pill">NA RAM</div>
+                <div id="hf-note-15" class="bp-chunk-note">Pronto à frente</div>
+              </div>
+              <div id="hf-chunk-16" class="bp-chunk preload">
+                <div>
+                  <div class="bp-chunk-id">#16</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div id="hf-pill-16" class="bp-chunk-pill">PRÉ-CARGA</div>
+                <div id="hf-note-16" class="bp-chunk-note">Entrando do CD</div>
+              </div>
+              <div id="hf-chunk-17" class="bp-chunk ondisc">
+                <div>
+                  <div class="bp-chunk-id">#17</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div id="hf-pill-17" class="bp-chunk-pill">NO DISCO</div>
+                <div id="hf-note-17" class="bp-chunk-note">Fila da espiral</div>
+              </div>
+              <div id="hf-chunk-18" class="bp-chunk ondisc" data-layout-ignore>
+                <div>
+                  <div class="bp-chunk-id">#18</div>
+                  <div class="bp-chunk-size">64 KB</div>
+                </div>
+                <div class="bp-chunk-pill">NO DISCO</div>
+                <div class="bp-chunk-note">Próximo setor</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bp-bottom">
+      <section id="hf-contents" class="bp-panel">
+        <div class="bp-panel-top">
+          <div class="bp-panel-head">
+            CONTEÚDO DE CADA PÁGINA <span>DE 64 KB</span>
+          </div>
+        </div>
+        <div class="bp-ledger-list">
+          <div id="hf-item-geo" class="bp-ledger-item">
+            <div class="bp-ledger-left">
+              <div class="bp-icon-tile" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <polygon points="12,3 21,9 18,20 6,20 3,9" stroke="#e86f24" stroke-width="2" />
+                  <line x1="12" y1="3" x2="12" y2="20" stroke="#cfcb7b" stroke-width="1.5" />
+                </svg>
+              </div>
+              <div>
+                <div class="bp-item-t">Geometria do cenário</div>
+                <div class="bp-item-s">Polígonos e árvore de visibilidade daquele trecho</div>
+              </div>
+            </div>
+            <span class="bp-item-code">MALHA</span>
+          </div>
+
+          <div id="hf-item-tex" class="bp-ledger-item">
+            <div class="bp-ledger-left">
+              <div class="bp-icon-tile" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="7" height="7" stroke="#cfcb7b" stroke-width="2" />
+                  <rect x="13" y="4" width="7" height="7" fill="#e86f24" />
+                  <rect x="4" y="13" width="7" height="7" fill="#e86f24" />
+                  <rect x="13" y="13" width="7" height="7" stroke="#cfcb7b" stroke-width="2" />
+                </svg>
+              </div>
+              <div>
+                <div class="bp-item-t">Texturas do chunk</div>
+                <div class="bp-item-s">Blocos comprimidos enviados direto para a VRAM</div>
+              </div>
+            </div>
+            <span class="bp-item-code">VRAM</span>
+          </div>
+
+          <div id="hf-item-gool" class="bp-ledger-item">
+            <div class="bp-ledger-left">
+              <div class="bp-icon-tile" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="5" y="5" width="14" height="14" stroke="#e86f24" stroke-width="2" />
+                  <rect x="9" y="9" width="6" height="6" fill="#cfcb7b" />
+                </svg>
+              </div>
+              <div>
+                <div class="bp-item-t">Código GOOL e inimigos</div>
+                <div class="bp-item-s">Caixas TNT, Wumpas e scripts locais da área</div>
+              </div>
+            </div>
+            <span class="bp-item-code">GOOL</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="hf-stress" class="bp-panel">
+        <div class="bp-panel-top">
+          <div class="bp-panel-head">
+            ESTRESSE NO LEITOR <span>DO PS1</span>
+          </div>
+          <span class="bp-danger-tag">USO EXTREMO</span>
+        </div>
+
+        <div class="bp-chart">
+          <div class="bp-bar-wrap">
+            <div class="bp-bar-meta">
+              <span class="bp-bar-label">Limite oficial Sony</span>
+              <span class="bp-bar-val sony">70.000 leituras</span>
+            </div>
+            <div class="bp-bar-track">
+              <div id="hf-sony-bar" class="bp-bar-fill sony"></div>
+              <div class="bp-marker"></div>
+            </div>
+          </div>
+
+          <div class="bp-bar-wrap">
+            <div class="bp-bar-meta">
+              <span class="bp-bar-label">Estresse real de Crash</span>
+              <span id="hf-crash-val" class="bp-bar-val crash">0 leituras</span>
+            </div>
+            <div class="bp-bar-track">
+              <div id="hf-crash-bar" class="bp-bar-fill crash"></div>
+              <div class="bp-marker"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-stress-foot">
+          <p class="bp-stress-note">
+            Canhão óptico mantido próximo de <strong>100%</strong> para eliminar telas de Loading.
+          </p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // Estados iniciais legiveis no frame 0 (entradas calibradas em power3.out sem overshoot)
+    gsap.set('#hf-rule', { scaleX: 0.22 });
+    gsap.set('#hf-spool', { opacity: 0.94, y: 6 });
+    gsap.set(['#hf-contents', '#hf-stress'], { opacity: 0, y: 14 });
+    gsap.set(['#hf-item-geo', '#hf-item-tex', '#hf-item-gool'], { opacity: 0, x: -16 });
+    gsap.set(['#hf-sony-bar', '#hf-crash-bar'], { scaleX: 0 });
+    gsap.set(['#hf-pkt-1', '#hf-pkt-2'], { x: -4, opacity: 0 });
+    gsap.set('#hf-chunk-18', { opacity: 0 });
+    gsap.set('#hf-rail', { x: 0 });
+
+    const c13 = document.getElementById('hf-chunk-13');
+    const p13 = document.getElementById('hf-pill-13');
+    const n13 = document.getElementById('hf-note-13');
+    const c14 = document.getElementById('hf-chunk-14');
+    const p14 = document.getElementById('hf-pill-14');
+    const n14 = document.getElementById('hf-note-14');
+    const c15 = document.getElementById('hf-chunk-15');
+    const p15 = document.getElementById('hf-pill-15');
+    const n15 = document.getElementById('hf-note-15');
+    const c16 = document.getElementById('hf-chunk-16');
+    const p16 = document.getElementById('hf-pill-16');
+    const n16 = document.getElementById('hf-note-16');
+    const c17 = document.getElementById('hf-chunk-17');
+    const p17 = document.getElementById('hf-pill-17');
+    const n17 = document.getElementById('hf-note-17');
+    const stepBadgeEl = document.getElementById('hf-step-badge');
+
+    function applyWindowPhase(advanced) {
+      if (advanced) {
+        c13.className = 'bp-chunk discarded';
+        p13.textContent = 'DESCARTADO';
+        n13.textContent = 'Saiu da RAM';
+
+        c14.className = 'bp-chunk ram-prev';
+        p14.textContent = 'NA RAM';
+        n14.textContent = 'Reverso rápido';
+
+        c15.className = 'bp-chunk active-crash';
+        p15.textContent = 'CRASH ATIVO';
+        n15.textContent = 'Posição +1';
+
+        c16.className = 'bp-chunk ram-next';
+        p16.textContent = 'NA RAM';
+        n16.textContent = 'Pronto à frente';
+
+        c17.className = 'bp-chunk preload';
+        p17.textContent = 'PRÉ-CARGA';
+        n17.textContent = 'Entrando do CD';
+
+        stepBadgeEl.textContent = 'BLOCO #15 ATIVO';
+      } else {
+        c13.className = 'bp-chunk ram-prev';
+        p13.textContent = 'NA RAM';
+        n13.textContent = 'Reverso rápido';
+
+        c14.className = 'bp-chunk active-crash';
+        p14.textContent = 'CRASH ATIVO';
+        n14.textContent = 'Posição atual';
+
+        c15.className = 'bp-chunk ram-next';
+        p15.textContent = 'NA RAM';
+        n15.textContent = 'Pronto à frente';
+
+        c16.className = 'bp-chunk preload';
+        p16.textContent = 'PRÉ-CARGA';
+        n16.textContent = 'Entrando do CD';
+
+        c17.className = 'bp-chunk ondisc';
+        p17.textContent = 'NO DISCO';
+        n17.textContent = 'Fila da espiral';
+
+        stepBadgeEl.textContent = 'BLOCO #14 ATIVO';
+      }
+    }
+
+    const tl = gsap.timeline({ paused: true });
+
+    // Entrada de hardware firme (cubic-bezier(.22,1,.36,1) ~ power3.out)
+    tl.fromTo('#hf-rule', { scaleX: 0.22 }, { scaleX: 1, duration: 0.42, ease: 'power3.out' }, 0);
+    tl.fromTo('#hf-spool', { opacity: 0.94, y: 6 }, { opacity: 1, y: 0, duration: 0.34, ease: 'power3.out' }, 0.04);
+
+    // Rotacao constante do disco 2X + cometa percorrendo o barramento
+    tl.fromTo(
+      '#hf-cd-disc',
+      { rotation: 0, svgOrigin: '21 21' },
+      { rotation: 900, duration: 5.5, ease: 'none', svgOrigin: '21 21' },
+      0.1
+    );
+    tl.fromTo(
+      '#hf-bus-comet',
+      { strokeDashoffset: 88 },
+      { strokeDashoffset: -176, duration: 2.2, ease: 'none' },
+      0.45
+    );
+
+    // Pacotes 64K cruzando o barramento em dois pulsos sincronizados
+    tl.fromTo('#hf-pkt-1', { x: -2, opacity: 0 }, { x: 46, opacity: 1, duration: 0.48, ease: 'power2.out' }, 0.55);
+    tl.to('#hf-pkt-1', { opacity: 0, duration: 0.14 }, 1.05);
+    tl.fromTo('#hf-pkt-2', { x: -2, opacity: 0 }, { x: 46, opacity: 1, duration: 0.48, ease: 'power2.out' }, 1.4);
+    tl.to('#hf-pkt-2', { opacity: 0, duration: 0.14 }, 1.9);
+
+    // Deslizamento mecanico da janela de RAM (188px + 14px gap = 202px)
+    const windowDriver = { prog: 0 };
+    tl.to('#hf-chunk-12', { opacity: 0, duration: 0.38, ease: 'power2.out' }, 1.25);
+    tl.to('#hf-chunk-18', { opacity: 1, duration: 0.48, ease: 'power2.inOut' }, 1.75);
+    tl.fromTo('#hf-rail', { x: 0 }, { x: -202, duration: 1.1, ease: 'power2.inOut' }, 1.25);
+    tl.to(
+      windowDriver,
+      {
+        prog: 1,
+        duration: 1.1,
+        ease: 'none',
+        onUpdate: () => applyWindowPhase(windowDriver.prog >= 0.72),
+      },
+      1.25
+    );
+    tl.fromTo(
+      '#hf-bracket',
+      { scale: 1 },
+      { scale: 1.008, duration: 0.18, yoyo: true, repeat: 1, ease: 'power2.out' },
+      2.34
+    );
+
+    // Conteudo das paginas de 64 KB (ledger)
+    tl.fromTo('#hf-contents', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.36, ease: 'power3.out' }, 1.85);
+    tl.fromTo('#hf-item-geo', { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.28, ease: 'power3.out' }, 2.1);
+    tl.fromTo('#hf-item-tex', { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.28, ease: 'power3.out' }, 2.28);
+    tl.fromTo('#hf-item-gool', { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.28, ease: 'power3.out' }, 2.46);
+
+    // Telemetria Sony 70k vs Crash 120k + contador tabular
+    tl.fromTo('#hf-stress', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.36, ease: 'power3.out' }, 2.25);
+    tl.fromTo('#hf-sony-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.62, ease: 'power3.out' }, 2.55);
+
+    const counter = { count: 0 };
+    const crashEl = document.getElementById('hf-crash-val');
+    tl.fromTo('#hf-crash-bar', { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: 'power3.out' }, 2.95);
+    tl.to(
+      counter,
+      {
+        count: 120000,
+        duration: 1.2,
+        ease: 'power3.out',
+        onUpdate: () => {
+          const val = Math.round(counter.count);
+          const fmt = val.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+          crashEl.textContent = val >= 119500 ? '~120.000 (+71%)' : `${fmt} leituras`;
+        },
+      },
+      2.95
+    );
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['spooling-stage'] = tl;
+  </script>
+</template>

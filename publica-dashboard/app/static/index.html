@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Bear Pixel · Publica</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg" />
+  <link rel="apple-touch-icon" href="/static/icon-192.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=20261209v8" />
+</head>
+<body>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Login Screen -->
+  <main id="login-view" class="login-shell hidden">
+    <section class="login-card">
+      <div class="brand-lockup">
+        <span class="pixel-badge">BEAR PIXEL</span>
+        <span class="sub-badge">PUBLICA · META HUB</span>
+      </div>
+      <h1>Central de Publicação</h1>
+      <p class="muted">Gerencie fila multi-rede (Threads, Instagram &amp; Facebook), calendário, métricas e alertas do <strong>@bearpixelbr</strong>.</p>
+      <form id="login-form" class="stack-md">
+        <label class="field">
+          <span>Senha de acesso</span>
+          <div class="input-wrap">
+            <input id="login-password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required />
+            <button type="button" id="toggle-pw-btn" class="ghost-inline" title="Mostrar/ocultar senha">Ver</button>
+          </div>
+        </label>
+        <p id="login-error" class="form-error hidden"></p>
+        <button type="submit" id="login-submit" class="btn btn-primary full-width">Entrar no Painel</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Dashboard Screen -->
+  <div id="app-view" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-brand">
+          <span class="pixel-badge">BEAR PIXEL</span>
+          <div class="net-pills">
+            <span class="conn-pill" id="pill-threads" title="Status Threads">Threads</span>
+            <span class="conn-pill" id="pill-instagram" title="Status Instagram">Instagram</span>
+            <span class="conn-pill" id="pill-facebook" title="Status Facebook">Facebook</span>
+            <span class="conn-pill" id="pill-tiktok" title="Status TikTok (ponte Buffer)">TikTok</span>
+            <span class="conn-pill" id="pill-kwai" title="Status Kwai (lembrete manual)">Kwai</span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="meta-chip" id="token-chip" title="Validade do token Threads">
+            <span class="chip-label">Token TH:</span>
+            <strong id="token-days">--</strong>
+            <button type="button" id="refresh-token-btn" class="btn-chip">Renovar</button>
+          </div>
+          <div class="meta-chip" id="worker-chip" title="Status do agendador automático">
+            <span class="pulse-dot" id="worker-dot"></span>
+            <span id="worker-status-text">Worker ativo</span>
+          </div>
+          <button type="button" id="new-post-btn" class="btn btn-primary">+ Novo Post</button>
+          <button type="button" id="logout-btn" class="btn btn-ghost">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- KPI Grid + Next Post Banner -->
+      <section class="kpi-grid">
+        <button type="button" class="kpi-card" data-status-jump="scheduled">
+          <span class="kpi-label">Agendados</span>
+          <strong class="kpi-value text-cyan" id="kpi-scheduled">0</strong>
+        </button>
+        <button type="button" class="kpi-card" data-status-jump="reminder_sent">
+          <span class="kpi-label">Lembretes</span>
+          <strong class="kpi-value text-purple" id="kpi-reminder-sent">0</strong>
+        </button>
+        <button type="button" class="kpi-card" data-status-jump="published">
+          <span class="kpi-label">Publicados</span>
+          <strong class="kpi-value text-green" id="kpi-published">0</strong>
+        </button>
+        <button type="button" class="kpi-card" data-status-jump="paused">
+          <span class="kpi-label">Pausados</span>
+          <strong class="kpi-value text-amber" id="kpi-paused">0</strong>
+        </button>
+        <button type="button" class="kpi-card" data-status-jump="failed">
+          <span class="kpi-label">Falhas</span>
+          <strong class="kpi-value text-red" id="kpi-failed">0</strong>
+        </button>
+      </section>
+
+      <section class="next-banner" id="next-banner">
+        <div class="next-info">
+          <span class="next-tag">PRÓXIMO ENVIO</span>
+          <span class="plat-pill hidden" id="next-platform"></span>
+          <strong id="next-title">Carregando...</strong>
+        </div>
+        <div class="next-time mono" id="next-time">--</div>
+      </section>
+
+      <!-- Navigation & Filter Bar -->
+      <section class="toolbar">
+        <nav class="tabs" id="tabs-nav" aria-label="Navegação principal">
+          <button type="button" class="tab active" data-tab="scheduled">Agendados</button>
+          <button type="button" class="tab" data-tab="reminder_sent">Lembretes</button>
+          <button type="button" class="tab" data-tab="published">Publicados</button>
+          <button type="button" class="tab" data-tab="paused">Pausados</button>
+          <button type="button" class="tab" data-tab="failed">Falhas</button>
+          <button type="button" class="tab" data-tab="all">Todos</button>
+          <button type="button" class="tab" data-tab="calendar">Calendário</button>
+          <button type="button" class="tab" data-tab="social">Métricas &amp; Inbox</button>
+          <button type="button" class="tab" data-tab="logs">Logs</button>
+          <button type="button" class="tab" data-tab="config">Config</button>
+        </nav>
+
+        <div class="toolbar-right">
+          <div class="plat-filter-group" id="plat-filter-group" aria-label="Filtro por rede">
+            <button type="button" class="plat-filter active" data-platform="all">Todas</button>
+            <button type="button" class="plat-filter" data-platform="threads">Threads</button>
+            <button type="button" class="plat-filter" data-platform="instagram">Instagram</button>
+            <button type="button" class="plat-filter" data-platform="facebook">Facebook</button>
+            <button type="button" class="plat-filter" data-platform="tiktok">TikTok</button>
+            <button type="button" class="plat-filter" data-platform="kwai">Kwai</button>
+          </div>
+          <input id="search-input" type="search" class="search-input" placeholder="Buscar por título, legenda ou ID..." />
+          <button type="button" id="reload-btn" class="btn btn-secondary">Atualizar</button>
+        </div>
+      </section>
+
+      <!-- Views -->
+      <section id="posts-grid" class="posts-grid"></section>
+      <section id="calendar-panel" class="calendar-panel hidden"></section>
+      <section id="social-panel" class="social-panel hidden"></section>
+      <section id="logs-panel" class="logs-panel hidden"></section>
+      <section id="config-panel" class="config-panel hidden"></section>
+    </main>
+  </div>
+
+  <!-- Create / Edit Modal -->
+  <div id="post-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">Novo Agendamento</h2>
+        <button type="button" id="modal-close-btn" class="ghost-inline">Fechar</button>
+      </div>
+      <form id="post-form" class="stack-md">
+        <input type="hidden" id="form-post-id" />
+        <input type="hidden" id="form-edit-platform" />
+
+        <!-- Platform selector (multi on create, badge on edit) -->
+        <div id="multi-platforms-wrap" class="field">
+          <div class="field-row">
+            <span>Redes de destino</span>
+            <button type="button" id="adapt-cta-btn" class="btn btn-sm btn-secondary">Adaptar CTA por rede</button>
+          </div>
+          <div class="plat-check-row">
+            <label class="plat-check">
+              <input type="checkbox" class="multi-plat-cb" value="threads" checked />
+              <span class="plat-pill plat-threads">Threads</span>
+            </label>
+            <label class="plat-check">
+              <input type="checkbox" class="multi-plat-cb" value="instagram" checked />
+              <span class="plat-pill plat-instagram">Instagram</span>
+            </label>
+            <label class="plat-check">
+              <input type="checkbox" class="multi-plat-cb" value="facebook" checked />
+              <span class="plat-pill plat-facebook">Facebook</span>
+            </label>
+            <label class="plat-check">
+              <input type="checkbox" class="multi-plat-cb" value="tiktok" checked />
+              <span class="plat-pill plat-tiktok">TikTok</span>
+            </label>
+            <label class="plat-check">
+              <input type="checkbox" class="multi-plat-cb" value="kwai" checked />
+              <span class="plat-pill plat-kwai">Kwai</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="edit-platform-row" class="field hidden">
+          <span>Rede</span>
+          <div><span id="edit-platform-badge" class="plat-pill"></span></div>
+        </div>
+
+        <div class="grid-2">
+          <label class="field">
+            <span>Título interno</span>
+            <input id="form-title" type="text" maxlength="200" placeholder="Ex.: GTA 5 no PS3 — Disco 2" required />
+          </label>
+          <label class="field">
+            <span>Identificador (cut_id)</span>
+            <input id="form-cut-id" type="text" maxlength="80" placeholder="Opcional (ex: ep07_short_01)" />
+          </label>
+        </div>
+
+        <div class="grid-2">
+          <label class="field">
+            <span>Tipo de mídia</span>
+            <select id="form-media-type">
+              <option value="VIDEO">VIDEO (MP4 URL)</option>
+              <option value="IMAGE">IMAGE (URL)</option>
+              <option value="CAROUSEL">CAROUSEL (Carrossel · 2-10 imagens)</option>
+              <option value="TEXT">TEXT (Somente texto · TH/FB)</option>
+            </select>
+          </label>
+          <label class="field hidden" id="single-due-wrap">
+            <span>Agendar para (BRT)</span>
+            <input id="form-due-brt" type="datetime-local" />
+          </label>
+          <label class="field" id="ig-feed-toggle-wrap">
+            <span>Opções Instagram Reels</span>
+            <label class="inline-check">
+              <input id="form-share-to-feed" type="checkbox" checked />
+              <span>Compartilhar também no Feed (grade do perfil)</span>
+            </label>
+          </label>
+        </div>
+
+        <label class="field" id="video-url-field">
+          <div class="field-row">
+            <span>URL do vídeo (Cloudinary / HTTPS público)</span>
+            <label id="cloudinary-upload-wrap" class="upload-trigger hidden">
+              <input id="cloudinary-file-input" type="file" accept="video/mp4,video/*" hidden />
+              <span>Enviar vídeo para Cloudinary</span>
+            </label>
+          </div>
+          <input id="form-video-url" type="url" placeholder="https://res.cloudinary.com/..." />
+        </label>
+
+        <label class="field" id="cover-url-field">
+          <div class="field-row">
+            <span>Capa personalizada 9:16 (opcional para Instagram Reels)</span>
+            <label id="cloudinary-cover-wrap" class="upload-trigger hidden">
+              <input id="cloudinary-cover-input" type="file" accept="image/jpeg,image/png,image/webp,image/*" hidden />
+              <span>Enviar capa (imagem)</span>
+            </label>
+          </div>
+          <input id="form-cover-url" type="url" placeholder="https://res.cloudinary.com/... (PNG/JPG — convertido auto para JPG no IG)" />
+        </label>
+
+        <div class="field hidden" id="image-url-field">
+          <div class="field-row">
+            <span>URL da imagem (HTTPS público)</span>
+            <label id="cloudinary-image-wrap" class="upload-trigger hidden">
+              <input id="cloudinary-image-input" type="file" accept="image/jpeg,image/png,image/webp,image/*" hidden />
+              <span>Enviar imagem</span>
+            </label>
+          </div>
+          <input id="form-image-url" type="url" placeholder="https://..." />
+        </div>
+
+        <div class="field hidden" id="carousel-urls-field">
+          <div class="field-row">
+            <span>Imagens do carrossel (2-10 no IG/FB · até 20 no Threads · ideal 4:5 1080×1350)</span>
+            <div class="carousel-head-actions">
+              <span id="carousel-count-badge" class="mono muted-sm">0 slides</span>
+              <label id="cloudinary-carousel-wrap" class="upload-trigger hidden">
+                <input id="cloudinary-carousel-input" type="file" accept="image/jpeg,image/png,image/webp,image/*" multiple hidden />
+                <span>Enviar slides (Cloudinary)</span>
+              </label>
+            </div>
+          </div>
+          <div class="carousel-add-row">
+            <input id="carousel-url-input" type="url" placeholder="https://res.cloudinary.com/... (cole a URL e clique em Adicionar)" />
+            <button type="button" id="carousel-add-url-btn" class="btn btn-sm btn-secondary">+ Adicionar</button>
+          </div>
+          <div id="carousel-slides-list" class="carousel-slides-list"></div>
+        </div>
+
+        <div id="upload-progress-wrap" class="progress-wrap hidden">
+          <div id="upload-progress-bar" class="progress-bar"></div>
+        </div>
+
+        <!-- Single edit caption -->
+        <label class="field hidden" id="single-caption-wrap">
+          <div class="field-row">
+            <span>Legenda</span>
+            <span id="caption-counter" class="mono muted-sm">0 / 500 chars</span>
+          </div>
+          <textarea id="form-caption" rows="5" maxlength="5000" placeholder="Texto + hashtags..."></textarea>
+        </label>
+
+        <!-- Multi-target captions & dates -->
+        <div id="multi-targets-container" class="stack-sm"></div>
+
+        <p id="modal-error" class="form-error hidden"></p>
+        <div class="modal-actions">
+          <button type="button" id="modal-cancel-btn" class="btn btn-ghost">Cancelar</button>
+          <button type="submit" id="modal-save-btn" class="btn btn-primary">Salvar na Fila</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-card modal-sm">
+      <h2 id="confirm-title">Confirmar ação</h2>
+      <p id="confirm-body" class="muted"></p>
+      <label id="confirm-input-wrap" class="field hidden" style="margin-top: 10px;">
+        <span id="confirm-input-label">Link opcional</span>
+        <input id="confirm-input" type="url" placeholder="https://..." />
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="confirm-cancel-btn" class="btn btn-ghost">Cancelar</button>
+        <button type="button" id="confirm-ok-btn" class="btn btn-primary">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20261209v8"></script>
+</body>
+</html>

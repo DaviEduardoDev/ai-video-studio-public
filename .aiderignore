@@ -1,0 +1,80 @@
+# ==========================================
+# .aiderignore - Blindagem de Tokens OpenRouter
+# ==========================================
+
+# 1. Dependências e Lockfiles
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+bun.lockb
+
+# 2. Builds, Bundles e Mapas de Código
+dist/
+build/
+out/
+.next/
+*.bundle.js
+*.bundle.js.map
+*.map
+
+# 3. Mídias de Áudio e Vídeo (Remotion, Faceless, Manim)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.m4a
+
+# 4. Imagens e Gráficos Pesados
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+
+# 5. Legendas e Transcrições Verbosas (Economiza dezenas de milhares de tokens)
+*whisper_raw*.json
+*.captions.json
+*.srt
+*.vtt
+# Permite o resumo leve de sincronia (voice_chapters.json gasta < 500 tokens)
+!voice_chapters.json
+!*voice_chapters*.json
+
+# 6. Modelos de IA e Binários
+*.rnnn
+*.onnx
+*.pt
+*.pth
+*.bin
+assets/arnndn
+assets/sh.rnnn
+
+# 7. Render e Caches do Manim
+media/
+manim-studio/media/
+
+# 8. Caches do Python e Sistema
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+.env
+.env.*
+!.env.example
+client_secret*.json
+youtube_token*.json
+faceless-toolkit/.secrets/
+
+# 9. Logs e Históricos Locais
+*.log
+.aider*
+.opencode/

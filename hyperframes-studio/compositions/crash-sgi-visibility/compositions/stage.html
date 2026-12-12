@@ -1,0 +1,210 @@
+<template>
+  <style>
+    .sgi-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+    }
+
+    .frustum-panel {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 22px;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .frustum-view {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .frustum-view svg {
+      width: 98%;
+      height: 98%;
+      display: block;
+    }
+
+    .sgi-right {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .hw-card {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hw-thumb {
+      width: 112px;
+      height: 118px;
+      object-fit: cover;
+      border: 2px solid var(--bp-orange);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .hw-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .hw-name {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--bp-ink);
+    }
+
+    .hw-desc {
+      font-size: 19px;
+      line-height: 1.32;
+      color: var(--bp-muted);
+    }
+
+    .sgi-stat {
+      padding: 18px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sgi-stat-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sgi-kicker {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--bp-cream);
+    }
+
+    .sgi-num {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 32px;
+      color: var(--bp-orange);
+    }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="6.1" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">PRÉ-COMPUTAÇÃO DE VISIBILIDADE • PVS</span>
+        </div>
+        <span class="bp-pill">Z-BUFFER ZERO NO PS1</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">VISIBILIDADE <span class="bp-title-accent">PRÉ-CALCULADA EM SGI</span></h1>
+    </header>
+
+    <div class="sgi-grid">
+      <section class="bp-card frustum-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="bp-kicker">CORREDOR 3D • CULLING ANTECIPADO POR CONE DE CÂMERA</span>
+          <span style="font-family:'Silkscreen',monospace; font-size:13px; background:var(--bp-orange); color:#0d1117; font-weight:700; padding:4px 10px;">PVS TABLE</span>
+        </div>
+        <div class="frustum-view">
+          <svg viewBox="0 0 880 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Chunks da fase em curva -->
+            <rect x="44" y="318" width="184" height="156" rx="2" fill="#1A212E" stroke="#2C364A" stroke-width="2" />
+            <text x="136" y="352" fill="#9CA7B8" font-family="Silkscreen" font-size="13" text-anchor="middle">ATRÁS (DESCART.)</text>
+
+            <rect id="chk-vis-1" x="248" y="232" width="176" height="130" rx="2" fill="#222B3B" stroke="#E86F24" stroke-width="3" />
+            <text x="336" y="294" fill="#F5F7FA" font-family="Silkscreen" font-weight="700" font-size="17" text-anchor="middle">VISÍVEL #02</text>
+            <text x="336" y="324" fill="#CFCB7B" font-family="Silkscreen" font-size="14" text-anchor="middle">RENDERIZADO</text>
+
+            <rect id="chk-vis-2" x="444" y="138" width="176" height="130" rx="2" fill="#222B3B" stroke="#E86F24" stroke-width="3" />
+            <text x="532" y="200" fill="#F5F7FA" font-family="Silkscreen" font-weight="700" font-size="17" text-anchor="middle">VISÍVEL #03</text>
+            <text x="532" y="230" fill="#CFCB7B" font-family="Silkscreen" font-size="14" text-anchor="middle">EM RAM</text>
+
+            <!-- Bloco ocluso atras da curva -->
+            <rect id="chk-occ" x="640" y="296" width="222" height="148" rx="2" fill="#141923" stroke="#E04F44" stroke-width="2" stroke-dasharray="8 6" />
+            <text x="751" y="362" fill="#E04F44" font-family="Silkscreen" font-weight="700" font-size="14" text-anchor="middle">OCLUSO PELA CURVA</text>
+            <text x="751" y="392" fill="#9CA7B8" font-family="Silkscreen" font-size="13" text-anchor="middle">0 POLÍGONOS / 0 KB</text>
+
+            <!-- Parede / Rocha bloqueadora -->
+            <rect x="518" y="302" width="102" height="170" rx="2" fill="#2C364A" stroke="#9CA7B8" stroke-width="2" />
+            <text x="569" y="392" fill="#F5F7FA" font-family="Silkscreen" font-weight="700" font-size="14" text-anchor="middle">BARREIRA</text>
+
+            <!-- Cone de camera animado -->
+            <polygon id="frustum-cone" points="136,425 460,82 652,258" fill="#E86F24" fill-opacity="0.16" stroke="#E86F24" stroke-width="2" />
+            <g id="cam-rig">
+              <circle cx="136" cy="425" r="24" fill="#E86F24" stroke="#090C11" stroke-width="3" />
+              <text x="136" y="431" fill="#090C11" font-family="Silkscreen" font-weight="700" font-size="14" text-anchor="middle">CAM</text>
+            </g>
+
+            <!-- Badge topo direito -->
+            <rect x="548" y="24" width="308" height="72" rx="2" fill="#141923" stroke="#CFCB7B" stroke-width="2" />
+            <text x="702" y="56" fill="#CFCB7B" font-family="Silkscreen" font-weight="700" font-size="14" text-anchor="middle">LISTA PRÉ-GRAVADA NO CD</text>
+            <text x="702" y="82" fill="#F5F7FA" font-family="Silkscreen" font-weight="700" font-size="18" text-anchor="middle">BUSCA DIRETA O(1)</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="sgi-right">
+        <div class="bp-card hw-card" id="hw-card">
+          <img class="hw-thumb" src="assets/sgi_workstation.jpg" alt="Silicon Graphics Indigo2" />
+          <div class="hw-meta">
+            <span class="bp-kicker" style="color:var(--bp-cream);">HARDWARE DE DESENVOLVIMENTO</span>
+            <h2 class="hw-name">SGI INDIGO² UNIX</h2>
+            <p class="hw-desc">Estações de US$ 100 mil simulavam cada posição da câmera antes do disco ser gravado.</p>
+          </div>
+        </div>
+
+        <div class="bp-card sgi-stat" id="sgi-time">
+          <div class="sgi-stat-top">
+            <span class="sgi-kicker">PROCESSAMENTO OFFLINE</span>
+            <span class="sgi-num" id="sgi-hrs">~14 HORAS</span>
+          </div>
+          <p class="hw-desc">Cada fase passava por compilação noturna para descobrir quais triângulos apareciam em cada passo.</p>
+        </div>
+
+        <div class="bp-card-focus sgi-stat" style="margin-top: auto;" id="sgi-ps1">
+          <div class="sgi-stat-top">
+            <span class="sgi-kicker">CUSTO NA CPU DO PS1</span>
+            <span class="sgi-num" style="color: var(--bp-cream);">0 ms</span>
+          </div>
+          <p class="hw-desc">Em jogo, o console <strong>não calcula oclusão</strong>: apenas lê a lista pronta e desenha ~70% menos polígonos.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer">
+      <p class="bp-footer-text"><strong>Resultado:</strong> cenários gigantes sem z-buffer por hardware e sem desperdício de CPU.</p>
+      <span class="bp-footer-badge">ARQUIVO • PVS SGI INDIGO²</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#frustum-cone', { opacity: 0.25, scale: 0.85, transformOrigin: '140px 425px' }, { opacity: 1, scale: 1, duration: 0.9, ease: 'power3.out' }, 0.15);
+    tl.fromTo(['#chk-vis-1', '#chk-vis-2'], { scale: 0.96, opacity: 0.7 }, { scale: 1, opacity: 1, stagger: 0.22, duration: 0.4, ease: 'power3.out' }, 0.35);
+    tl.to('#chk-occ', { opacity: 0.45, duration: 0.6, ease: 'power2.out' }, 0.8);
+    tl.fromTo(['#hw-card', '#sgi-time', '#sgi-ps1'], { opacity: 0.9, x: 14 }, { opacity: 1, x: 0, stagger: 0.14, duration: 0.35, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

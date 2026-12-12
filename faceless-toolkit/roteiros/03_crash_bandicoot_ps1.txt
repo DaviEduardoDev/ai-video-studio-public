@@ -1,0 +1,89 @@
+[broll: 04_crash1_intro_evolvo_ray.mp4]
+Quando um executivo da Sony descobriu o que Crash Bandicoot estava fazendo com o leitor de CD do primeiro PlayStation, a sala ficou em silêncio — e o pedido foi direto: "vamos não contar isso para ninguém".
+
+[broll: hf_diagram_ps1_ram_map.mp4]
+O problema era matemático. Como fazer uma fase inteira de até trinta megabytes rodar sem nenhuma tela de carregamento em um console que só possuía dois megabytes de memória RAM principal e um megabyte de memória de vídeo?
+
+[broll: 01_ps1_console_power_on_boot_logo.mp4]
+Em 1995, os jogos atravessavam a transição mais difícil da indústria: sair dos cenários planos em duas dimensões para mundos abertos em 3D. O PlayStation trazia um processador RISC de trinta e três megahertz respeitável para a época, mas escondia esse gargalo brutal de memória.
+
+[broll: 03_ps1_1996_tomb_raider_3d_contrast.mp4]
+Dentro desses dois megabytes minúsculos precisavam caber todo o sistema de controles, a física do jogo, a inteligência artificial dos inimigos, os efeitos sonoros e ainda toda a geometria da fase visível na tela.
+
+[broll: 05_crash1_nsanity_beach_gameplay.mp4]
+Enquanto quase todos os estúdios aceitavam corredores curtos, neblina espessa no horizonte e longos carregamentos a cada sala fechada, um pequeno estúdio — a Naughty Dog, liderada por Andy Gavin, Jason Rubin e Dave Baggett — decidiu eliminar as pausas da tela.
+
+[broll: 06_crash1_jungle_rollers_forward.mp4]
+Uma única fase completa de Crash Bandicoot, somando cenários da selva, ruínas, texturas e animações, chegava a exigir entre dez e mais de trinta megabytes de dados. No papel, era fisicamente impossível enfiar esse volume dentro do console. Por isso, Andy Gavin teve uma ideia que deixaria os engenheiros da Sony de cabelo em pé.
+
+[broll: 07_ps1_cdrom_laser_drive_close_up.mp4]
+Pense na diferença entre as duas memórias do aparelho. A memória RAM respondia em microssegundos, mas era minúscula. Já o disco de CD oferecia centenas de megabytes de espaço, porém o leitor óptico de duas velocidades transferia no máximo trezentos kilobytes por segundo e engasgava ao saltar entre arquivos espalhados.
+
+[broll: hf_diagram_64kb_spooling.mp4]
+A receita padrão da indústria era simples: congelar a tela, exibir uma barra de carregamento, encher os dois megabytes da RAM com uma área pequena e só então liberar o controle ao jogador. Andy Gavin projetou exatamente o oposto: transformar o leitor de CD em uma espécie de memória virtual contínua.
+
+[broll: 09_crash1_upstream_gameplay_no_loading.mp4]
+A equipe dividiu todo o conteúdo de cada fase em pequenos blocos de exatamente sessenta e quatro kilobytes. Na prática, funcionava como construir os trilhos de um trem alguns metros à frente da locomotiva — e arrancar os trilhos antigos no segundo em que o último vagão passava.
+
+[broll: 10_crash1_upstream_river_flow.mp4]
+Enquanto Crash corria pelo rio ou saltava pelas plataformas da floresta, o motor do jogo lia silenciosamente os pacotes logo à frente na trilha e descartava da RAM tudo aquilo que já havia ficado para trás.
+
+[broll: hf_diagram_cd_spiral_track.mp4]
+Mesmo assim, o laser ainda perderia segundos preciosos caso precisasse pular de uma ponta à outra do disco buscando cada setor. Para zerar esse atraso mecânico, a Naughty Dog organizou manualmente a posição física dos dados na espiral do CD, gravando cada pacote de sessenta e quatro kilobytes na ordem exata da caminhada pela fase.
+
+[broll: kelly_flock_sony_executive.jpg]
+Só havia um custo assustador por trás desse fluxo perfeito. Antes de liberar a publicação, o executivo Kelly Flock, encarregado de avaliar o jogo pela Sony, perguntou a Andy Gavin quantas buscas no CD o leitor faria até o jogador zerar Crash Bandicoot. A estimativa foi de cento e vinte mil leituras.
+
+[broll: 49_b2_kelly_flock_archival_interview_doc.mp4]
+O silêncio tomou conta da sala. O leitor oficial do PlayStation havia sido projetado e testado pela fábrica para suportar cerca de setenta mil acionamentos ao longo da vida útil. Mesmo bem acima do limite oficial, Kelly Flock deu o veredito na hora: não contar aquela conta para ninguém e aprovar o jogo assim mesmo. Os aparelhos aguentaram — mas carregar os dados era só metade da guerra. Como desenhar tantos detalhes na tela sem derrubar os quadros por segundo?
+
+[broll: 17_crash1_camera_corridor_chase_boulder.mp4]
+Ter os arquivos na memória ainda não salvava o jogo. O chip gráfico do PlayStation tinha um teto rígido para quantos polígonos conseguia desenhar em cada quadro antes que a fluidez despencasse pela metade.
+
+[broll: 18_crash1_boulder_dash_chase.mp4]
+Em jogos tradicionais de câmera livre, o processador gasta um tempo precioso calculando, trinta vezes por segundo, quais árvores, pedras ou paredes estão atrás de outros obstáculos ou fora da borda da tela para poder ignorá-los.
+
+[broll: hf_diagram_sgi_visibility.mp4]
+Só que Crash Bandicoot não deixava você girar a câmera livremente em torno do cenário. Ele seguia trilhos bem definidos — avançando para o horizonte, correndo de lado em ruínas ou fugindo de uma pedra gigante em direção à tela. A equipe percebeu que a posição da câmera em cada metro da fase era totalmente previsível.
+
+[broll: 21_crash1_side_scrolling_temple_ruins.mp4]
+Durante a produção, usando superestações da Silicon Graphics, computadores calcularam com antecedência quais triângulos ficariam visíveis em cada ponto exato desse trajeto. Esse gabarito já ia gravado pronto no CD: rodando em casa, o PlayStation não pensava nada, apenas lia a lista e desenhava o conjunto mínimo visível naquele instante. Mas para o próprio Crash saltar aos olhos diante da concorrência, o diretor de arte tomou uma decisão que cortou o espaço de texturas ao meio.
+
+[broll: hf_diagram_320_vs_512.mp4]
+Coloque Crash Bandicoot de 1996 lado a lado com outros jogos famosos daquele ano e uma diferença chama atenção na hora: a nitidez fora do comum. Enquanto quase todo o catálogo do PlayStation rodava no padrão de trezentos e vinte por duzentos e quarenta pixels, a Naughty Dog ligou um modo raro de vídeo: quinhentos e doze por duzentos e quarenta pixels.
+
+[broll: 24_ps1_1996_tomb_raider_lowres_contrast.mp4]
+Esse salto de sessenta por cento na largura deixava bordas e folhas muito mais nítidas, mas cobrava um preço pesado: a imagem maior consumia uma fatia generosa do único megabyte de memória de vídeo, sobrando pouco espaço para armazenar texturas detalhadas de personagens.
+
+[broll: hf_diagram_532_triangles.mp4]
+A saída foi transformar essa limitação em estilo visual único. Jason Rubin modelou Crash com exatos quinhentos e trinta e dois triângulos, praticamente sem texturas pesadas na pele ou na calça. No lugar de imagens esticadas que tremiam e distorciam no PlayStation por falta de correção de perspectiva, cada vértice recebia cor e sombra em gradiente suave.
+
+[broll: 26_crash1_native_512_crisp_beach.mp4]
+Chamado de sombreamento Gouraud, esse truque rodava muito mais rápido no chip gráfico e deixava o personagem limpo e expressivo como um desenho animado clássico na resolução alta.
+
+[broll: 25_crash1_idle_dance_squash_stretch_gameplay.mp4]
+A animação seguiu o mesmo caminho fora da caixa. A maioria dos jogos em 3D usava esqueletos rígidos calculados em tempo real, gerando movimentos robóticos. Em Crash, os artistas gravaram antecipadamente a posição exata de cada ponto da malha trinta vezes por segundo — a animação por vértices, como um bloquinho de desenho animado em 3D gravado pose por pose. Graças a isso, Crash esticava no ar e amassava na queda sem sobrecarregar a CPU. Agora só faltava controlar dezenas de caixas e inimigos dentro dos poucos kilobytes livres da RAM.
+
+[broll: hf_diagram_gool_compiler.mp4]
+Encher fases inteiras de caixas de madeira, bombas de TNT, frutas Wumpa e armadilhas giratórias exigia um código minúsculo que não estourasse a memória. Para resolver esse gargalo, Andy Gavin criou sua própria linguagem de programação exclusiva para o jogo: a GOOL, sigla para Game Oriented Object LISP.
+
+[broll: 36_crash1_pinstripe_boss_gool.mp4]
+Escrita em LISP nas estações da equipe e compilada para instruções minúsculas que o PlayStation executava sem esforço, a GOOL empacotava a lógica de cada caixa, inimigo ou chefe em arquivos extremamente leves, viajando dentro dos blocos de sessenta e quatro kilobytes que chegavam do CD.
+
+[broll: 37_crash1_lights_out_dynamic_mask.mp4]
+Quando Crash Bandicoot finalmente chegou às lojas em 1996, a distância técnica frente aos concorrentes gerou um boato insistente nos bastidores da indústria. Programadores de outros estúdios juravam que a Sony havia entregue bibliotecas secretas e privilegiadas à Naughty Dog.
+
+[broll: hf_diagram_direct_registers.mp4]
+Anos depois, Andy Gavin desmentiu a lenda com o fato exato: eles usaram a menor fração possível das ferramentas oficiais da Sony. Em vez de camadas prontas que desperdiçavam RAM e ciclos valiosos do processador, Andy Gavin e Dave Baggett conversavam direto com os registradores do hardware do PlayStation para extrair controle total do leitor de CD e do chip gráfico na unha.
+
+[broll: 44_crash_trilogy_evolution_warped.mp4]
+Poucos jogos mostram tão bem quanto Crash Bandicoot que a genialidade nasce quando o hardware aperta. A Naughty Dog não tinha um PlayStation modificado nem truque secreto guardado no cofre da Sony.
+
+[broll: 41_crash1_cortex_final_battle.mp4]
+Ela atingiu aquele patamar porque mediu cada kilobyte da RAM, ordenou cada setor da espiral do CD, pré-calculou o que existia na câmera e escreveu a própria linguagem para transformar limites de memória em estilo artístico.
+
+[broll: bear_pixel_br_official_logo_retro.jpg]
+Qual dessas manobras mais impressionou você: o streaming em blocos de sessenta e quatro kilobytes que preocupou a Sony ou os quinhentos e trinta e dois triângulos sem textura? Comenta aqui embaixo e salva o seu jogo no Bloco 1 do Memory Card se inscrevendo no Bear Pixel BR.
+
+[broll: 42_crash2_ps1_snow_go_gameplay.mp4]
+E se você achou insano espremer fases de trinta megabytes dentro de um console com dois megabytes de RAM, clica agora nesse vídeo aqui na tela para ver como outros gênios colocaram jogos de PlayStation em 3D real dentro de um Game Boy Advance — sem placa de vídeo 3D.

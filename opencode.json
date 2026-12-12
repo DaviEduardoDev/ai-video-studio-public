@@ -1,0 +1,45 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openrouter/anthropic/claude-sonnet-4.5",
+  "provider": {
+    "openrouter": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OpenRouter (Claude Sonnet 4.5)",
+      "options": {
+        "baseURL": "https://openrouter.ai/api/v1",
+        "apiKey": "{env:OPENROUTER_API_KEY}"
+      },
+      "models": {
+        "anthropic/claude-sonnet-4.5": {
+          "name": "Claude Sonnet 4.5",
+          "tool_call": true
+        }
+      }
+    },
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (Modelos Locais Otimizados)",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "qwen2.5-coder:7b": {
+          "name": "Qwen 2.5 Coder 7B (Remotion & Código Rápido)",
+          "tool_call": true
+        },
+        "gemma2:9b": {
+          "name": "Gemma 2 9B (Roteiros & Copywriting PT-BR)",
+          "tool_call": true
+        },
+        "deepseek-r1:8b": {
+          "name": "DeepSeek R1 8B (Raciocínio & Linha do Tempo)",
+          "tool_call": true
+        },
+        "llama3.2-vision:11b": {
+          "name": "Llama 3.2 Vision 11B (Auditoria Visual & Thumbs)",
+          "tool_call": true
+        }
+      }
+    }
+  }
+}

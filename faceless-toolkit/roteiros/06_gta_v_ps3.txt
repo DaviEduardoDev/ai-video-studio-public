@@ -1,0 +1,90 @@
+[broll: 01_b1_gta5_ps3_los_santos_skyline_aerial.mp4]
+Em setembro de 2013, a Rockstar fez 17,4 GB de GTA V rodarem dentro de um PlayStation 3 de 2006 — um hardware com apenas 256 MB de RAM principal e outros 256 MB travados para vídeo, menos memória que uma única aba pesada do seu navegador hoje.
+
+[broll: 02_b1_gta5_360_popin_pier_glitch_preview.mp4]
+E o aperto foi tão extremo que a própria Rockstar publicou um aviso urgente no lançamento pedindo para você não instalar o jogo inteiro no HD — senão o mapa literalmente começava a desaparecer na sua frente.
+
+[broll: 03_b1_ps3_fat_motherboard_xdr_gddr3_blur.jpg]
+Muita gente acha que o PS3 tinha memória livre de sobra, mas aqueles 512 MB totais eram cortados em dois blocos isolados: 256 MB XDR para o sistema e 256 MB GDDR3 exclusivos para a GPU RSX. Descontando o que o próprio menu do console reservava, sobravam de 432 a 480 MB úteis. Ou seja: GTA V era de 37 a 41 vezes maior do que toda a memória viva do videogame.
+
+[broll: 04_b1_xbox_360_vs_ps3_gta4_comparison.mp4]
+No Xbox 360, os 512 MB eram unificados com mais 10 MB de eDRAM rápida na placa gráfica, facilitando equilibrar código e texturas. Já no PS3, os blocos não cediam espaço livremente um ao outro — o mesmo gargalo que tinha deixado GTA IV em 1152 por 640 pixels, borrado e sofrendo na máquina da Sony.
+
+[broll: 05_b1_gta5_ps3_highway_sunset_chase.mp4]
+Só que cinco anos depois, com o mesmo console prestes a se aposentar, a Rockstar North entregou um mapa gigantesco, 720p nativos e um visual que parecia de outra geração. E tudo começou obrigando dois discos a trabalharem juntos sem parar.
+
+[broll: 06_b2_gta5_ps3_beach_pier_opening.mp4]
+Para carregar Los Santos, o deserto e o fundo do mar sem nenhuma tela de loading no meio da corrida, não bastava encolher arquivos. O leitor Blu-ray 2x do PlayStation 3 entregava só 9 MB por segundo. O DVD 12x do Xbox 360 oscilava entre 8,2 e 16,5 MB por segundo, sempre atrasado quando a lente precisava saltar de um ponto a outro do disco.
+
+[broll: 07_b2_intervention_1_dual_streaming_blur.jpg]
+A saída do motor RAGE foi dividir o jogo ao meio e ler duas fontes ao mesmo tempo. No PS3, a instalação obrigatória gravava 8.486 MB — cerca de 8,3 GB — no disco rígido interno, enquanto o restante dos 17,4 GB continuava vindo ao vivo pelo Blu-ray. No Xbox 360, o Disco 1 instalava 7,7 GB no HD e o Disco 2, de 7,8 GB, rodava direto no leitor de DVD.
+
+[broll: 08_b2_gta5_360_missing_pier_ferris_wheel_popin.mp4]
+Isso não dobrava magicamente os megabytes no papel, mas fazia algo crucial: eliminava a briga da agulha tentando buscar duas coisas no mesmo lugar. E foi aí que muita gente estragou o jogo sem saber. Quando os jogadores instalavam também o Disco 2 no HD do Xbox 360, os dois fluxos passavam a disputar o mesmo disco magnético. Nos testes de Thomas Morgan na Digital Foundry, o resultado apareceu na hora: na praia de abertura, corrimãos do píer e até a roda-gigante sumiam e brotavam atrasados na tela.
+
+[broll: 09_b2_gta5_ps3_usb_and_psn_warning.mp4]
+A solução bizarra funcionou na prática: bastava mover o Disco 2 para um pendrive USB separado, devolvendo dois caminhos independentes para os dados. E pelo mesmo motivo, a própria Digital Foundry desaconselhou comprar GTA V digital na PSN do PS3 — porque sem o Blu-ray girando ao lado do HD, todo o peso caía num único disco rígido.
+
+[broll: 10_b2_aaron_garbut_rockstar_north_blur.jpg]
+Somado a isso, o diretor de arte Aaron Garbut destacou que a compressão de memória deu um salto enorme frente a GTA IV — e até o som do jogo ganhou engenharia dedicada no RAGE Audio, apresentada por Alastair MacGregor na GDC de 2014, para manter diálogos e rádios fluindo sem travar o mapa. Só faltava fazer esse mundo gigante não explodir a placa de vídeo lá no horizonte.
+
+[broll: 11_b3_gta5_ps3_cuban800_vinewood_flight.mp4]
+Olhar do alto de Vinewood Hills para toda Los Santos iluminada à noite é uma das cenas mais impressionantes da geração PS3. E a gente sabe como o motor RAGE organizava isso por dentro graças à dissecação de quadro feita pelo engenheiro Adrian Courrèges na versão de PC em DirectX 11 — cujo autor mostrou revelar a base arquitetônica vinda direto dos consoles.
+
+[broll: 12_b3_intervention_2_freeze_punchin_vinewood_lod.mp4]
+O primeiro truque estava na profundidade: o motor usava um Z-buffer invertido, concentrando a precisão numérica nos objetos mais distantes para evitar que montanhas e prédios ficassem cintilando a quilômetros dali. E cadeias gigantes como Vinewood Hills eram comprimidas em uma única chamada de desenho simplificada, salpicada por dezenas de milhares de luzes reais feitas com quadradinhos 32 por 32 agrupados de uma só vez — que só viravam postes e faróis de verdade quando você descia perto do chão.
+
+[broll: 13_b3_gta5_ps3_jet_high_speed_flight.mp4]
+E se você subisse num avião como o Cuban 800 ou num jato em velocidade máxima, o jogo ativava outra trava discreta: reduzia automaticamente o detalhe das malhas no ar para não saturar os 9 MB por segundo do Blu-ray. Essa gambiarra nasceu tão ligada ao PS3 e ao 360 que mais tarde virou até opção explícita no menu de PC para quem quisesse desligá-la.
+
+[broll: 14_b3_gta5_ps3_character_switch_satellite_zoom.mp4]
+Mas o disfarce mais elegante da memória estava no recurso que virou a cara do jogo: trocar entre Michael, Franklin e Trevor. Quando a câmera disparava para o céu em três ou quatro estágios até o satélite e mergulhava no outro lado do estado, aquela animação servia de pausa disfarçada para esvaziar a RAM do bairro antigo e encher tudo com o novo setor, sem nunca quebrar a imersão com uma barra de carregamento.
+
+[broll: 15_b4_gta5_ps3_tunnel_exit_hdr_bloom.mp4]
+Mesmo sem o poder bruto dos PCs da época, GTA V tinha cara de cinema no PS3 graças à economia extrema na luz e na atmosfera. Ao sair de um túnel escuro para o sol forte, a câmera simulava o olho humano ajustando a exposição quadro a quadro em HDR de 16 bits por canal, finalizado com a mesma curva de tone mapping fílmico de Uncharted 2 — preservando cor nas sombras em vez de lavar tudo de cinza.
+
+[broll: 16_b4_gta5_ps3_clouds_sun_shadows.mp4]
+No alto, o céu inteiro era desenhado em uma única chamada, com as nuvens pintadas num anel contínuo de 2048 por 512 pixels. Já as sombras do sol e das nuvens dividiam o mesmo buffer, usando um teste de saída rápida para pular pixels totalmente iluminados sem desperdiçar GPU.
+
+[broll: 17_b4_intervention_3_freeze_punchin_reflections.mp4]
+Agora, olha de perto na lataria brilhante de um carro no PS3 e repara numa coisa que você talvez nunca tenha notado: os prédios e as árvores aparecem refletidos na pintura — mas os carros do lado e os pedestres somem. Segundo o estudo de Adrian Courrèges, o cubemap usado para reflexos só desenhava o cenário estático básico em versões ultra simplificadas, gastando cerca de 30 chamadas de desenho por face no início de cada quadro.
+
+[broll: 18_b4_gta5_ps3_ocean_pool_and_franklin_mirror.mp4]
+Na água das piscinas e do mar, o jogo poupava ainda mais: em vez de refletir tudo em alta resolução, desenhava uma passagem invertida minúscula de apenas 240 por 120 pixels — pequena demais para pesar, mas suficiente para você enxergar personagens e escadas balançando nas ondas simuladas fisicamente. E nos espelhos das casas, como no quarto do Franklin, o reflexo real ficava apagado em preto se você estivesse longe e só ligava ao chegar perto — saindo bem mais pixelado no PS3 justamente para não estourar os 256 MB de vídeo da RSX.
+
+[broll: 19_b5_gta5_ps3_traffic_clones_and_pedestrians.mp4]
+E lembra daquela velha sina de roubar um esportivo raro e ver o mesmo modelo brotar em cada esquina logo depois? Como os 432 a 480 MB úteis não podiam guardar toda a frota na RAM ao mesmo tempo, GTA V seguia a arquitetura de pools por zona: só um grupo fechado de chassis ficava residente na memória e o carro que você dirigia virava vaga obrigatória. Para os pedestres, Aaron Garbut montou uma equipe dedicada para dar variedade de bairro mesmo reciclando peças, sustentada por cerca de 55 mil animações gravadas.
+
+[broll: 20_b5_gta5_ps3_oneil_farm_explosion_20fps.mp4]
+Para poupar o Cell de 3,2 GHz, a Rockstar suavizou a física Euphoria em comparação com GTA IV, usando as SPUs para ajudar nos impactos de corpo sem derreter o processador. Mesmo assim, o PS3 chegava ao limite nas perseguições urbanas com várias viaturas e nas grandes explosões — como na fazenda dos O'Neil em chamas — onde o console caía dos 30 FPS alvo para a casa dos 20 FPS.
+
+[broll: 21_b5_intervention_4_split_ps3_vs_360_ground.mp4]
+E na comparação direta PS3 contra Xbox 360, os testes de Thomas Morgan na Digital Foundry derrubaram um mito gigante: nada de 640p borrado como em GTA IV. Os dois consoles entregavam 1280 por 720 nativos com filtro FXAA limpo e exatamente a mesma distância de sombras em cascata.
+
+[broll: 22_b5_gta5_ps3_sharp_sidewalk_victory.mp4]
+O Xbox 360 mantinha 2 FPS extras em algumas cenas de corte, palmeiras mais cheias e espelhos mais nítidos — mas sofria com um bug chato de filtragem que deixava as texturas do asfalto e da calçada completamente borradas a apenas um metro à frente do jogador. Por causa dessa nitidez constante no chão e das quedas parecidas em ação pesada, a própria Digital Foundry concluiu na época que a edição física do PlayStation 3 era a melhor versão visual daquela geração.
+
+[broll: 23_b6_gta5_ps4_pc_grass_chop_comparison.mp4]
+Só quando GTA V chegou ao PS4, Xbox One e PC, com 8 GB de memória, é que deu para ver tudo o que tinha ficado trancado fora dos 256 mais 256 MB do PS3: 1080p, carpete denso de grama, pelos individuais no cachorro Chop, efeito de profundidade em primeira pessoa e relevo real nas superfícies.
+
+[broll: 24_b6_gta5_ps3_night_drive_vinewood_legacy.mp4]
+Mesmo assim, olhar hoje para o que GTA V entregou num console de 2006 faz pensar. Enquanto tantos lançamentos modernos tropeçam com gigabytes de sobra, a Rockstar provou que restrição extrema obriga engenheiros a tirarem ouro da pedra — dividindo dados entre Blu-ray e HD, fundindo montanhas inteiras numa chamada e escondendo loadings num zoom do céu.
+
+[broll: 25_b6_bear_pixel_cta_and_gta_sa_ps2_preview.mp4]
+E você, jogou GTA V primeiro no PS3, no Xbox 360 — ou caiu na armadilha de instalar os dois discos no HD e viu a cidade desaparecer? Conta aqui nos comentários! E se você curte descobrir os truques invisíveis que fizeram os clássicos possíveis, se inscreve no canal e salva o seu jogo no Bloco 1 do Memory Card!
+
+E se você achou absurdo comprimir 17,4 GB em 512 MB no PS3, clica agora no vídeo aqui na tela para ver como a mesma Rockstar North espremeu 3 cidades inteiras de GTA San Andreas em apenas 32 MB de RAM no PlayStation 2 — 9 anos antes. Te vejo lá!
+
+=== BLOCO RÁPIDO DOS 5 CORTES VERTICAIS (~25s) ===
+(Ler apenas estas 10 frases ao final da sessão com 1 segundo de pausa entre cada linha)
+
+1. Abertura gta5_short_01: muita gente quebrou GTA 5 no lançamento exatamente porque ignorou esse aviso da Rockstar.
+2. Loop gta5_short_01: ...provando por que...
+3. Abertura gta5_short_02: olha bem na pintura de qualquer carro em GTA 5 no PS3: tem gente e trânsito faltando ali.
+4. Loop gta5_short_02: ...e é por isso que quando você...
+5. Abertura gta5_short_03: a briga sobre qual console rodava GTA 5 melhor tem uma resposta que muita gente erra até hoje.
+6. Loop gta5_short_03: ...encerrando...
+7. Abertura gta5_tiktok_01: o PlayStation 3 tinha menos memória do que uma aba aberta do seu navegador — e mesmo assim rodou GTA 5 inteiro.
+8. Loop gta5_tiktok_01: ...mostrando como...
+9. Abertura gta5_tiktok_02: trocar de personagem em GTA 5 nunca foi só estilo: aquele zoom no satélite era um truque genial de memória.
+10. Loop gta5_tiktok_02: ...provando por que...

@@ -1,0 +1,2223 @@
+[
+  {
+    "id": "gba_short_01",
+    "compositionId": "GBAShort01",
+    "hook_title": "TONY HAWK A 60 FPS NO GBA?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gba_short_01.mp3",
+    "bgm_file": "music/gba_3d/bgm_02_b5_thps2_skate_rock.mp3",
+    "bgm_volume": 0.088,
+    "audio_duration_sec": 52.007,
+    "total_frames": 1579,
+    "duration_sec": 52.633,
+    "scenes": [
+      {
+        "id": "thps2_ps1_warehouse",
+        "src": "broll/gba_3d/thps2_ps1_warehouse.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_ps1_warehouse.mp4",
+        "background_clip_frames": 240,
+        "clip_frames": 240,
+        "start_frame": 0,
+        "end_frame": 160,
+        "scene_label": "GAMEPLAY • PS1 ORIGINAL (2000)"
+      },
+      {
+        "id": "gba_console_2001",
+        "src": "broll/gba_3d/gba_console_2001.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/thps2_ps1_warehouse.mp4",
+        "background_clip_frames": 240,
+        "clip_frames": 150,
+        "start_frame": 160,
+        "end_frame": 220,
+        "scene_label": "HARDWARE • GAME BOY ADVANCE"
+      },
+      {
+        "id": "thps2_gba_warehouse_start",
+        "src": "broll/gba_3d/thps2_gba_warehouse_start.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_warehouse_start.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 241,
+        "start_frame": 220,
+        "end_frame": 321,
+        "scene_label": "CONVERSÃO PORTÁTIL • 2001"
+      },
+      {
+        "id": "vicarious_visions_bala_brothers",
+        "src": "broll/gba_3d/vicarious_visions_bala_brothers.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/thps2_gba_warehouse_start.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 150,
+        "start_frame": 321,
+        "end_frame": 456,
+        "scene_label": "GUHA & KARTHIK BALA • VICARIOUS VISIONS"
+      },
+      {
+        "id": "thps2_gba_school2_gameplay",
+        "src": "broll/gba_3d/thps2_gba_school2_gameplay.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_school2_gameplay.mp4",
+        "background_clip_frames": 360,
+        "clip_frames": 360,
+        "start_frame": 456,
+        "end_frame": 592,
+        "scene_label": "DESAFIO DE HARDWARE • 2001"
+      },
+      {
+        "id": "thps2_gba_combo_air",
+        "src": "broll/gba_3d/thps2_gba_combo_air.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_combo_air.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 241,
+        "start_frame": 592,
+        "end_frame": 888,
+        "scene_label": "DESAFIO • LIMITE DO ARM7"
+      },
+      {
+        "id": "hf_diagram_thps2_hybrid_mesh",
+        "src": "broll/gba_3d/hf_diagram_thps2_hybrid_mesh.mp4",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/thps2_gba_combo_air.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 120,
+        "start_frame": 888,
+        "end_frame": 1008,
+        "scene_label": "DIAGRAMA ANIMADO • SISTEMA HÍBRIDO"
+      },
+      {
+        "id": "thps2_gba_hangar_isometric",
+        "src": "broll/gba_3d/thps2_gba_hangar_isometric.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_hangar_isometric.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 242,
+        "start_frame": 1008,
+        "end_frame": 1288,
+        "scene_label": "CENÁRIO • 2D ISOMÉTRICO HD"
+      },
+      {
+        "id": "thps2_gba_cartridge",
+        "src": "broll/gba_3d/thps2_gba_cartridge.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/thps2_gba_hangar_isometric.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 150,
+        "start_frame": 1288,
+        "end_frame": 1375,
+        "scene_label": "CARTUCHO • CONVERSÃO IMPOSSÍVEL"
+      },
+      {
+        "id": "thps2_gba_360_spin",
+        "src": "broll/gba_3d/thps2_gba_360_spin.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_360_spin.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 241,
+        "start_frame": 1375,
+        "end_frame": 1494,
+        "scene_label": "ATLETA • MODELO 3D POLIGONAL"
+      },
+      {
+        "id": "thps2_gba_concrete_shadow",
+        "src": "broll/gba_3d/thps2_gba_concrete_shadow.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/thps2_gba_concrete_shadow.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 242,
+        "start_frame": 1494,
+        "end_frame": 1579,
+        "scene_label": "MOTOR • POLÍGONOS NA CPU"
+      }
+    ],
+    "words": [
+      {
+        "word": "Em",
+        "start_frame": 14,
+        "end_frame": 34
+      },
+      {
+        "word": "2001",
+        "start_frame": 34,
+        "end_frame": 54
+      },
+      {
+        "word": "transferir",
+        "start_frame": 54,
+        "end_frame": 76
+      },
+      {
+        "word": "um",
+        "start_frame": 76,
+        "end_frame": 78
+      },
+      {
+        "word": "dos",
+        "start_frame": 78,
+        "end_frame": 82
+      },
+      {
+        "word": "maiores",
+        "start_frame": 82,
+        "end_frame": 92
+      },
+      {
+        "word": "sucessos",
+        "start_frame": 92,
+        "end_frame": 106
+      },
+      {
+        "word": "do",
+        "start_frame": 106,
+        "end_frame": 109
+      },
+      {
+        "word": "PlayStation",
+        "start_frame": 109,
+        "end_frame": 126
+      },
+      {
+        "word": "para",
+        "start_frame": 126,
+        "end_frame": 136
+      },
+      {
+        "word": "o",
+        "start_frame": 136,
+        "end_frame": 138
+      },
+      {
+        "word": "lançamento",
+        "start_frame": 138,
+        "end_frame": 150
+      },
+      {
+        "word": "do",
+        "start_frame": 150,
+        "end_frame": 157
+      },
+      {
+        "word": "novo",
+        "start_frame": 157,
+        "end_frame": 162
+      },
+      {
+        "word": "portátil",
+        "start_frame": 162,
+        "end_frame": 180
+      },
+      {
+        "word": "parecia",
+        "start_frame": 180,
+        "end_frame": 192
+      },
+      {
+        "word": "uma",
+        "start_frame": 192,
+        "end_frame": 196
+      },
+      {
+        "word": "tarefa",
+        "start_frame": 196,
+        "end_frame": 206
+      },
+      {
+        "word": "condenada",
+        "start_frame": 206,
+        "end_frame": 220
+      },
+      {
+        "word": "ao",
+        "start_frame": 220,
+        "end_frame": 224
+      },
+      {
+        "word": "fracasso.",
+        "start_frame": 224,
+        "end_frame": 243
+      },
+      {
+        "word": "E",
+        "start_frame": 276,
+        "end_frame": 288
+      },
+      {
+        "word": "foi",
+        "start_frame": 288,
+        "end_frame": 293
+      },
+      {
+        "word": "aí",
+        "start_frame": 293,
+        "end_frame": 299
+      },
+      {
+        "word": "que",
+        "start_frame": 299,
+        "end_frame": 306
+      },
+      {
+        "word": "a",
+        "start_frame": 306,
+        "end_frame": 308
+      },
+      {
+        "word": "desenvolvedora",
+        "start_frame": 307,
+        "end_frame": 323
+      },
+      {
+        "word": "Vicarious",
+        "start_frame": 323,
+        "end_frame": 341
+      },
+      {
+        "word": "Visions",
+        "start_frame": 341,
+        "end_frame": 351
+      },
+      {
+        "word": "aplicou",
+        "start_frame": 351,
+        "end_frame": 366
+      },
+      {
+        "word": "um",
+        "start_frame": 366,
+        "end_frame": 372
+      },
+      {
+        "word": "dos",
+        "start_frame": 372,
+        "end_frame": 374
+      },
+      {
+        "word": "truques",
+        "start_frame": 372,
+        "end_frame": 384
+      },
+      {
+        "word": "visuais",
+        "start_frame": 384,
+        "end_frame": 396
+      },
+      {
+        "word": "mais",
+        "start_frame": 396,
+        "end_frame": 407
+      },
+      {
+        "word": "engenhosos",
+        "start_frame": 407,
+        "end_frame": 424
+      },
+      {
+        "word": "de",
+        "start_frame": 424,
+        "end_frame": 428
+      },
+      {
+        "word": "toda",
+        "start_frame": 428,
+        "end_frame": 434
+      },
+      {
+        "word": "a",
+        "start_frame": 434,
+        "end_frame": 438
+      },
+      {
+        "word": "história",
+        "start_frame": 438,
+        "end_frame": 444
+      },
+      {
+        "word": "dos",
+        "start_frame": 444,
+        "end_frame": 452
+      },
+      {
+        "word": "jogos",
+        "start_frame": 452,
+        "end_frame": 458
+      },
+      {
+        "word": "eletrônicos.",
+        "start_frame": 458,
+        "end_frame": 478
+      },
+      {
+        "word": "Se",
+        "start_frame": 524,
+        "end_frame": 532
+      },
+      {
+        "word": "eles",
+        "start_frame": 532,
+        "end_frame": 536
+      },
+      {
+        "word": "tentassem",
+        "start_frame": 536,
+        "end_frame": 550
+      },
+      {
+        "word": "renderizar",
+        "start_frame": 550,
+        "end_frame": 565
+      },
+      {
+        "word": "a",
+        "start_frame": 565,
+        "end_frame": 574
+      },
+      {
+        "word": "pista",
+        "start_frame": 574,
+        "end_frame": 575
+      },
+      {
+        "word": "inteira",
+        "start_frame": 574,
+        "end_frame": 590
+      },
+      {
+        "word": "com",
+        "start_frame": 590,
+        "end_frame": 594
+      },
+      {
+        "word": "polígonos",
+        "start_frame": 594,
+        "end_frame": 610
+      },
+      {
+        "word": "tridimensionais,",
+        "start_frame": 610,
+        "end_frame": 634
+      },
+      {
+        "word": "o",
+        "start_frame": 649,
+        "end_frame": 651
+      },
+      {
+        "word": "processador",
+        "start_frame": 650,
+        "end_frame": 662
+      },
+      {
+        "word": "do",
+        "start_frame": 662,
+        "end_frame": 667
+      },
+      {
+        "word": "console",
+        "start_frame": 667,
+        "end_frame": 674
+      },
+      {
+        "word": "travaria",
+        "start_frame": 674,
+        "end_frame": 690
+      },
+      {
+        "word": "instantaneamente,",
+        "start_frame": 690,
+        "end_frame": 713
+      },
+      {
+        "word": "incapaz",
+        "start_frame": 725,
+        "end_frame": 737
+      },
+      {
+        "word": "de",
+        "start_frame": 737,
+        "end_frame": 741
+      },
+      {
+        "word": "manter",
+        "start_frame": 741,
+        "end_frame": 746
+      },
+      {
+        "word": "até",
+        "start_frame": 746,
+        "end_frame": 755
+      },
+      {
+        "word": "10",
+        "start_frame": 755,
+        "end_frame": 763
+      },
+      {
+        "word": "quadros",
+        "start_frame": 763,
+        "end_frame": 773
+      },
+      {
+        "word": "por",
+        "start_frame": 773,
+        "end_frame": 778
+      },
+      {
+        "word": "segundo.",
+        "start_frame": 778,
+        "end_frame": 788
+      },
+      {
+        "word": "Então",
+        "start_frame": 831,
+        "end_frame": 842
+      },
+      {
+        "word": "a",
+        "start_frame": 842,
+        "end_frame": 859
+      },
+      {
+        "word": "solução",
+        "start_frame": 859,
+        "end_frame": 869
+      },
+      {
+        "word": "foi",
+        "start_frame": 869,
+        "end_frame": 874
+      },
+      {
+        "word": "criar",
+        "start_frame": 874,
+        "end_frame": 879
+      },
+      {
+        "word": "um",
+        "start_frame": 879,
+        "end_frame": 882
+      },
+      {
+        "word": "sistema",
+        "start_frame": 882,
+        "end_frame": 890
+      },
+      {
+        "word": "híbrido.",
+        "start_frame": 890,
+        "end_frame": 905
+      },
+      {
+        "word": "Os",
+        "start_frame": 955,
+        "end_frame": 961
+      },
+      {
+        "word": "cenários",
+        "start_frame": 961,
+        "end_frame": 973
+      },
+      {
+        "word": "dos",
+        "start_frame": 973,
+        "end_frame": 979
+      },
+      {
+        "word": "parques",
+        "start_frame": 979,
+        "end_frame": 996
+      },
+      {
+        "word": "e",
+        "start_frame": 996,
+        "end_frame": 1003
+      },
+      {
+        "word": "armazéns",
+        "start_frame": 1003,
+        "end_frame": 1027
+      },
+      {
+        "word": "foram",
+        "start_frame": 1027,
+        "end_frame": 1035
+      },
+      {
+        "word": "desenhados",
+        "start_frame": 1035,
+        "end_frame": 1051
+      },
+      {
+        "word": "como",
+        "start_frame": 1051,
+        "end_frame": 1060
+      },
+      {
+        "word": "enormes",
+        "start_frame": 1060,
+        "end_frame": 1077
+      },
+      {
+        "word": "imagens",
+        "start_frame": 1077,
+        "end_frame": 1095
+      },
+      {
+        "word": "bidimensionais",
+        "start_frame": 1095,
+        "end_frame": 1126
+      },
+      {
+        "word": "em",
+        "start_frame": 1126,
+        "end_frame": 1138
+      },
+      {
+        "word": "perspectiva",
+        "start_frame": 1138,
+        "end_frame": 1158
+      },
+      {
+        "word": "isométrica",
+        "start_frame": 1158,
+        "end_frame": 1177
+      },
+      {
+        "word": "de",
+        "start_frame": 1177,
+        "end_frame": 1182
+      },
+      {
+        "word": "alta",
+        "start_frame": 1182,
+        "end_frame": 1186
+      },
+      {
+        "word": "definição.",
+        "start_frame": 1186,
+        "end_frame": 1203
+      },
+      {
+        "word": "Mas",
+        "start_frame": 1256,
+        "end_frame": 1264
+      },
+      {
+        "word": "o",
+        "start_frame": 1264,
+        "end_frame": 1267
+      },
+      {
+        "word": "personagem",
+        "start_frame": 1267,
+        "end_frame": 1282
+      },
+      {
+        "word": "do",
+        "start_frame": 1282,
+        "end_frame": 1290
+      },
+      {
+        "word": "skatista",
+        "start_frame": 1290,
+        "end_frame": 1308
+      },
+      {
+        "word": "não",
+        "start_frame": 1308,
+        "end_frame": 1314
+      },
+      {
+        "word": "era",
+        "start_frame": 1314,
+        "end_frame": 1319
+      },
+      {
+        "word": "um",
+        "start_frame": 1319,
+        "end_frame": 1321
+      },
+      {
+        "word": "conjunto",
+        "start_frame": 1321,
+        "end_frame": 1330
+      },
+      {
+        "word": "de",
+        "start_frame": 1330,
+        "end_frame": 1338
+      },
+      {
+        "word": "figuras",
+        "start_frame": 1338,
+        "end_frame": 1352
+      },
+      {
+        "word": "planas.",
+        "start_frame": 1352,
+        "end_frame": 1363
+      },
+      {
+        "word": "Tony",
+        "start_frame": 1377,
+        "end_frame": 1385
+      },
+      {
+        "word": "Hawk",
+        "start_frame": 1385,
+        "end_frame": 1399
+      },
+      {
+        "word": "era",
+        "start_frame": 1399,
+        "end_frame": 1406
+      },
+      {
+        "word": "um",
+        "start_frame": 1406,
+        "end_frame": 1409
+      },
+      {
+        "word": "modelo",
+        "start_frame": 1409,
+        "end_frame": 1415
+      },
+      {
+        "word": "tridimensional",
+        "start_frame": 1415,
+        "end_frame": 1435
+      },
+      {
+        "word": "autêntico",
+        "start_frame": 1435,
+        "end_frame": 1456
+      },
+      {
+        "word": "construído",
+        "start_frame": 1456,
+        "end_frame": 1476
+      },
+      {
+        "word": "com",
+        "start_frame": 1476,
+        "end_frame": 1483
+      },
+      {
+        "word": "polígonos",
+        "start_frame": 1483,
+        "end_frame": 1496
+      },
+      {
+        "word": "calculados",
+        "start_frame": 1496,
+        "end_frame": 1511
+      },
+      {
+        "word": "em",
+        "start_frame": 1511,
+        "end_frame": 1517
+      },
+      {
+        "word": "tempo",
+        "start_frame": 1517,
+        "end_frame": 1524
+      },
+      {
+        "word": "real",
+        "start_frame": 1524,
+        "end_frame": 1532
+      },
+      {
+        "word": "pela",
+        "start_frame": 1532,
+        "end_frame": 1541
+      },
+      {
+        "word": "CPU.",
+        "start_frame": 1541,
+        "end_frame": 1550
+      }
+    ]
+  },
+  {
+    "id": "gba_short_02",
+    "compositionId": "GBAShort02",
+    "hook_title": "30 FPS EM ASSEMBLY PURO NO GBA!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gba_short_02.mp3",
+    "bgm_file": "music/gba_3d/bgm_04_b3_vrally3_turbo_breakbeat.mp3",
+    "bgm_volume": 0.084,
+    "audio_duration_sec": 52.918,
+    "total_frames": 1606,
+    "duration_sec": 53.533,
+    "scenes": [
+      {
+        "id": "vrally3_gba_night_stage",
+        "src": "broll/gba_3d/vrally3_gba_night_stage.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_night_stage.mp4",
+        "background_clip_frames": 360,
+        "clip_frames": 360,
+        "start_frame": 0,
+        "end_frame": 76,
+        "scene_label": "30 FPS REAIS • V-RALLY 3 (GBA)"
+      },
+      {
+        "id": "vddev_velez_dubail_duo",
+        "src": "broll/gba_3d/vddev_velez_dubail_duo.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/vrally3_gba_night_stage.mp4",
+        "background_clip_frames": 360,
+        "clip_frames": 150,
+        "start_frame": 76,
+        "end_frame": 276,
+        "scene_label": "FERNANDO VELEZ & GUILLAUME DUBAIL"
+      },
+      {
+        "id": "vrally3_gba_rain_outside",
+        "src": "broll/gba_3d/vrally3_gba_rain_outside.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_rain_outside.mp4",
+        "background_clip_frames": 241,
+        "clip_frames": 241,
+        "start_frame": 276,
+        "end_frame": 410,
+        "scene_label": "LANÇAMENTO • V-RALLY 3 (2002)"
+      },
+      {
+        "id": "vrally3_gba_desert_hills",
+        "src": "broll/gba_3d/vrally3_gba_desert_hills.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_desert_hills.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 242,
+        "start_frame": 410,
+        "end_frame": 537,
+        "scene_label": "PISTA • MALHA POLIGONAL 3D REAL"
+      },
+      {
+        "id": "vrally3_gba_snow_slopes",
+        "src": "broll/gba_3d/vrally3_gba_snow_slopes.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_snow_slopes.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 242,
+        "start_frame": 537,
+        "end_frame": 652,
+        "scene_label": "TERRENO • SUBIDAS E CURVAS 3D"
+      },
+      {
+        "id": "vrally3_gba_cockpit_wipers",
+        "src": "broll/gba_3d/vrally3_gba_cockpit_wipers.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_cockpit_wipers.mp4",
+        "background_clip_frames": 242,
+        "clip_frames": 242,
+        "start_frame": 652,
+        "end_frame": 848,
+        "scene_label": "COCKPIT • LIMPADOR EM TEMPO REAL"
+      },
+      {
+        "id": "vrally3_gba_fast_dirt",
+        "src": "broll/gba_3d/vrally3_gba_fast_dirt.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_fast_dirt.mp4",
+        "background_clip_frames": 240,
+        "clip_frames": 240,
+        "start_frame": 848,
+        "end_frame": 1020,
+        "scene_label": "FLUIDEZ • 30 QUADROS POR SEGUNDO"
+      },
+      {
+        "id": "vddev_guillaume_studio_clip",
+        "src": "broll/gba_3d/vddev_guillaume_studio_clip.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vddev_guillaume_studio_clip.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 1020,
+        "end_frame": 1167,
+        "scene_label": "VD-DEV • CÓDIGO EM ASSEMBLY PURO"
+      },
+      {
+        "id": "hf_diagram_gba_iwram_32kb",
+        "src": "broll/gba_3d/hf_diagram_gba_iwram_32kb.mp4",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/vddev_guillaume_studio_clip.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 120,
+        "start_frame": 1167,
+        "end_frame": 1287,
+        "scene_label": "DIAGRAMA ANIMADO • IWRAM 32 KB"
+      },
+      {
+        "id": "vrally3_gba_30fps_cockpit",
+        "src": "broll/gba_3d/vrally3_gba_30fps_cockpit.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_30fps_cockpit.mp4",
+        "background_clip_frames": 240,
+        "clip_frames": 240,
+        "start_frame": 1287,
+        "end_frame": 1546,
+        "scene_label": "ARM7 • ZERO CICLOS DE ESPERA"
+      },
+      {
+        "id": "vrally3_gba_tarmac_bridge",
+        "src": "broll/gba_3d/vrally3_gba_tarmac_bridge.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/vrally3_gba_tarmac_bridge.mp4",
+        "background_clip_frames": 240,
+        "clip_frames": 240,
+        "start_frame": 1546,
+        "end_frame": 1606,
+        "scene_label": "ENGENHARIA • NO LIMITE DO SILÍCIO"
+      }
+    ],
+    "words": [
+      {
+        "word": "Fernando",
+        "start_frame": 14,
+        "end_frame": 46
+      },
+      {
+        "word": "Velez",
+        "start_frame": 46,
+        "end_frame": 62
+      },
+      {
+        "word": "e",
+        "start_frame": 62,
+        "end_frame": 78
+      },
+      {
+        "word": "Guillaume",
+        "start_frame": 78,
+        "end_frame": 88
+      },
+      {
+        "word": "Dubail,",
+        "start_frame": 88,
+        "end_frame": 103
+      },
+      {
+        "word": "fundadores",
+        "start_frame": 110,
+        "end_frame": 125
+      },
+      {
+        "word": "da",
+        "start_frame": 125,
+        "end_frame": 131
+      },
+      {
+        "word": "VD-Dev,",
+        "start_frame": 131,
+        "end_frame": 159
+      },
+      {
+        "word": "decidiram",
+        "start_frame": 169,
+        "end_frame": 186
+      },
+      {
+        "word": "que",
+        "start_frame": 186,
+        "end_frame": 191
+      },
+      {
+        "word": "o",
+        "start_frame": 191,
+        "end_frame": 193
+      },
+      {
+        "word": "console",
+        "start_frame": 193,
+        "end_frame": 201
+      },
+      {
+        "word": "podia",
+        "start_frame": 201,
+        "end_frame": 210
+      },
+      {
+        "word": "muito",
+        "start_frame": 210,
+        "end_frame": 216
+      },
+      {
+        "word": "mais.",
+        "start_frame": 216,
+        "end_frame": 225
+      },
+      {
+        "word": "Então,",
+        "start_frame": 261,
+        "end_frame": 263
+      },
+      {
+        "word": "eles",
+        "start_frame": 271,
+        "end_frame": 278
+      },
+      {
+        "word": "criaram",
+        "start_frame": 278,
+        "end_frame": 293
+      },
+      {
+        "word": "o",
+        "start_frame": 293,
+        "end_frame": 300
+      },
+      {
+        "word": "V-Rally 3.",
+        "start_frame": 300,
+        "end_frame": 330
+      },
+      {
+        "word": "A",
+        "start_frame": 368,
+        "end_frame": 375
+      },
+      {
+        "word": "pista",
+        "start_frame": 375,
+        "end_frame": 380
+      },
+      {
+        "word": "era",
+        "start_frame": 380,
+        "end_frame": 385
+      },
+      {
+        "word": "uma",
+        "start_frame": 385,
+        "end_frame": 387
+      },
+      {
+        "word": "verdadeira",
+        "start_frame": 387,
+        "end_frame": 401
+      },
+      {
+        "word": "malha",
+        "start_frame": 401,
+        "end_frame": 412
+      },
+      {
+        "word": "poligonal",
+        "start_frame": 412,
+        "end_frame": 426
+      },
+      {
+        "word": "tridimensional,",
+        "start_frame": 426,
+        "end_frame": 454
+      },
+      {
+        "word": "com",
+        "start_frame": 466,
+        "end_frame": 474
+      },
+      {
+        "word": "subidas",
+        "start_frame": 474,
+        "end_frame": 488
+      },
+      {
+        "word": "íngremes,",
+        "start_frame": 488,
+        "end_frame": 506
+      },
+      {
+        "word": "descidas,",
+        "start_frame": 515,
+        "end_frame": 531
+      },
+      {
+        "word": "curvas",
+        "start_frame": 539,
+        "end_frame": 547
+      },
+      {
+        "word": "fechadas,",
+        "start_frame": 547,
+        "end_frame": 566
+      },
+      {
+        "word": "partículas",
+        "start_frame": 578,
+        "end_frame": 595
+      },
+      {
+        "word": "de",
+        "start_frame": 595,
+        "end_frame": 598
+      },
+      {
+        "word": "poeira",
+        "start_frame": 598,
+        "end_frame": 611
+      },
+      {
+        "word": "e",
+        "start_frame": 611,
+        "end_frame": 622
+      },
+      {
+        "word": "até",
+        "start_frame": 622,
+        "end_frame": 628
+      },
+      {
+        "word": "visão",
+        "start_frame": 628,
+        "end_frame": 636
+      },
+      {
+        "word": "interna",
+        "start_frame": 636,
+        "end_frame": 650
+      },
+      {
+        "word": "do",
+        "start_frame": 650,
+        "end_frame": 654
+      },
+      {
+        "word": "painel",
+        "start_frame": 654,
+        "end_frame": 666
+      },
+      {
+        "word": "com",
+        "start_frame": 666,
+        "end_frame": 671
+      },
+      {
+        "word": "limpador",
+        "start_frame": 671,
+        "end_frame": 682
+      },
+      {
+        "word": "de",
+        "start_frame": 682,
+        "end_frame": 686
+      },
+      {
+        "word": "para-brisa",
+        "start_frame": 686,
+        "end_frame": 701
+      },
+      {
+        "word": "em",
+        "start_frame": 701,
+        "end_frame": 703
+      },
+      {
+        "word": "movimento.",
+        "start_frame": 703,
+        "end_frame": 712
+      },
+      {
+        "word": "Para",
+        "start_frame": 754,
+        "end_frame": 771
+      },
+      {
+        "word": "fazer",
+        "start_frame": 771,
+        "end_frame": 780
+      },
+      {
+        "word": "essa",
+        "start_frame": 780,
+        "end_frame": 784
+      },
+      {
+        "word": "estrutura",
+        "start_frame": 784,
+        "end_frame": 796
+      },
+      {
+        "word": "rodar,",
+        "start_frame": 796,
+        "end_frame": 811
+      },
+      {
+        "word": "a",
+        "start_frame": 817,
+        "end_frame": 819
+      },
+      {
+        "word": "inacreditáveis",
+        "start_frame": 819,
+        "end_frame": 836
+      },
+      {
+        "word": "30",
+        "start_frame": 836,
+        "end_frame": 850
+      },
+      {
+        "word": "quadros",
+        "start_frame": 850,
+        "end_frame": 863
+      },
+      {
+        "word": "por",
+        "start_frame": 863,
+        "end_frame": 870
+      },
+      {
+        "word": "segundo",
+        "start_frame": 870,
+        "end_frame": 881
+      },
+      {
+        "word": "constantes,",
+        "start_frame": 881,
+        "end_frame": 915
+      },
+      {
+        "word": "a",
+        "start_frame": 922,
+        "end_frame": 924
+      },
+      {
+        "word": "dupla",
+        "start_frame": 923,
+        "end_frame": 930
+      },
+      {
+        "word": "programou",
+        "start_frame": 930,
+        "end_frame": 952
+      },
+      {
+        "word": "as",
+        "start_frame": 952,
+        "end_frame": 960
+      },
+      {
+        "word": "rotinas",
+        "start_frame": 960,
+        "end_frame": 968
+      },
+      {
+        "word": "do",
+        "start_frame": 968,
+        "end_frame": 974
+      },
+      {
+        "word": "motor",
+        "start_frame": 974,
+        "end_frame": 980
+      },
+      {
+        "word": "diretamente",
+        "start_frame": 980,
+        "end_frame": 1002
+      },
+      {
+        "word": "em",
+        "start_frame": 1002,
+        "end_frame": 1012
+      },
+      {
+        "word": "linguagem",
+        "start_frame": 1012,
+        "end_frame": 1022
+      },
+      {
+        "word": "Assembly.",
+        "start_frame": 1022,
+        "end_frame": 1038
+      },
+      {
+        "word": "Eles",
+        "start_frame": 1058,
+        "end_frame": 1075
+      },
+      {
+        "word": "carregaram",
+        "start_frame": 1075,
+        "end_frame": 1091
+      },
+      {
+        "word": "todo",
+        "start_frame": 1091,
+        "end_frame": 1100
+      },
+      {
+        "word": "o",
+        "start_frame": 1100,
+        "end_frame": 1106
+      },
+      {
+        "word": "código",
+        "start_frame": 1106,
+        "end_frame": 1115
+      },
+      {
+        "word": "de",
+        "start_frame": 1115,
+        "end_frame": 1120
+      },
+      {
+        "word": "renderização",
+        "start_frame": 1120,
+        "end_frame": 1134
+      },
+      {
+        "word": "crítico",
+        "start_frame": 1134,
+        "end_frame": 1153
+      },
+      {
+        "word": "dentro",
+        "start_frame": 1153,
+        "end_frame": 1161
+      },
+      {
+        "word": "da",
+        "start_frame": 1161,
+        "end_frame": 1169
+      },
+      {
+        "word": "IWRAM,",
+        "start_frame": 1169,
+        "end_frame": 1190
+      },
+      {
+        "word": "que",
+        "start_frame": 1199,
+        "end_frame": 1204
+      },
+      {
+        "word": "é",
+        "start_frame": 1204,
+        "end_frame": 1206
+      },
+      {
+        "word": "a",
+        "start_frame": 1206,
+        "end_frame": 1208
+      },
+      {
+        "word": "memória",
+        "start_frame": 1207,
+        "end_frame": 1214
+      },
+      {
+        "word": "interna",
+        "start_frame": 1214,
+        "end_frame": 1229
+      },
+      {
+        "word": "de",
+        "start_frame": 1229,
+        "end_frame": 1233
+      },
+      {
+        "word": "32",
+        "start_frame": 1233,
+        "end_frame": 1243
+      },
+      {
+        "word": "kilobytes",
+        "start_frame": 1243,
+        "end_frame": 1259
+      },
+      {
+        "word": "localizada",
+        "start_frame": 1259,
+        "end_frame": 1278
+      },
+      {
+        "word": "diretamente",
+        "start_frame": 1278,
+        "end_frame": 1300
+      },
+      {
+        "word": "dentro",
+        "start_frame": 1300,
+        "end_frame": 1321
+      },
+      {
+        "word": "do",
+        "start_frame": 1321,
+        "end_frame": 1328
+      },
+      {
+        "word": "processador",
+        "start_frame": 1328,
+        "end_frame": 1344
+      },
+      {
+        "word": "ARM,",
+        "start_frame": 1344,
+        "end_frame": 1360
+      },
+      {
+        "word": "que",
+        "start_frame": 1381,
+        "end_frame": 1387
+      },
+      {
+        "word": "operava",
+        "start_frame": 1387,
+        "end_frame": 1399
+      },
+      {
+        "word": "sem",
+        "start_frame": 1399,
+        "end_frame": 1408
+      },
+      {
+        "word": "nenhum",
+        "start_frame": 1408,
+        "end_frame": 1415
+      },
+      {
+        "word": "ciclo",
+        "start_frame": 1415,
+        "end_frame": 1424
+      },
+      {
+        "word": "de",
+        "start_frame": 1424,
+        "end_frame": 1428
+      },
+      {
+        "word": "espera.",
+        "start_frame": 1428,
+        "end_frame": 1438
+      },
+      {
+        "word": "Então,",
+        "start_frame": 1455,
+        "end_frame": 1461
+      },
+      {
+        "word": "cada",
+        "start_frame": 1465,
+        "end_frame": 1472
+      },
+      {
+        "word": "instrução",
+        "start_frame": 1472,
+        "end_frame": 1489
+      },
+      {
+        "word": "de",
+        "start_frame": 1489,
+        "end_frame": 1495
+      },
+      {
+        "word": "máquina",
+        "start_frame": 1495,
+        "end_frame": 1506
+      },
+      {
+        "word": "era",
+        "start_frame": 1506,
+        "end_frame": 1512
+      },
+      {
+        "word": "aproveitada",
+        "start_frame": 1512,
+        "end_frame": 1528
+      },
+      {
+        "word": "até",
+        "start_frame": 1528,
+        "end_frame": 1537
+      },
+      {
+        "word": "o",
+        "start_frame": 1537,
+        "end_frame": 1539
+      },
+      {
+        "word": "limite",
+        "start_frame": 1539,
+        "end_frame": 1545
+      },
+      {
+        "word": "máximo",
+        "start_frame": 1545,
+        "end_frame": 1560
+      },
+      {
+        "word": "do",
+        "start_frame": 1560,
+        "end_frame": 1566
+      },
+      {
+        "word": "silício.",
+        "start_frame": 1566,
+        "end_frame": 1579
+      }
+    ]
+  },
+  {
+    "id": "gba_short_03",
+    "compositionId": "GBAShort03",
+    "hook_title": "A NINTENDO DUVIDOU DESSE JOGO!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/gba_short_03.mp3",
+    "bgm_file": "music/gba_3d/bgm_06_b1_wing_commander_scifi_synth.mp3",
+    "bgm_volume": 0.132,
+    "audio_duration_sec": 49.591,
+    "total_frames": 1506,
+    "duration_sec": 50.2,
+    "scenes": [
+      {
+        "id": "wing_commander_gba_handheld",
+        "src": "broll/gba_3d/wing_commander_gba_handheld.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/wing_commander_gba_handheld.mp4",
+        "background_clip_frames": 272,
+        "clip_frames": 272,
+        "start_frame": 0,
+        "end_frame": 219,
+        "scene_label": "ÁPICE 3D • WING COMMANDER (2003)"
+      },
+      {
+        "id": "wing_commander_gba_boxart",
+        "src": "broll/gba_3d/wing_commander_gba_boxart.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/wing_commander_gba_handheld.mp4",
+        "background_clip_frames": 272,
+        "clip_frames": 150,
+        "start_frame": 219,
+        "end_frame": 347,
+        "scene_label": "WING COMMANDER PROPHECY • GBA"
+      },
+      {
+        "id": "blue_roses_demo_airrace",
+        "src": "broll/gba_3d/blue_roses_demo_airrace.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/blue_roses_demo_airrace.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 347,
+        "end_frame": 536,
+        "scene_label": "MOTOR • ENGINE BLUE ROSES"
+      },
+      {
+        "id": "raylight_founders_studio",
+        "src": "broll/gba_3d/raylight_founders_studio.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/blue_roses_demo_airrace.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 150,
+        "start_frame": 536,
+        "end_frame": 633,
+        "scene_label": "ESTÚDIO ITALIANO • RAYLIGHT GAMES"
+      },
+      {
+        "id": "blue_roses_demo_helicopter",
+        "src": "broll/gba_3d/blue_roses_demo_helicopter.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/blue_roses_demo_helicopter.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 633,
+        "end_frame": 813,
+        "scene_label": "DEMO TÉCNICA • FEIRAS DA NINTENDO"
+      },
+      {
+        "id": "wing_commander_gba_combat_01",
+        "src": "broll/gba_3d/wing_commander_gba_combat_01.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_01.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 813,
+        "end_frame": 952,
+        "scene_label": "ZERO CHIPS EXTRAS NO CARTUCHO"
+      },
+      {
+        "id": "gba_cartridge_pcb",
+        "src": "broll/gba_3d/gba_cartridge_pcb.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_01.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 150,
+        "start_frame": 952,
+        "end_frame": 1045,
+        "scene_label": "HARDWARE • CARTUCHO GBA COMUM"
+      },
+      {
+        "id": "wing_commander_gba_combat_02",
+        "src": "broll/gba_3d/wing_commander_gba_combat_02.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_02.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 1045,
+        "end_frame": 1185,
+        "scene_label": "ARQUITETURA • CPU ARM7TDMI"
+      },
+      {
+        "id": "gba_arm7_chip_closeup",
+        "src": "broll/gba_3d/gba_arm7_chip_closeup.jpg",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_02.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 150,
+        "start_frame": 1185,
+        "end_frame": 1345,
+        "scene_label": "SEM FPU • ZERO PONTO FLUTUANTE"
+      },
+      {
+        "id": "hf_diagram_gouraud_lut_rom",
+        "src": "broll/gba_3d/hf_diagram_gouraud_lut_rom.mp4",
+        "media_type": "image",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_02.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 120,
+        "start_frame": 1345,
+        "end_frame": 1429,
+        "scene_label": "DIAGRAMA ANIMADO • TABELAS LUT ROM"
+      },
+      {
+        "id": "wing_commander_gba_combat_03",
+        "src": "broll/gba_3d/wing_commander_gba_combat_03.mp4",
+        "media_type": "video",
+        "background_video": "broll/gba_3d/wing_commander_gba_combat_03.mp4",
+        "background_clip_frames": 270,
+        "clip_frames": 270,
+        "start_frame": 1429,
+        "end_frame": 1506,
+        "scene_label": "COMBATE 3D • TABELAS NA ROM"
+      }
+    ],
+    "words": [
+      {
+        "word": "Se",
+        "start_frame": 12,
+        "end_frame": 33
+      },
+      {
+        "word": "tem",
+        "start_frame": 33,
+        "end_frame": 40
+      },
+      {
+        "word": "um",
+        "start_frame": 40,
+        "end_frame": 43
+      },
+      {
+        "word": "jogo",
+        "start_frame": 43,
+        "end_frame": 49
+      },
+      {
+        "word": "que",
+        "start_frame": 49,
+        "end_frame": 54
+      },
+      {
+        "word": "representa",
+        "start_frame": 54,
+        "end_frame": 67
+      },
+      {
+        "word": "o",
+        "start_frame": 67,
+        "end_frame": 77
+      },
+      {
+        "word": "ápice",
+        "start_frame": 77,
+        "end_frame": 88
+      },
+      {
+        "word": "absoluto",
+        "start_frame": 88,
+        "end_frame": 104
+      },
+      {
+        "word": "da",
+        "start_frame": 104,
+        "end_frame": 108
+      },
+      {
+        "word": "renderização",
+        "start_frame": 108,
+        "end_frame": 126
+      },
+      {
+        "word": "tridimensional",
+        "start_frame": 126,
+        "end_frame": 146
+      },
+      {
+        "word": "do",
+        "start_frame": 146,
+        "end_frame": 155
+      },
+      {
+        "word": "GBA,",
+        "start_frame": 155,
+        "end_frame": 165
+      },
+      {
+        "word": "esse",
+        "start_frame": 176,
+        "end_frame": 186
+      },
+      {
+        "word": "título",
+        "start_frame": 186,
+        "end_frame": 194
+      },
+      {
+        "word": "é",
+        "start_frame": 194,
+        "end_frame": 200
+      },
+      {
+        "word": "o",
+        "start_frame": 200,
+        "end_frame": 202
+      },
+      {
+        "word": "Wing",
+        "start_frame": 202,
+        "end_frame": 208
+      },
+      {
+        "word": "Commander",
+        "start_frame": 208,
+        "end_frame": 221
+      },
+      {
+        "word": "Prophecy,",
+        "start_frame": 221,
+        "end_frame": 237
+      },
+      {
+        "word": "lançado",
+        "start_frame": 245,
+        "end_frame": 266
+      },
+      {
+        "word": "em",
+        "start_frame": 266,
+        "end_frame": 269
+      },
+      {
+        "word": "2003.",
+        "start_frame": 269,
+        "end_frame": 285
+      },
+      {
+        "word": "O",
+        "start_frame": 329,
+        "end_frame": 338
+      },
+      {
+        "word": "jogo",
+        "start_frame": 338,
+        "end_frame": 344
+      },
+      {
+        "word": "foi",
+        "start_frame": 344,
+        "end_frame": 349
+      },
+      {
+        "word": "construído",
+        "start_frame": 349,
+        "end_frame": 361
+      },
+      {
+        "word": "sobre",
+        "start_frame": 361,
+        "end_frame": 370
+      },
+      {
+        "word": "uma",
+        "start_frame": 370,
+        "end_frame": 375
+      },
+      {
+        "word": "das",
+        "start_frame": 375,
+        "end_frame": 378
+      },
+      {
+        "word": "tecnologias",
+        "start_frame": 378,
+        "end_frame": 398
+      },
+      {
+        "word": "mais",
+        "start_frame": 398,
+        "end_frame": 410
+      },
+      {
+        "word": "reverenciadas",
+        "start_frame": 410,
+        "end_frame": 430
+      },
+      {
+        "word": "da",
+        "start_frame": 430,
+        "end_frame": 436
+      },
+      {
+        "word": "época,",
+        "start_frame": 436,
+        "end_frame": 445
+      },
+      {
+        "word": "a",
+        "start_frame": 456,
+        "end_frame": 458
+      },
+      {
+        "word": "Engine",
+        "start_frame": 458,
+        "end_frame": 470
+      },
+      {
+        "word": "Blue",
+        "start_frame": 470,
+        "end_frame": 474
+      },
+      {
+        "word": "Roses,",
+        "start_frame": 474,
+        "end_frame": 485
+      },
+      {
+        "word": "criada",
+        "start_frame": 502,
+        "end_frame": 510
+      },
+      {
+        "word": "pelo",
+        "start_frame": 510,
+        "end_frame": 516
+      },
+      {
+        "word": "estúdio",
+        "start_frame": 516,
+        "end_frame": 525
+      },
+      {
+        "word": "italiano",
+        "start_frame": 525,
+        "end_frame": 538
+      },
+      {
+        "word": "Raylight",
+        "start_frame": 538,
+        "end_frame": 553
+      },
+      {
+        "word": "Games.",
+        "start_frame": 553,
+        "end_frame": 563
+      },
+      {
+        "word": "Quando",
+        "start_frame": 597,
+        "end_frame": 612
+      },
+      {
+        "word": "os",
+        "start_frame": 612,
+        "end_frame": 617
+      },
+      {
+        "word": "engenheiros",
+        "start_frame": 617,
+        "end_frame": 629
+      },
+      {
+        "word": "da",
+        "start_frame": 629,
+        "end_frame": 635
+      },
+      {
+        "word": "Nintendo",
+        "start_frame": 635,
+        "end_frame": 645
+      },
+      {
+        "word": "viram",
+        "start_frame": 645,
+        "end_frame": 660
+      },
+      {
+        "word": "a",
+        "start_frame": 660,
+        "end_frame": 668
+      },
+      {
+        "word": "demonstração",
+        "start_frame": 668,
+        "end_frame": 681
+      },
+      {
+        "word": "técnica",
+        "start_frame": 681,
+        "end_frame": 696
+      },
+      {
+        "word": "desse",
+        "start_frame": 696,
+        "end_frame": 707
+      },
+      {
+        "word": "motor",
+        "start_frame": 707,
+        "end_frame": 713
+      },
+      {
+        "word": "pela",
+        "start_frame": 713,
+        "end_frame": 720
+      },
+      {
+        "word": "primeira",
+        "start_frame": 720,
+        "end_frame": 728
+      },
+      {
+        "word": "vez",
+        "start_frame": 728,
+        "end_frame": 738
+      },
+      {
+        "word": "em",
+        "start_frame": 738,
+        "end_frame": 744
+      },
+      {
+        "word": "feiras",
+        "start_frame": 744,
+        "end_frame": 750
+      },
+      {
+        "word": "internacionais,",
+        "start_frame": 750,
+        "end_frame": 773
+      },
+      {
+        "word": "muitos",
+        "start_frame": 791,
+        "end_frame": 796
+      },
+      {
+        "word": "se",
+        "start_frame": 796,
+        "end_frame": 800
+      },
+      {
+        "word": "recusaram",
+        "start_frame": 800,
+        "end_frame": 811
+      },
+      {
+        "word": "a",
+        "start_frame": 811,
+        "end_frame": 815
+      },
+      {
+        "word": "acreditar",
+        "start_frame": 815,
+        "end_frame": 824
+      },
+      {
+        "word": "que",
+        "start_frame": 824,
+        "end_frame": 829
+      },
+      {
+        "word": "aquele",
+        "start_frame": 829,
+        "end_frame": 835
+      },
+      {
+        "word": "código",
+        "start_frame": 835,
+        "end_frame": 844
+      },
+      {
+        "word": "estava",
+        "start_frame": 844,
+        "end_frame": 853
+      },
+      {
+        "word": "realmente",
+        "start_frame": 859,
+        "end_frame": 869
+      },
+      {
+        "word": "rodando",
+        "start_frame": 869,
+        "end_frame": 883
+      },
+      {
+        "word": "em",
+        "start_frame": 883,
+        "end_frame": 886
+      },
+      {
+        "word": "um",
+        "start_frame": 886,
+        "end_frame": 887
+      },
+      {
+        "word": "Game",
+        "start_frame": 887,
+        "end_frame": 892
+      },
+      {
+        "word": "Boy",
+        "start_frame": 892,
+        "end_frame": 896
+      },
+      {
+        "word": "Advance",
+        "start_frame": 896,
+        "end_frame": 908
+      },
+      {
+        "word": "comum,",
+        "start_frame": 908,
+        "end_frame": 918
+      },
+      {
+        "word": "sem",
+        "start_frame": 932,
+        "end_frame": 940
+      },
+      {
+        "word": "nenhum",
+        "start_frame": 940,
+        "end_frame": 945
+      },
+      {
+        "word": "chip",
+        "start_frame": 945,
+        "end_frame": 954
+      },
+      {
+        "word": "acelerador",
+        "start_frame": 954,
+        "end_frame": 972
+      },
+      {
+        "word": "dentro",
+        "start_frame": 972,
+        "end_frame": 978
+      },
+      {
+        "word": "do",
+        "start_frame": 978,
+        "end_frame": 983
+      },
+      {
+        "word": "cartucho.",
+        "start_frame": 983,
+        "end_frame": 1002
+      },
+      {
+        "word": "E",
+        "start_frame": 1022,
+        "end_frame": 1027
+      },
+      {
+        "word": "como",
+        "start_frame": 1027,
+        "end_frame": 1034
+      },
+      {
+        "word": "a",
+        "start_frame": 1034,
+        "end_frame": 1039
+      },
+      {
+        "word": "CPU",
+        "start_frame": 1039,
+        "end_frame": 1047
+      },
+      {
+        "word": "ARM7",
+        "start_frame": 1047,
+        "end_frame": 1078
+      },
+      {
+        "word": "não",
+        "start_frame": 1078,
+        "end_frame": 1087
+      },
+      {
+        "word": "possui",
+        "start_frame": 1087,
+        "end_frame": 1098
+      },
+      {
+        "word": "unidade",
+        "start_frame": 1098,
+        "end_frame": 1113
+      },
+      {
+        "word": "de",
+        "start_frame": 1113,
+        "end_frame": 1118
+      },
+      {
+        "word": "ponto",
+        "start_frame": 1118,
+        "end_frame": 1126
+      },
+      {
+        "word": "flutuante",
+        "start_frame": 1126,
+        "end_frame": 1144
+      },
+      {
+        "word": "para",
+        "start_frame": 1144,
+        "end_frame": 1150
+      },
+      {
+        "word": "resolver",
+        "start_frame": 1150,
+        "end_frame": 1164
+      },
+      {
+        "word": "contas",
+        "start_frame": 1164,
+        "end_frame": 1177
+      },
+      {
+        "word": "de",
+        "start_frame": 1177,
+        "end_frame": 1180
+      },
+      {
+        "word": "números",
+        "start_frame": 1180,
+        "end_frame": 1187
+      },
+      {
+        "word": "decimais,",
+        "start_frame": 1187,
+        "end_frame": 1205
+      },
+      {
+        "word": "os",
+        "start_frame": 1226,
+        "end_frame": 1229
+      },
+      {
+        "word": "programadores",
+        "start_frame": 1229,
+        "end_frame": 1246
+      },
+      {
+        "word": "pré-calcularam",
+        "start_frame": 1246,
+        "end_frame": 1279
+      },
+      {
+        "word": "milhares",
+        "start_frame": 1279,
+        "end_frame": 1295
+      },
+      {
+        "word": "de",
+        "start_frame": 1295,
+        "end_frame": 1298
+      },
+      {
+        "word": "operações",
+        "start_frame": 1298,
+        "end_frame": 1310
+      },
+      {
+        "word": "trigonométricas",
+        "start_frame": 1310,
+        "end_frame": 1342
+      },
+      {
+        "word": "de",
+        "start_frame": 1342,
+        "end_frame": 1347
+      },
+      {
+        "word": "seno",
+        "start_frame": 1347,
+        "end_frame": 1360
+      },
+      {
+        "word": "e",
+        "start_frame": 1360,
+        "end_frame": 1363
+      },
+      {
+        "word": "cosseno",
+        "start_frame": 1363,
+        "end_frame": 1379
+      },
+      {
+        "word": "e",
+        "start_frame": 1379,
+        "end_frame": 1393
+      },
+      {
+        "word": "armazenaram",
+        "start_frame": 1393,
+        "end_frame": 1406
+      },
+      {
+        "word": "tudo",
+        "start_frame": 1406,
+        "end_frame": 1417
+      },
+      {
+        "word": "em",
+        "start_frame": 1417,
+        "end_frame": 1422
+      },
+      {
+        "word": "tabelas",
+        "start_frame": 1422,
+        "end_frame": 1431
+      },
+      {
+        "word": "estáticas",
+        "start_frame": 1431,
+        "end_frame": 1451
+      },
+      {
+        "word": "dentro",
+        "start_frame": 1451,
+        "end_frame": 1457
+      },
+      {
+        "word": "do",
+        "start_frame": 1457,
+        "end_frame": 1463
+      },
+      {
+        "word": "cartucho.",
+        "start_frame": 1463,
+        "end_frame": 1481
+      }
+    ]
+  }
+]

@@ -1,0 +1,196 @@
+<template>
+  <style>
+    .reg-lanes {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .lane-card {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .lane-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lane-title {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--bp-ink);
+    }
+
+    .lane-badge-err {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      background: var(--bp-danger);
+      color: #0d1117;
+      padding: 6px 14px;
+      border-radius: 2px;
+    }
+
+    .lane-badge-ok {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      background: var(--bp-orange);
+      color: #0d1117;
+      padding: 6px 14px;
+      border-radius: 2px;
+      box-shadow: 3px 3px 0px #000000;
+    }
+
+    .flow-row {
+      display: grid;
+      grid-template-columns: 1fr 72px 1fr 72px 1fr;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .node-box {
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      padding: 18px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .node-box-direct {
+      border-color: var(--bp-orange);
+      background: #1d222c;
+    }
+
+    .node-box-warn {
+      border-color: var(--bp-danger);
+      background: #2c171a;
+    }
+
+    .node-name {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 19px;
+      color: var(--bp-ink);
+    }
+
+    .node-sub {
+      font-size: 18px;
+      color: var(--bp-muted);
+    }
+
+    .arrow-cell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="6.2" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">CONTROLE BARE-METAL • PS1 I/O</span>
+        </div>
+        <span class="bp-pill">SEM OVERHEAD DE SDK</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">ACESSO DIRETO AOS <span class="bp-title-accent">REGISTRADORES DO PS1</span></h1>
+    </header>
+
+    <div class="reg-lanes">
+      <section class="bp-card-alert lane-card" id="lane-std">
+        <div class="lane-head">
+          <span class="lane-title">VIA TRADICIONAL • JOGO COMUM DE 1996</span>
+          <span class="lane-badge-err">PERDA: ~64 KB RAM + CPU</span>
+        </div>
+        <div class="flow-row">
+          <div class="node-box">
+            <span class="node-name">CÓDIGO DO JOGO</span>
+            <span class="node-sub">Chamadas genéricas</span>
+          </div>
+          <div class="arrow-cell">
+            <svg width="56" height="24" viewBox="0 0 56 24"><line x1="2" y1="12" x2="42" y2="12" stroke="#E04F44" stroke-width="4" stroke-dasharray="6 4"/><polygon points="38,5 54,12 38,19" fill="#E04F44"/></svg>
+          </div>
+          <div class="node-box node-box-warn">
+            <span class="node-name" style="color:var(--bp-danger);">LIBPSX + BIOS SONY</span>
+            <span class="node-sub">Camada residente pesada</span>
+          </div>
+          <div class="arrow-cell">
+            <svg width="56" height="24" viewBox="0 0 56 24"><line x1="2" y1="12" x2="42" y2="12" stroke="#E04F44" stroke-width="4" stroke-dasharray="6 4"/><polygon points="38,5 54,12 38,19" fill="#E04F44"/></svg>
+          </div>
+          <div class="node-box">
+            <span class="node-name">HARDWARE PS1</span>
+            <span class="node-sub">CD-ROM com fila rígida</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="bp-card-focus lane-card" id="lane-nd">
+        <div class="lane-head">
+          <span class="lane-title" style="color:var(--bp-orange);">CRASH BANDICOOT • DRIVERS PROPRIETÁRIOS</span>
+          <span class="lane-badge-ok">GANHO: +64 KB LIVRES + SPOOLING TOTAL</span>
+        </div>
+        <div class="flow-row">
+          <div class="node-box node-box-direct">
+            <span class="node-name" style="color:var(--bp-cream);">ENGINE NAUGHTY DOG</span>
+            <span class="node-sub">Escrita direta em endereços</span>
+          </div>
+          <div class="arrow-cell">
+            <svg width="56" height="24" viewBox="0 0 56 24">
+              <line x1="2" y1="12" x2="42" y2="12" stroke="#E86F24" stroke-width="5"/>
+              <polygon points="38,4 54,12 38,20" fill="#E86F24"/>
+              <rect id="dma-p1" x="6" y="7" width="12" height="10" fill="#CFCB7B"/>
+            </svg>
+          </div>
+          <div class="node-box node-box-direct">
+            <span class="node-name" style="color:var(--bp-orange);">REGISTRADORES (I/O)</span>
+            <span class="node-sub">CD-ROM / DMA / GPU sem BIOS</span>
+          </div>
+          <div class="arrow-cell">
+            <svg width="56" height="24" viewBox="0 0 56 24">
+              <line x1="2" y1="12" x2="42" y2="12" stroke="#E86F24" stroke-width="5"/>
+              <polygon points="38,4 54,12 38,20" fill="#E86F24"/>
+              <rect id="dma-p2" x="6" y="7" width="12" height="10" fill="#CFCB7B"/>
+            </svg>
+          </div>
+          <div class="node-box node-box-direct">
+            <span class="node-name">SILÍCIO DEDICADO</span>
+            <span class="node-sub">Streaming contínuo 300 KB/s</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer">
+      <p class="bp-footer-text"><strong>Sem intermediários:</strong> reescrever os drivers do CD liberou <strong>memória e precisão de setor</strong>.</p>
+      <span class="bp-footer-badge">ARQUIVO • HARDWARE BARE-METAL</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#lane-std', { opacity: 0.9, y: -10 }, { opacity: 0.78, y: 0, duration: 0.4, ease: 'power3.out' }, 0.1);
+    tl.fromTo('#lane-nd', { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.25);
+    tl.fromTo(['#dma-p1', '#dma-p2'], { x: 0 }, { x: 26, duration: 0.75, repeat: 5, ease: 'none' }, 0.3);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

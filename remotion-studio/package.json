@@ -1,0 +1,33 @@
+{
+  "name": "remotion-ai-studio",
+  "version": "1.0.0",
+  "description": "Template de Vídeos Animados com Remotion para OpenCode & Aider + Qwen3-Coder",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render src/index.ts ShowcaseVideo out/showcase.mp4",
+    "render:short": "remotion render src/index.ts FacelessShort out/faceless-short.mp4",
+    "render:nomad": "remotion render src/index.ts NomadArchiveEssay out/nomad-archive-essay.mp4",
+    "render:bearpixel": "remotion render src/index.ts BearPixelCountdown out/bear-pixel-ep01.mp4",
+    "render:gba": "remotion render src/index.ts BearPixelGBA out/bear-pixel-ep02-gba3d.mp4",
+    "render:zelda": "remotion render src/index.ts BearPixelZelda out/zelda-ocarina-of-time-64.mp4",
+    "render:shorts": "remotion bundle && remotion render build/ BearPixelShort01 out/shorts/short_01.mp4 && remotion render build/ BearPixelShort02 out/shorts/short_02.mp4 && remotion render build/ BearPixelShort03 out/shorts/short_03.mp4",
+    "render:tiktok-extras": "remotion bundle && remotion render build/ BearPixelTikTok01 out/shorts/tiktok_01.mp4 && remotion render build/ BearPixelTikTok02 out/shorts/tiktok_02.mp4",
+    "render:vertical-pack": "remotion bundle && remotion render build/ BearPixelShort01 out/shorts/short_01.mp4 && remotion render build/ BearPixelShort02 out/shorts/short_02.mp4 && remotion render build/ BearPixelShort03 out/shorts/short_03.mp4 && remotion render build/ BearPixelTikTok01 out/shorts/tiktok_01.mp4 && remotion render build/ BearPixelTikTok02 out/shorts/tiktok_02.mp4",
+    "render:intro": "remotion render src/index.ts BearPixelIntro out/bear-pixel-intro.mp4",
+    "render:cta": "remotion render src/index.ts RetroCTAPreset out/retro-cta-preset.mp4",
+    "build": "remotion bundle"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "@remotion/player": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/web": "^0.0.166",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "frames": {
+    "mascote_0000.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 500,
+        "h": 500
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 500,
+        "h": 500
+      },
+      "sourceSize": {
+        "w": 500,
+        "h": 500
+      },
+      "duration": 100
+    }
+  },
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "exporter": "export_aseprite_mascot.py",
+    "sourceFile": "bear-pixel-br/mascote_bear_pixel.aseprite",
+    "image": "bear_spritesheet.png",
+    "format": "RGBA8888",
+    "canvasSize": {
+      "w": 50,
+      "h": 50
+    },
+    "size": {
+      "w": 500,
+      "h": 500
+    },
+    "frameSize": {
+      "w": 500,
+      "h": 500
+    },
+    "scale": "10",
+    "bpp": 32,
+    "frameTags": [],
+    "layers": [
+      {
+        "name": "Camada 1",
+        "slug": "camada_1",
+        "file": "branding/layer_camada_1.png",
+        "opacity": 255,
+        "blendMode": 0,
+        "source": "native"
+      }
+    ],
+    "semanticLayers": [
+      {
+        "name": "sombra",
+        "file": "branding/layer_sombra.png",
+        "role": "rigged_semantic_layer"
+      },
+      {
+        "name": "corpo_cabeca",
+        "file": "branding/layer_corpo_cabeca.png",
+        "role": "rigged_semantic_layer"
+      },
+      {
+        "name": "cachecol",
+        "file": "branding/layer_cachecol.png",
+        "role": "rigged_semantic_layer"
+      },
+      {
+        "name": "olhos",
+        "file": "branding/layer_olhos.png",
+        "role": "rigged_semantic_layer"
+      },
+      {
+        "name": "olhos_blink",
+        "file": "branding/layer_olhos_blink.png",
+        "role": "blink"
+      },
+      {
+        "name": "bone",
+        "file": "branding/layer_bone.png",
+        "role": "rigged_semantic_layer"
+      }
+    ]
+  }
+}

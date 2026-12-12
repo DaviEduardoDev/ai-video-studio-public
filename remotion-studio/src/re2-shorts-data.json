@@ -1,0 +1,2151 @@
+[
+  {
+    "id": "re2_short_01",
+    "compositionId": "RE2Short01",
+    "hook_title": "OS 2 CDS DE RESIDENT EVIL 2 ERAM UM ERRO?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/re2_short_01.mp3",
+    "bgm_file": "music/re2_n64/bgm_02_b2_data_dedup_pulse.mp3",
+    "bgm_volume": 0.11,
+    "audio_duration_sec": 33.264,
+    "total_frames": 1020,
+    "duration_sec": 34.0,
+    "scenes": [
+      {
+        "id": "02_b1_re2_ps1_eyeball_title_intro",
+        "src": "broll/re2_n64/02_b1_re2_ps1_eyeball_title_intro.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/02_b1_re2_ps1_eyeball_title_intro.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 139,
+        "start_frame": 0,
+        "end_frame": 135,
+        "scene_label": "PLAYSTATION • 2 CDS"
+      },
+      {
+        "id": "03_b1_re2_ps1_raccoon_streets_night",
+        "src": "broll/re2_n64/03_b1_re2_ps1_raccoon_streets_night.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/03_b1_re2_ps1_raccoon_streets_night.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 127,
+        "start_frame": 135,
+        "end_frame": 258,
+        "scene_label": "LEON OU CLAIRE • CD DIRETO"
+      },
+      {
+        "id": "re2_ps1_disc2_claire",
+        "src": "broll/re2_n64/re2_ps1_disc2_claire.jpg",
+        "media_type": "image",
+        "background_video": "broll/re2_n64/08_b2_re2_ps1_rpd_main_hall_claire.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 140,
+        "start_frame": 258,
+        "end_frame": 368,
+        "scene_label": "DISCO 2 • CLAIRE REDFIELD"
+      },
+      {
+        "id": "10_b2_re2_n64_rpd_licker_hall_leon",
+        "src": "broll/re2_n64/10_b2_re2_n64_rpd_licker_hall_leon.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/10_b2_re2_n64_rpd_licker_hall_leon.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 179,
+        "start_frame": 368,
+        "end_frame": 543,
+        "scene_label": "INIMIGOS E DELEGACIA DUPLICADOS"
+      },
+      {
+        "id": "11_b2_re2_n64_rpd_stars_office_leon",
+        "src": "broll/re2_n64/11_b2_re2_n64_rpd_stars_office_leon.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/11_b2_re2_n64_rpd_stars_office_leon.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 116,
+        "start_frame": 543,
+        "end_frame": 655,
+        "scene_label": "PLANO INICIAL ERA 1 SÓ CD"
+      },
+      {
+        "id": "12_b2_re2_ps1_stars_office_claire",
+        "src": "broll/re2_n64/12_b2_re2_ps1_stars_office_claire.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/12_b2_re2_ps1_stars_office_claire.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 119,
+        "start_frame": 655,
+        "end_frame": 770,
+        "scene_label": "ESTOUROU E VIROU 2 DISCOS"
+      },
+      {
+        "id": "hf_diagram_re2_disc_dedup",
+        "src": "broll/re2_n64/hf_diagram_re2_disc_dedup.mp4",
+        "media_type": "image",
+        "background_video": "broll/re2_n64/14_b2_re2_n64_claire_streets_bus.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 185,
+        "start_frame": 770,
+        "end_frame": 945,
+        "scene_label": "DIAGRAMA • DESDUPLICAÇÃO EM 64 MB"
+      },
+      {
+        "id": "14_b2_re2_n64_claire_streets_bus",
+        "src": "broll/re2_n64/14_b2_re2_n64_claire_streets_bus.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/14_b2_re2_n64_claire_streets_bus.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 79,
+        "start_frame": 945,
+        "end_frame": 1020,
+        "scene_label": "NINTENDO 64 • CARTUCHO ÚNICO"
+      }
+    ],
+    "words": [
+      {
+        "word": "Dois",
+        "start_frame": 0,
+        "end_frame": 8
+      },
+      {
+        "word": "CDs",
+        "start_frame": 8,
+        "end_frame": 18
+      },
+      {
+        "word": "inteiros",
+        "start_frame": 18,
+        "end_frame": 38
+      },
+      {
+        "word": "era",
+        "start_frame": 38,
+        "end_frame": 46
+      },
+      {
+        "word": "puro",
+        "start_frame": 46,
+        "end_frame": 53
+      },
+      {
+        "word": "desperdício",
+        "start_frame": 53,
+        "end_frame": 70
+      },
+      {
+        "word": "na",
+        "start_frame": 70,
+        "end_frame": 74
+      },
+      {
+        "word": "versão",
+        "start_frame": 74,
+        "end_frame": 82
+      },
+      {
+        "word": "de",
+        "start_frame": 82,
+        "end_frame": 87
+      },
+      {
+        "word": "PlayStation",
+        "start_frame": 87,
+        "end_frame": 103
+      },
+      {
+        "word": "de",
+        "start_frame": 103,
+        "end_frame": 113
+      },
+      {
+        "word": "Resident",
+        "start_frame": 113,
+        "end_frame": 124
+      },
+      {
+        "word": "Evil",
+        "start_frame": 124,
+        "end_frame": 129
+      },
+      {
+        "word": "2.",
+        "start_frame": 129,
+        "end_frame": 147
+      },
+      {
+        "word": "Como",
+        "start_frame": 155,
+        "end_frame": 161
+      },
+      {
+        "word": "o",
+        "start_frame": 161,
+        "end_frame": 166
+      },
+      {
+        "word": "jogador",
+        "start_frame": 166,
+        "end_frame": 176
+      },
+      {
+        "word": "podia",
+        "start_frame": 176,
+        "end_frame": 185
+      },
+      {
+        "word": "começar",
+        "start_frame": 185,
+        "end_frame": 198
+      },
+      {
+        "word": "direto",
+        "start_frame": 198,
+        "end_frame": 214
+      },
+      {
+        "word": "pelo",
+        "start_frame": 214,
+        "end_frame": 220
+      },
+      {
+        "word": "disco",
+        "start_frame": 220,
+        "end_frame": 229
+      },
+      {
+        "word": "do",
+        "start_frame": 229,
+        "end_frame": 237
+      },
+      {
+        "word": "Leon",
+        "start_frame": 237,
+        "end_frame": 243
+      },
+      {
+        "word": "ou",
+        "start_frame": 243,
+        "end_frame": 253
+      },
+      {
+        "word": "pelo",
+        "start_frame": 253,
+        "end_frame": 260
+      },
+      {
+        "word": "da",
+        "start_frame": 260,
+        "end_frame": 266
+      },
+      {
+        "word": "Claire,",
+        "start_frame": 266,
+        "end_frame": 274
+      },
+      {
+        "word": "sem",
+        "start_frame": 285,
+        "end_frame": 290
+      },
+      {
+        "word": "trocar",
+        "start_frame": 290,
+        "end_frame": 301
+      },
+      {
+        "word": "de",
+        "start_frame": 301,
+        "end_frame": 306
+      },
+      {
+        "word": "CD",
+        "start_frame": 306,
+        "end_frame": 311
+      },
+      {
+        "word": "durante",
+        "start_frame": 311,
+        "end_frame": 320
+      },
+      {
+        "word": "a",
+        "start_frame": 320,
+        "end_frame": 326
+      },
+      {
+        "word": "campanha,",
+        "start_frame": 326,
+        "end_frame": 340
+      },
+      {
+        "word": "cada",
+        "start_frame": 349,
+        "end_frame": 353
+      },
+      {
+        "word": "mídia",
+        "start_frame": 353,
+        "end_frame": 365
+      },
+      {
+        "word": "carregava",
+        "start_frame": 365,
+        "end_frame": 381
+      },
+      {
+        "word": "cópias",
+        "start_frame": 381,
+        "end_frame": 392
+      },
+      {
+        "word": "repetidas",
+        "start_frame": 392,
+        "end_frame": 413
+      },
+      {
+        "word": "da",
+        "start_frame": 413,
+        "end_frame": 418
+      },
+      {
+        "word": "delegacia,",
+        "start_frame": 418,
+        "end_frame": 439
+      },
+      {
+        "word": "dos",
+        "start_frame": 444,
+        "end_frame": 448
+      },
+      {
+        "word": "inimigos,",
+        "start_frame": 448,
+        "end_frame": 465
+      },
+      {
+        "word": "das",
+        "start_frame": 475,
+        "end_frame": 481
+      },
+      {
+        "word": "músicas",
+        "start_frame": 481,
+        "end_frame": 497
+      },
+      {
+        "word": "e",
+        "start_frame": 497,
+        "end_frame": 503
+      },
+      {
+        "word": "de",
+        "start_frame": 503,
+        "end_frame": 509
+      },
+      {
+        "word": "várias",
+        "start_frame": 509,
+        "end_frame": 517
+      },
+      {
+        "word": "cutscenes.",
+        "start_frame": 517,
+        "end_frame": 533
+      },
+      {
+        "word": "Na",
+        "start_frame": 546,
+        "end_frame": 551
+      },
+      {
+        "word": "verdade,",
+        "start_frame": 551,
+        "end_frame": 568
+      },
+      {
+        "word": "a",
+        "start_frame": 572,
+        "end_frame": 576
+      },
+      {
+        "word": "Capcom",
+        "start_frame": 576,
+        "end_frame": 584
+      },
+      {
+        "word": "planejava",
+        "start_frame": 584,
+        "end_frame": 602
+      },
+      {
+        "word": "lançar",
+        "start_frame": 602,
+        "end_frame": 615
+      },
+      {
+        "word": "o",
+        "start_frame": 615,
+        "end_frame": 619
+      },
+      {
+        "word": "jogo",
+        "start_frame": 619,
+        "end_frame": 623
+      },
+      {
+        "word": "em",
+        "start_frame": 623,
+        "end_frame": 628
+      },
+      {
+        "word": "um",
+        "start_frame": 628,
+        "end_frame": 632
+      },
+      {
+        "word": "único",
+        "start_frame": 632,
+        "end_frame": 637
+      },
+      {
+        "word": "CD,",
+        "start_frame": 637,
+        "end_frame": 647
+      },
+      {
+        "word": "mas",
+        "start_frame": 657,
+        "end_frame": 661
+      },
+      {
+        "word": "estourou",
+        "start_frame": 661,
+        "end_frame": 674
+      },
+      {
+        "word": "o",
+        "start_frame": 674,
+        "end_frame": 676
+      },
+      {
+        "word": "limite",
+        "start_frame": 676,
+        "end_frame": 683
+      },
+      {
+        "word": "de",
+        "start_frame": 683,
+        "end_frame": 691
+      },
+      {
+        "word": "espaço",
+        "start_frame": 691,
+        "end_frame": 700
+      },
+      {
+        "word": "no",
+        "start_frame": 700,
+        "end_frame": 704
+      },
+      {
+        "word": "meio",
+        "start_frame": 704,
+        "end_frame": 709
+      },
+      {
+        "word": "da",
+        "start_frame": 709,
+        "end_frame": 716
+      },
+      {
+        "word": "produção",
+        "start_frame": 716,
+        "end_frame": 728
+      },
+      {
+        "word": "e",
+        "start_frame": 728,
+        "end_frame": 744
+      },
+      {
+        "word": "dividiu",
+        "start_frame": 744,
+        "end_frame": 753
+      },
+      {
+        "word": "tudo",
+        "start_frame": 753,
+        "end_frame": 758
+      },
+      {
+        "word": "em",
+        "start_frame": 758,
+        "end_frame": 763
+      },
+      {
+        "word": "dois.",
+        "start_frame": 763,
+        "end_frame": 772
+      },
+      {
+        "word": "Ao",
+        "start_frame": 772,
+        "end_frame": 788
+      },
+      {
+        "word": "juntar",
+        "start_frame": 788,
+        "end_frame": 803
+      },
+      {
+        "word": "Leon",
+        "start_frame": 803,
+        "end_frame": 811
+      },
+      {
+        "word": "e",
+        "start_frame": 811,
+        "end_frame": 817
+      },
+      {
+        "word": "Claire",
+        "start_frame": 817,
+        "end_frame": 823
+      },
+      {
+        "word": "no",
+        "start_frame": 823,
+        "end_frame": 827
+      },
+      {
+        "word": "mesmo",
+        "start_frame": 827,
+        "end_frame": 835
+      },
+      {
+        "word": "cartucho,",
+        "start_frame": 835,
+        "end_frame": 859
+      },
+      {
+        "word": "a",
+        "start_frame": 862,
+        "end_frame": 863
+      },
+      {
+        "word": "equipe",
+        "start_frame": 863,
+        "end_frame": 871
+      },
+      {
+        "word": "cortou",
+        "start_frame": 871,
+        "end_frame": 886
+      },
+      {
+        "word": "toda",
+        "start_frame": 886,
+        "end_frame": 891
+      },
+      {
+        "word": "essa",
+        "start_frame": 891,
+        "end_frame": 898
+      },
+      {
+        "word": "duplicação",
+        "start_frame": 898,
+        "end_frame": 914
+      },
+      {
+        "word": "de",
+        "start_frame": 914,
+        "end_frame": 920
+      },
+      {
+        "word": "uma",
+        "start_frame": 920,
+        "end_frame": 924
+      },
+      {
+        "word": "vez",
+        "start_frame": 924,
+        "end_frame": 930
+      },
+      {
+        "word": "só.",
+        "start_frame": 930,
+        "end_frame": 939
+      },
+      {
+        "word": "Só",
+        "start_frame": 956,
+        "end_frame": 962
+      },
+      {
+        "word": "assim",
+        "start_frame": 962,
+        "end_frame": 971
+      },
+      {
+        "word": "eles",
+        "start_frame": 971,
+        "end_frame": 977
+      },
+      {
+        "word": "provaram",
+        "start_frame": 977,
+        "end_frame": 993
+      },
+      {
+        "word": "que...",
+        "start_frame": 993,
+        "end_frame": 996
+      }
+    ]
+  },
+  {
+    "id": "re2_short_02",
+    "compositionId": "RE2Short02",
+    "hook_title": "4 GB DE FILME NUM CARTUCHO DE 64 MB?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/re2_short_02.mp3",
+    "bgm_file": "music/re2_n64/bgm_03_b3_fmv_tension_escalation.mp3",
+    "bgm_volume": 0.11,
+    "audio_duration_sec": 56.592,
+    "total_frames": 1720,
+    "duration_sec": 57.333,
+    "scenes": [
+      {
+        "id": "15_b3_re2_n64_opening_fmv_cutscene_comparison",
+        "src": "broll/re2_n64/15_b3_re2_n64_opening_fmv_cutscene_comparison.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/15_b3_re2_n64_opening_fmv_cutscene_comparison.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 179,
+        "start_frame": 0,
+        "end_frame": 175,
+        "scene_label": "N64 • SEM CHIP DE VÍDEO"
+      },
+      {
+        "id": "re2_n64_cartridge",
+        "src": "broll/re2_n64/re2_n64_cartridge.jpg",
+        "media_type": "image",
+        "background_video": "broll/re2_n64/58_b3_re2_n64_fmv_truck_crash.mp4",
+        "background_clip_frames": 415,
+        "clip_frames": 185,
+        "start_frame": 175,
+        "end_frame": 350,
+        "scene_label": "CARTUCHO DE 64 MB • LIMITE FÍSICO"
+      },
+      {
+        "id": "16_b3_re2_ps1_opening_fmv_umbrella_vial",
+        "src": "broll/re2_n64/16_b3_re2_ps1_opening_fmv_umbrella_vial.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/16_b3_re2_ps1_opening_fmv_umbrella_vial.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 140,
+        "start_frame": 350,
+        "end_frame": 486,
+        "scene_label": "27 MIL QUADROS • COR 24 BITS"
+      },
+      {
+        "id": "hf_diagram_re2_fmv_pipeline",
+        "src": "broll/re2_n64/hf_diagram_re2_fmv_pipeline.mp4",
+        "media_type": "image",
+        "background_video": "broll/re2_n64/19_b3_re2_n64_opening_fmv_leon_closeup.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 185,
+        "start_frame": 486,
+        "end_frame": 681,
+        "scene_label": "TODD MEYNINK • 6 CAMADAS FMV"
+      },
+      {
+        "id": "19_b3_re2_n64_opening_fmv_leon_closeup",
+        "src": "broll/re2_n64/19_b3_re2_n64_opening_fmv_leon_closeup.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/19_b3_re2_n64_opening_fmv_leon_closeup.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 275,
+        "start_frame": 681,
+        "end_frame": 952,
+        "scene_label": "FORMATO YCBCR • COR CORTADA"
+      },
+      {
+        "id": "17_b3_re2_n64_opening_fmv_claire_diner",
+        "src": "broll/re2_n64/17_b3_re2_n64_opening_fmv_claire_diner.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/17_b3_re2_n64_opening_fmv_claire_diner.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 140,
+        "start_frame": 952,
+        "end_frame": 1088,
+        "scene_label": "1/2 BRILHO + TAXA VARIÁVEL"
+      },
+      {
+        "id": "21_b3_re2_n64_birkin_train_explosion_fmv",
+        "src": "broll/re2_n64/21_b3_re2_n64_birkin_train_explosion_fmv.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/21_b3_re2_n64_birkin_train_explosion_fmv.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 131,
+        "start_frame": 1088,
+        "end_frame": 1215,
+        "scene_label": "MAIS DADOS NAS EXPLOSÕES"
+      },
+      {
+        "id": "18_b3_re2_ps1_opening_fmv_police_car",
+        "src": "broll/re2_n64/18_b3_re2_ps1_opening_fmv_police_car.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/18_b3_re2_ps1_opening_fmv_police_car.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 169,
+        "start_frame": 1215,
+        "end_frame": 1380,
+        "scene_label": "30 -> 15 FPS + INTERPOLAÇÃO"
+      },
+      {
+        "id": "20_b3_re2_n64_lab_self_destruct_timer",
+        "src": "broll/re2_n64/20_b3_re2_n64_lab_self_destruct_timer.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/20_b3_re2_n64_lab_self_destruct_timer.mp4",
+        "background_clip_frames": 383,
+        "clip_frames": 122,
+        "start_frame": 1380,
+        "end_frame": 1498,
+        "scene_label": "QUADROS IDÊNTICOS REAPROVEITADOS"
+      },
+      {
+        "id": "26_b4_re2_n64_birkin_g2_elevator_boss",
+        "src": "broll/re2_n64/26_b4_re2_n64_birkin_g2_elevator_boss.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/26_b4_re2_n64_birkin_g2_elevator_boss.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 226,
+        "start_frame": 1498,
+        "end_frame": 1720,
+        "scene_label": "COPROCESSADOR AMPLIA NA TELA"
+      }
+    ],
+    "words": [
+      {
+        "word": "4",
+        "start_frame": 0,
+        "end_frame": 14
+      },
+      {
+        "word": "GB",
+        "start_frame": 14,
+        "end_frame": 25
+      },
+      {
+        "word": "de",
+        "start_frame": 25,
+        "end_frame": 34
+      },
+      {
+        "word": "vídeo",
+        "start_frame": 34,
+        "end_frame": 44
+      },
+      {
+        "word": "bruto",
+        "start_frame": 44,
+        "end_frame": 56
+      },
+      {
+        "word": "couberam",
+        "start_frame": 56,
+        "end_frame": 70
+      },
+      {
+        "word": "num",
+        "start_frame": 70,
+        "end_frame": 73
+      },
+      {
+        "word": "cartucho",
+        "start_frame": 73,
+        "end_frame": 89
+      },
+      {
+        "word": "de",
+        "start_frame": 89,
+        "end_frame": 93
+      },
+      {
+        "word": "Nintendo",
+        "start_frame": 93,
+        "end_frame": 102
+      },
+      {
+        "word": "64",
+        "start_frame": 102,
+        "end_frame": 131
+      },
+      {
+        "word": "sem",
+        "start_frame": 131,
+        "end_frame": 141
+      },
+      {
+        "word": "chip",
+        "start_frame": 141,
+        "end_frame": 149
+      },
+      {
+        "word": "de",
+        "start_frame": 149,
+        "end_frame": 157
+      },
+      {
+        "word": "vídeo.",
+        "start_frame": 157,
+        "end_frame": 166
+      },
+      {
+        "word": "Os",
+        "start_frame": 179,
+        "end_frame": 185
+      },
+      {
+        "word": "15",
+        "start_frame": 185,
+        "end_frame": 194
+      },
+      {
+        "word": "minutos",
+        "start_frame": 194,
+        "end_frame": 206
+      },
+      {
+        "word": "de",
+        "start_frame": 206,
+        "end_frame": 212
+      },
+      {
+        "word": "cutscenes",
+        "start_frame": 212,
+        "end_frame": 231
+      },
+      {
+        "word": "somavam",
+        "start_frame": 231,
+        "end_frame": 247
+      },
+      {
+        "word": "mais",
+        "start_frame": 247,
+        "end_frame": 255
+      },
+      {
+        "word": "de",
+        "start_frame": 255,
+        "end_frame": 260
+      },
+      {
+        "word": "27",
+        "start_frame": 260,
+        "end_frame": 274
+      },
+      {
+        "word": "mil",
+        "start_frame": 274,
+        "end_frame": 280
+      },
+      {
+        "word": "quadros",
+        "start_frame": 280,
+        "end_frame": 298
+      },
+      {
+        "word": "a",
+        "start_frame": 298,
+        "end_frame": 307
+      },
+      {
+        "word": "30",
+        "start_frame": 307,
+        "end_frame": 317
+      },
+      {
+        "word": "quadros",
+        "start_frame": 317,
+        "end_frame": 328
+      },
+      {
+        "word": "por",
+        "start_frame": 328,
+        "end_frame": 332
+      },
+      {
+        "word": "segundo",
+        "start_frame": 332,
+        "end_frame": 344
+      },
+      {
+        "word": "em",
+        "start_frame": 344,
+        "end_frame": 360
+      },
+      {
+        "word": "320",
+        "start_frame": 360,
+        "end_frame": 383
+      },
+      {
+        "word": "por",
+        "start_frame": 383,
+        "end_frame": 392
+      },
+      {
+        "word": "160",
+        "start_frame": 392,
+        "end_frame": 410
+      },
+      {
+        "word": "pixels",
+        "start_frame": 410,
+        "end_frame": 427
+      },
+      {
+        "word": "e",
+        "start_frame": 427,
+        "end_frame": 436
+      },
+      {
+        "word": "cor",
+        "start_frame": 436,
+        "end_frame": 441
+      },
+      {
+        "word": "de",
+        "start_frame": 441,
+        "end_frame": 446
+      },
+      {
+        "word": "24",
+        "start_frame": 446,
+        "end_frame": 460
+      },
+      {
+        "word": "bits.",
+        "start_frame": 460,
+        "end_frame": 472
+      },
+      {
+        "word": "Em",
+        "start_frame": 493,
+        "end_frame": 498
+      },
+      {
+        "word": "dezembro",
+        "start_frame": 498,
+        "end_frame": 513
+      },
+      {
+        "word": "de",
+        "start_frame": 513,
+        "end_frame": 517
+      },
+      {
+        "word": "1998,",
+        "start_frame": 517,
+        "end_frame": 553
+      },
+      {
+        "word": "o",
+        "start_frame": 563,
+        "end_frame": 566
+      },
+      {
+        "word": "engenheiro",
+        "start_frame": 566,
+        "end_frame": 578
+      },
+      {
+        "word": "Todd",
+        "start_frame": 578,
+        "end_frame": 589
+      },
+      {
+        "word": "Meynink",
+        "start_frame": 589,
+        "end_frame": 607
+      },
+      {
+        "word": "assumiu",
+        "start_frame": 607,
+        "end_frame": 622
+      },
+      {
+        "word": "a",
+        "start_frame": 622,
+        "end_frame": 625
+      },
+      {
+        "word": "missão",
+        "start_frame": 625,
+        "end_frame": 635
+      },
+      {
+        "word": "e",
+        "start_frame": 635,
+        "end_frame": 643
+      },
+      {
+        "word": "criou",
+        "start_frame": 643,
+        "end_frame": 647
+      },
+      {
+        "word": "um",
+        "start_frame": 647,
+        "end_frame": 652
+      },
+      {
+        "word": "sistema",
+        "start_frame": 652,
+        "end_frame": 661
+      },
+      {
+        "word": "proprietário",
+        "start_frame": 661,
+        "end_frame": 682
+      },
+      {
+        "word": "de",
+        "start_frame": 682,
+        "end_frame": 690
+      },
+      {
+        "word": "vídeo",
+        "start_frame": 690,
+        "end_frame": 697
+      },
+      {
+        "word": "em",
+        "start_frame": 697,
+        "end_frame": 706
+      },
+      {
+        "word": "6",
+        "start_frame": 706,
+        "end_frame": 713
+      },
+      {
+        "word": "camadas.",
+        "start_frame": 713,
+        "end_frame": 730
+      },
+      {
+        "word": "Primeiro",
+        "start_frame": 730,
+        "end_frame": 753
+      },
+      {
+        "word": "separou",
+        "start_frame": 753,
+        "end_frame": 766
+      },
+      {
+        "word": "o",
+        "start_frame": 766,
+        "end_frame": 772
+      },
+      {
+        "word": "brilho",
+        "start_frame": 772,
+        "end_frame": 779
+      },
+      {
+        "word": "e",
+        "start_frame": 779,
+        "end_frame": 785
+      },
+      {
+        "word": "cor",
+        "start_frame": 785,
+        "end_frame": 788
+      },
+      {
+        "word": "no",
+        "start_frame": 788,
+        "end_frame": 794
+      },
+      {
+        "word": "formato",
+        "start_frame": 794,
+        "end_frame": 811
+      },
+      {
+        "word": "YCbCr",
+        "start_frame": 811,
+        "end_frame": 848
+      },
+      {
+        "word": "para",
+        "start_frame": 848,
+        "end_frame": 857
+      },
+      {
+        "word": "cortar",
+        "start_frame": 857,
+        "end_frame": 867
+      },
+      {
+        "word": "informações",
+        "start_frame": 867,
+        "end_frame": 887
+      },
+      {
+        "word": "de",
+        "start_frame": 887,
+        "end_frame": 895
+      },
+      {
+        "word": "cor",
+        "start_frame": 895,
+        "end_frame": 901
+      },
+      {
+        "word": "que",
+        "start_frame": 901,
+        "end_frame": 906
+      },
+      {
+        "word": "o",
+        "start_frame": 906,
+        "end_frame": 907
+      },
+      {
+        "word": "olho",
+        "start_frame": 907,
+        "end_frame": 912
+      },
+      {
+        "word": "humano",
+        "start_frame": 912,
+        "end_frame": 920
+      },
+      {
+        "word": "quase",
+        "start_frame": 920,
+        "end_frame": 929
+      },
+      {
+        "word": "não",
+        "start_frame": 929,
+        "end_frame": 936
+      },
+      {
+        "word": "percebe,",
+        "start_frame": 936,
+        "end_frame": 953
+      },
+      {
+        "word": "e",
+        "start_frame": 958,
+        "end_frame": 960
+      },
+      {
+        "word": "ainda",
+        "start_frame": 960,
+        "end_frame": 967
+      },
+      {
+        "word": "reduziu",
+        "start_frame": 967,
+        "end_frame": 978
+      },
+      {
+        "word": "o",
+        "start_frame": 978,
+        "end_frame": 982
+      },
+      {
+        "word": "brilho",
+        "start_frame": 982,
+        "end_frame": 988
+      },
+      {
+        "word": "pela",
+        "start_frame": 988,
+        "end_frame": 994
+      },
+      {
+        "word": "metade.",
+        "start_frame": 994,
+        "end_frame": 1019
+      },
+      {
+        "word": "Depois",
+        "start_frame": 1024,
+        "end_frame": 1037
+      },
+      {
+        "word": "aplicou",
+        "start_frame": 1037,
+        "end_frame": 1051
+      },
+      {
+        "word": "taxa",
+        "start_frame": 1051,
+        "end_frame": 1063
+      },
+      {
+        "word": "de",
+        "start_frame": 1063,
+        "end_frame": 1067
+      },
+      {
+        "word": "bits",
+        "start_frame": 1067,
+        "end_frame": 1075
+      },
+      {
+        "word": "variável,",
+        "start_frame": 1075,
+        "end_frame": 1093
+      },
+      {
+        "word": "jogando",
+        "start_frame": 1103,
+        "end_frame": 1111
+      },
+      {
+        "word": "mais",
+        "start_frame": 1111,
+        "end_frame": 1120
+      },
+      {
+        "word": "dados",
+        "start_frame": 1120,
+        "end_frame": 1130
+      },
+      {
+        "word": "nas",
+        "start_frame": 1130,
+        "end_frame": 1136
+      },
+      {
+        "word": "explosões",
+        "start_frame": 1136,
+        "end_frame": 1159
+      },
+      {
+        "word": "e",
+        "start_frame": 1159,
+        "end_frame": 1167
+      },
+      {
+        "word": "economizando",
+        "start_frame": 1167,
+        "end_frame": 1180
+      },
+      {
+        "word": "nas",
+        "start_frame": 1180,
+        "end_frame": 1185
+      },
+      {
+        "word": "cenas",
+        "start_frame": 1185,
+        "end_frame": 1192
+      },
+      {
+        "word": "paradas.",
+        "start_frame": 1192,
+        "end_frame": 1209
+      },
+      {
+        "word": "Na",
+        "start_frame": 1220,
+        "end_frame": 1227
+      },
+      {
+        "word": "sequência",
+        "start_frame": 1227,
+        "end_frame": 1243
+      },
+      {
+        "word": "cortou",
+        "start_frame": 1243,
+        "end_frame": 1254
+      },
+      {
+        "word": "a",
+        "start_frame": 1254,
+        "end_frame": 1256
+      },
+      {
+        "word": "animação",
+        "start_frame": 1256,
+        "end_frame": 1268
+      },
+      {
+        "word": "de",
+        "start_frame": 1268,
+        "end_frame": 1275
+      },
+      {
+        "word": "30",
+        "start_frame": 1275,
+        "end_frame": 1287
+      },
+      {
+        "word": "para",
+        "start_frame": 1287,
+        "end_frame": 1295
+      },
+      {
+        "word": "15",
+        "start_frame": 1295,
+        "end_frame": 1306
+      },
+      {
+        "word": "quadros",
+        "start_frame": 1306,
+        "end_frame": 1316
+      },
+      {
+        "word": "por",
+        "start_frame": 1316,
+        "end_frame": 1322
+      },
+      {
+        "word": "segundo",
+        "start_frame": 1322,
+        "end_frame": 1334
+      },
+      {
+        "word": "com",
+        "start_frame": 1334,
+        "end_frame": 1342
+      },
+      {
+        "word": "interpolação",
+        "start_frame": 1342,
+        "end_frame": 1358
+      },
+      {
+        "word": "de",
+        "start_frame": 1358,
+        "end_frame": 1363
+      },
+      {
+        "word": "movimento,",
+        "start_frame": 1363,
+        "end_frame": 1376
+      },
+      {
+        "word": "segurou",
+        "start_frame": 1390,
+        "end_frame": 1398
+      },
+      {
+        "word": "quadros",
+        "start_frame": 1398,
+        "end_frame": 1412
+      },
+      {
+        "word": "idênticos",
+        "start_frame": 1412,
+        "end_frame": 1432
+      },
+      {
+        "word": "sem",
+        "start_frame": 1432,
+        "end_frame": 1441
+      },
+      {
+        "word": "gastar",
+        "start_frame": 1441,
+        "end_frame": 1452
+      },
+      {
+        "word": "memória",
+        "start_frame": 1452,
+        "end_frame": 1460
+      },
+      {
+        "word": "repetida",
+        "start_frame": 1460,
+        "end_frame": 1480
+      },
+      {
+        "word": "e",
+        "start_frame": 1480,
+        "end_frame": 1493
+      },
+      {
+        "word": "deixou",
+        "start_frame": 1493,
+        "end_frame": 1507
+      },
+      {
+        "word": "o",
+        "start_frame": 1507,
+        "end_frame": 1510
+      },
+      {
+        "word": "coprocessador",
+        "start_frame": 1510,
+        "end_frame": 1533
+      },
+      {
+        "word": "gráfico",
+        "start_frame": 1533,
+        "end_frame": 1546
+      },
+      {
+        "word": "do",
+        "start_frame": 1546,
+        "end_frame": 1550
+      },
+      {
+        "word": "Nintendo",
+        "start_frame": 1550,
+        "end_frame": 1558
+      },
+      {
+        "word": "64",
+        "start_frame": 1558,
+        "end_frame": 1580
+      },
+      {
+        "word": "ampliar",
+        "start_frame": 1580,
+        "end_frame": 1601
+      },
+      {
+        "word": "a",
+        "start_frame": 1601,
+        "end_frame": 1603
+      },
+      {
+        "word": "imagem",
+        "start_frame": 1603,
+        "end_frame": 1612
+      },
+      {
+        "word": "na",
+        "start_frame": 1612,
+        "end_frame": 1618
+      },
+      {
+        "word": "tela",
+        "start_frame": 1618,
+        "end_frame": 1623
+      },
+      {
+        "word": "em",
+        "start_frame": 1623,
+        "end_frame": 1630
+      },
+      {
+        "word": "tempo",
+        "start_frame": 1630,
+        "end_frame": 1635
+      },
+      {
+        "word": "real.",
+        "start_frame": 1635,
+        "end_frame": 1644
+      },
+      {
+        "word": "Foi",
+        "start_frame": 1658,
+        "end_frame": 1664
+      },
+      {
+        "word": "com",
+        "start_frame": 1664,
+        "end_frame": 1672
+      },
+      {
+        "word": "esse",
+        "start_frame": 1672,
+        "end_frame": 1678
+      },
+      {
+        "word": "truque",
+        "start_frame": 1678,
+        "end_frame": 1690
+      },
+      {
+        "word": "que...",
+        "start_frame": 1690,
+        "end_frame": 1696
+      }
+    ]
+  },
+  {
+    "id": "re2_short_03",
+    "compositionId": "RE2Short03",
+    "hook_title": "MATAR ZUMBIS DOBRAVA O GRÁFICO NO N64?!",
+    "cta_text": "VÍDEO COMPLETO NO LINK ABAIXO",
+    "audio_file": "shorts/re2_short_03.mp3",
+    "bgm_file": "music/re2_n64/bgm_05_b5_expansion_pak_tech_drive.mp3",
+    "bgm_volume": 0.11,
+    "audio_duration_sec": 41.352,
+    "total_frames": 1263,
+    "duration_sec": 42.1,
+    "scenes": [
+      {
+        "id": "32_b5_re2_n64_high_res_vs_low_res_zombies_scene",
+        "src": "broll/re2_n64/32_b5_re2_n64_high_res_vs_low_res_zombies_scene.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/32_b5_re2_n64_high_res_vs_low_res_zombies_scene.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 160,
+        "start_frame": 0,
+        "end_frame": 156,
+        "scene_label": "GAMEPLAY • TROCA DE RESOLUÇÃO"
+      },
+      {
+        "id": "29_b5_n64_expansion_pak_8mb_ram_install",
+        "src": "broll/re2_n64/29_b5_n64_expansion_pak_8mb_ram_install.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/29_b5_n64_expansion_pak_8mb_ram_install.mp4",
+        "background_clip_frames": 414,
+        "clip_frames": 127,
+        "start_frame": 156,
+        "end_frame": 279,
+        "scene_label": "EXPANSION PAK • 8 MB INSTALADO"
+      },
+      {
+        "id": "31_b5_n64_expansion_pak_overview_tabletop",
+        "src": "broll/re2_n64/31_b5_n64_expansion_pak_overview_tabletop.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/31_b5_n64_expansion_pak_overview_tabletop.mp4",
+        "background_clip_frames": 354,
+        "clip_frames": 104,
+        "start_frame": 279,
+        "end_frame": 379,
+        "scene_label": "ALTERNÂNCIA 240p <-> 480i"
+      },
+      {
+        "id": "65_b1_re2_n64_rpd_entrance_fire",
+        "src": "broll/re2_n64/65_b1_re2_n64_rpd_entrance_fire.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/65_b1_re2_n64_rpd_entrance_fire.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 141,
+        "start_frame": 379,
+        "end_frame": 516,
+        "scene_label": "CENAS INICIAIS • TROCAS NA HORA"
+      },
+      {
+        "id": "hf_diagram_re2_dynamic_res",
+        "src": "broll/re2_n64/hf_diagram_re2_dynamic_res.mp4",
+        "media_type": "image",
+        "background_video": "broll/re2_n64/32_b5_re2_n64_high_res_vs_low_res_zombies_scene.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 185,
+        "start_frame": 516,
+        "end_frame": 711,
+        "scene_label": "DIAGRAMA • ZUMBIS VS 480i"
+      },
+      {
+        "id": "33_b5_re2_n64_perspective_correct_corridor",
+        "src": "broll/re2_n64/33_b5_re2_n64_perspective_correct_corridor.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/33_b5_re2_n64_perspective_correct_corridor.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 237,
+        "start_frame": 711,
+        "end_frame": 944,
+        "scene_label": "CORREDOR LIMPO • 480 LINHAS"
+      },
+      {
+        "id": "13_b2_re2_n64_rpd_west_hall_combat",
+        "src": "broll/re2_n64/13_b2_re2_n64_rpd_west_hall_combat.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/13_b2_re2_n64_rpd_west_hall_combat.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 153,
+        "start_frame": 944,
+        "end_frame": 1093,
+        "scene_label": "INVISÍVEL NAS TVS DE TUBO"
+      },
+      {
+        "id": "06_b1_re2_n64_rpd_main_hall_arrival",
+        "src": "broll/re2_n64/06_b1_re2_n64_rpd_main_hall_arrival.mp4",
+        "media_type": "video",
+        "background_video": "broll/re2_n64/06_b1_re2_n64_rpd_main_hall_arrival.mp4",
+        "background_clip_frames": 384,
+        "clip_frames": 174,
+        "start_frame": 1093,
+        "end_frame": 1263,
+        "scene_label": "CONVERSORES HDMI PERDEM SINAL"
+      }
+    ],
+    "words": [
+      {
+        "word": "Matar",
+        "start_frame": 0,
+        "end_frame": 14
+      },
+      {
+        "word": "os",
+        "start_frame": 14,
+        "end_frame": 18
+      },
+      {
+        "word": "zumbis",
+        "start_frame": 18,
+        "end_frame": 25
+      },
+      {
+        "word": "da",
+        "start_frame": 25,
+        "end_frame": 33
+      },
+      {
+        "word": "sala",
+        "start_frame": 33,
+        "end_frame": 43
+      },
+      {
+        "word": "dobrava",
+        "start_frame": 43,
+        "end_frame": 58
+      },
+      {
+        "word": "a",
+        "start_frame": 58,
+        "end_frame": 61
+      },
+      {
+        "word": "resolução",
+        "start_frame": 61,
+        "end_frame": 74
+      },
+      {
+        "word": "de",
+        "start_frame": 74,
+        "end_frame": 82
+      },
+      {
+        "word": "Resident",
+        "start_frame": 82,
+        "end_frame": 92
+      },
+      {
+        "word": "Evil",
+        "start_frame": 92,
+        "end_frame": 97
+      },
+      {
+        "word": "2",
+        "start_frame": 97,
+        "end_frame": 105
+      },
+      {
+        "word": "no",
+        "start_frame": 105,
+        "end_frame": 109
+      },
+      {
+        "word": "Nintendo",
+        "start_frame": 109,
+        "end_frame": 121
+      },
+      {
+        "word": "64.",
+        "start_frame": 121,
+        "end_frame": 147
+      },
+      {
+        "word": "Com",
+        "start_frame": 158,
+        "end_frame": 165
+      },
+      {
+        "word": "o",
+        "start_frame": 165,
+        "end_frame": 170
+      },
+      {
+        "word": "acessório",
+        "start_frame": 170,
+        "end_frame": 178
+      },
+      {
+        "word": "conectado,",
+        "start_frame": 178,
+        "end_frame": 200
+      },
+      {
+        "word": "o",
+        "start_frame": 206,
+        "end_frame": 207
+      },
+      {
+        "word": "jogo",
+        "start_frame": 206,
+        "end_frame": 211
+      },
+      {
+        "word": "ativava",
+        "start_frame": 211,
+        "end_frame": 226
+      },
+      {
+        "word": "a",
+        "start_frame": 226,
+        "end_frame": 227
+      },
+      {
+        "word": "resolução",
+        "start_frame": 227,
+        "end_frame": 243
+      },
+      {
+        "word": "dinâmica",
+        "start_frame": 243,
+        "end_frame": 257
+      },
+      {
+        "word": "em",
+        "start_frame": 257,
+        "end_frame": 260
+      },
+      {
+        "word": "tempo",
+        "start_frame": 260,
+        "end_frame": 266
+      },
+      {
+        "word": "real,",
+        "start_frame": 266,
+        "end_frame": 276
+      },
+      {
+        "word": "alternando",
+        "start_frame": 289,
+        "end_frame": 302
+      },
+      {
+        "word": "entre",
+        "start_frame": 302,
+        "end_frame": 310
+      },
+      {
+        "word": "240p",
+        "start_frame": 310,
+        "end_frame": 345
+      },
+      {
+        "word": "e",
+        "start_frame": 345,
+        "end_frame": 349
+      },
+      {
+        "word": "480i,",
+        "start_frame": 349,
+        "end_frame": 383
+      },
+      {
+        "word": "chegando",
+        "start_frame": 389,
+        "end_frame": 396
+      },
+      {
+        "word": "a",
+        "start_frame": 396,
+        "end_frame": 397
+      },
+      {
+        "word": "trocar",
+        "start_frame": 397,
+        "end_frame": 406
+      },
+      {
+        "word": "de",
+        "start_frame": 406,
+        "end_frame": 413
+      },
+      {
+        "word": "definição",
+        "start_frame": 413,
+        "end_frame": 428
+      },
+      {
+        "word": "5",
+        "start_frame": 428,
+        "end_frame": 440
+      },
+      {
+        "word": "ou",
+        "start_frame": 440,
+        "end_frame": 443
+      },
+      {
+        "word": "6",
+        "start_frame": 443,
+        "end_frame": 451
+      },
+      {
+        "word": "vezes",
+        "start_frame": 451,
+        "end_frame": 464
+      },
+      {
+        "word": "logo",
+        "start_frame": 464,
+        "end_frame": 473
+      },
+      {
+        "word": "nas",
+        "start_frame": 473,
+        "end_frame": 479
+      },
+      {
+        "word": "cenas",
+        "start_frame": 479,
+        "end_frame": 487
+      },
+      {
+        "word": "iniciais.",
+        "start_frame": 487,
+        "end_frame": 507
+      },
+      {
+        "word": "O",
+        "start_frame": 521,
+        "end_frame": 526
+      },
+      {
+        "word": "segredo",
+        "start_frame": 526,
+        "end_frame": 536
+      },
+      {
+        "word": "por",
+        "start_frame": 536,
+        "end_frame": 543
+      },
+      {
+        "word": "trás",
+        "start_frame": 543,
+        "end_frame": 548
+      },
+      {
+        "word": "dessa",
+        "start_frame": 548,
+        "end_frame": 555
+      },
+      {
+        "word": "troca",
+        "start_frame": 555,
+        "end_frame": 568
+      },
+      {
+        "word": "era",
+        "start_frame": 568,
+        "end_frame": 574
+      },
+      {
+        "word": "a",
+        "start_frame": 574,
+        "end_frame": 578
+      },
+      {
+        "word": "quantidade",
+        "start_frame": 578,
+        "end_frame": 590
+      },
+      {
+        "word": "de",
+        "start_frame": 590,
+        "end_frame": 595
+      },
+      {
+        "word": "zumbis",
+        "start_frame": 595,
+        "end_frame": 604
+      },
+      {
+        "word": "na",
+        "start_frame": 604,
+        "end_frame": 610
+      },
+      {
+        "word": "sala.",
+        "start_frame": 610,
+        "end_frame": 618
+      },
+      {
+        "word": "Se",
+        "start_frame": 627,
+        "end_frame": 633
+      },
+      {
+        "word": "você",
+        "start_frame": 633,
+        "end_frame": 641
+      },
+      {
+        "word": "limpasse",
+        "start_frame": 641,
+        "end_frame": 655
+      },
+      {
+        "word": "um",
+        "start_frame": 655,
+        "end_frame": 660
+      },
+      {
+        "word": "corredor,",
+        "start_frame": 660,
+        "end_frame": 676
+      },
+      {
+        "word": "saísse",
+        "start_frame": 685,
+        "end_frame": 692
+      },
+      {
+        "word": "pela",
+        "start_frame": 692,
+        "end_frame": 698
+      },
+      {
+        "word": "porta",
+        "start_frame": 698,
+        "end_frame": 707
+      },
+      {
+        "word": "e",
+        "start_frame": 707,
+        "end_frame": 711
+      },
+      {
+        "word": "voltasse,",
+        "start_frame": 711,
+        "end_frame": 730
+      },
+      {
+        "word": "o",
+        "start_frame": 734,
+        "end_frame": 737
+      },
+      {
+        "word": "motor",
+        "start_frame": 737,
+        "end_frame": 743
+      },
+      {
+        "word": "recalculava",
+        "start_frame": 743,
+        "end_frame": 767
+      },
+      {
+        "word": "a",
+        "start_frame": 767,
+        "end_frame": 772
+      },
+      {
+        "word": "carga",
+        "start_frame": 772,
+        "end_frame": 779
+      },
+      {
+        "word": "menor",
+        "start_frame": 779,
+        "end_frame": 791
+      },
+      {
+        "word": "e",
+        "start_frame": 791,
+        "end_frame": 802
+      },
+      {
+        "word": "subia",
+        "start_frame": 802,
+        "end_frame": 811
+      },
+      {
+        "word": "a",
+        "start_frame": 811,
+        "end_frame": 816
+      },
+      {
+        "word": "definição",
+        "start_frame": 816,
+        "end_frame": 826
+      },
+      {
+        "word": "vertical",
+        "start_frame": 826,
+        "end_frame": 837
+      },
+      {
+        "word": "dos",
+        "start_frame": 837,
+        "end_frame": 842
+      },
+      {
+        "word": "modelos",
+        "start_frame": 842,
+        "end_frame": 853
+      },
+      {
+        "word": "3D",
+        "start_frame": 853,
+        "end_frame": 874
+      },
+      {
+        "word": "para",
+        "start_frame": 874,
+        "end_frame": 884
+      },
+      {
+        "word": "480",
+        "start_frame": 884,
+        "end_frame": 907
+      },
+      {
+        "word": "linhas",
+        "start_frame": 907,
+        "end_frame": 918
+      },
+      {
+        "word": "entrelaçadas.",
+        "start_frame": 918,
+        "end_frame": 948
+      },
+      {
+        "word": "Invisível",
+        "start_frame": 956,
+        "end_frame": 967
+      },
+      {
+        "word": "nas",
+        "start_frame": 967,
+        "end_frame": 971
+      },
+      {
+        "word": "TVs",
+        "start_frame": 971,
+        "end_frame": 980
+      },
+      {
+        "word": "de",
+        "start_frame": 980,
+        "end_frame": 988
+      },
+      {
+        "word": "tubo",
+        "start_frame": 988,
+        "end_frame": 995
+      },
+      {
+        "word": "dos",
+        "start_frame": 995,
+        "end_frame": 1000
+      },
+      {
+        "word": "anos",
+        "start_frame": 1000,
+        "end_frame": 1005
+      },
+      {
+        "word": "90,",
+        "start_frame": 1005,
+        "end_frame": 1018
+      },
+      {
+        "word": "essa",
+        "start_frame": 1028,
+        "end_frame": 1032
+      },
+      {
+        "word": "troca",
+        "start_frame": 1032,
+        "end_frame": 1043
+      },
+      {
+        "word": "rápida",
+        "start_frame": 1043,
+        "end_frame": 1058
+      },
+      {
+        "word": "hoje",
+        "start_frame": 1058,
+        "end_frame": 1071
+      },
+      {
+        "word": "faz",
+        "start_frame": 1071,
+        "end_frame": 1082
+      },
+      {
+        "word": "muitos",
+        "start_frame": 1082,
+        "end_frame": 1091
+      },
+      {
+        "word": "conversores",
+        "start_frame": 1091,
+        "end_frame": 1109
+      },
+      {
+        "word": "digitais",
+        "start_frame": 1109,
+        "end_frame": 1128
+      },
+      {
+        "word": "modernos",
+        "start_frame": 1128,
+        "end_frame": 1145
+      },
+      {
+        "word": "perderem",
+        "start_frame": 1145,
+        "end_frame": 1158
+      },
+      {
+        "word": "o",
+        "start_frame": 1158,
+        "end_frame": 1163
+      },
+      {
+        "word": "sinal",
+        "start_frame": 1163,
+        "end_frame": 1168
+      },
+      {
+        "word": "na",
+        "start_frame": 1168,
+        "end_frame": 1175
+      },
+      {
+        "word": "hora.",
+        "start_frame": 1175,
+        "end_frame": 1186
+      },
+      {
+        "word": "Tudo",
+        "start_frame": 1200,
+        "end_frame": 1205
+      },
+      {
+        "word": "porque",
+        "start_frame": 1205,
+        "end_frame": 1216
+      },
+      {
+        "word": "nesse",
+        "start_frame": 1216,
+        "end_frame": 1225
+      },
+      {
+        "word": "jogo...",
+        "start_frame": 1225,
+        "end_frame": 1238
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+[broll: gba_console_power_on_macro]
+Quando a Nintendo lançou o Game Boy Advance em 2001, o objetivo comercial era muito claro: entregar um console de bolso capaz de reproduzir, com perfeição, a era de ouro dos jogos bidimensionais do Super Nintendo.
+
+[broll: gba_motherboard_arm_cpu_chip.jpg]
+Para manter o custo baixo e o consumo de pilhas reduzido, a Nintendo tomou uma decisão drástica de engenharia: o console não recebeu nenhum circuito dedicado a gráficos tridimensionais.
+
+[broll: diagram_ps1_gpu_gte_vs_gba_arm7.jpg]
+Compare com o PlayStation original de mesa. O console da Sony contava com um processador geométrico exclusivo chamado GTE, além de uma placa gráfica projetada especificamente para desenhar triângulos texturizados na tela.
+
+[broll: gba_3d_games_fast_montage.mp4]
+O Game Boy Advance não tinha nada disso. Ele possuía apenas um processador central ARM7 de 32 bits, operando a modestos 16.78 Megahertz, acompanhado de 256 Kilobytes de memória RAM externa e 96 Kilobytes de memória de vídeo. Toda a estrutura de vídeo do console foi construída para manipular planos de fundo planos e sprites bidimensionais baseados em blocos de textura.
+
+[broll: gba_3d_games_fast_montage.mp4]
+Em teoria matemática, era impossível rodar jogos com polígonos reais, iluminação e física de câmera livre nesse hardware. Mas estúdios de desenvolvimento lendários decidiram ignorar o manual de instruções da fabricante. Através de pura renderização por software — onde o processador principal calcula cada vértice, cada linha e cada ponto na força bruta da matemática — eles entregaram verdadeiros milagres técnicos.
+
+Estes são os cinco jogos de Game Boy Advance que desafiaram a física do console e pareciam rodar em um PlayStation de bolso.
+
+[broll: tony_hawk_pro_skater_2_gba_warehouse_gameplay.mp4]
+Em 2001, transferir um dos maiores sucessos do PlayStation para o lançamento do novo portátil parecia uma tarefa condenada ao fracasso. Foi aí que a desenvolvedora Vicarious Visions aplicou um dos truques visuais mais engenhosos de toda a história dos jogos eletrônicos.
+
+[broll: tony_hawk_2_gba_boxart_cover.jpg]
+Se eles tentassem renderizar a pista inteira com polígonos tridimensionais, o processador do console travaria instantaneamente, incapaz de manter até dez quadros por segundo.
+
+[broll: tony_hawk_spin_trick_close_render.mp4]
+A solução foi criar um sistema híbrido. Os cenários dos parques e armazéns foram desenhados como enormes imagens bidimensionais em perspectiva isométrica de alta definição. Mas o personagem do skatista não era um conjunto de figuras planas. Tony Hawk era um modelo tridimensional autêntico, construído com polígonos calculados em tempo real pela CPU.
+
+[broll: technical_diagram_invisible_3d_collision_mesh.jpg]
+Sob a imagem estática do cenário, os programadores codificaram uma malha invisível de planos matemáticos tridimensionais. Quando o skatista subia uma rampa, a CPU calculava a física real de gravidade, atrito e projeção angular no espaço.
+
+O resultado na tela era hipnótico: o skatista girava em trezentos e sessenta graus com fluidez absoluta, projetava sombra sobre o concreto e respondia à física exatamente como na versão de console de mesa.
+
+[broll: driver_2_advance_chicago_police_chase_gameplay.mp4]
+Se colocar um personagem poligonal já exigia ginástica matemática, colocar uma cidade inteira com carros, cruzamentos e viaturas de polícia parecia ficção científica. Lembre-se: no PlayStation 1, Driver 2 exigia dois discos compactos e frequentemente sofria com quedas bruscas de desempenho.
+
+[broll: gba_driver_2_cartridge_pcb_rom_chip.jpg]
+No Game Boy Advance, o programador solo Todd Cioffi, da Sennari Interactive, realizou o impossível: ele reconstruiu o jogo do zero dentro de um cartucho de apenas 8 Megabytes.
+
+[broll: driver_2_advance_tanner_exit_car_walk.mp4]
+Não existia corte de conteúdo fundamental. O jogador controlava o detetive Tanner, podia frear, derrapar nas esquinas com física de peso nos eixos, sair do automóvel a qualquer momento e tomar outro carro nas ruas de Chicago e Havana.
+
+[broll: painters_algorithm_depth_sorting_diagram.jpg]
+Como esse milagre funcionava sem placa de vídeo? Como o console não tinha o recurso de Z-Buffer para decidir quais objetos estavam na frente ou atrás, a CPU precisava ordenar manualmente todos os prédios e automóveis do mais distante para o mais próximo antes de desenhar a imagem na tela.
+
+Além disso, as texturas do asfalto e das paredes utilizavam matemática de ponto fixo para simular perspectiva sem travar o processador, entregando uma das maiores façanhas de software de toda a geração portátil.
+
+[broll: v_rally_3_gba_dirt_track_hills_gameplay.mp4]
+Muitos jogos de corrida no Game Boy Advance utilizavam o famoso truque do Modo 7, similar ao primeiro Super Mario Kart: uma superfície plana que apenas girava e escalava na horizontal.
+
+[broll: split_screen_mario_kart_mode7_vs_vrally3_true_3d.mp4]
+Mas em 2002, uma equipe francesa de apenas dois mestres da programação — Fernando Velez e Guillaume Dubail, fundadores da VD-Dev — decidiu que o console podia muito mais. Eles criaram V-Rally 3.
+
+[broll: v_rally_3_gba_cockpit_view_windshield_wipers.mp4]
+Aquilo não era um plano reto disfarçado. A pista era uma verdadeira malha poligonal tridimensional, com subidas íngremes, descidas, curvas fechadas, partículas de poeira e até visão interna do painel com limpador de para-brisa em movimento.
+
+[broll: gba_arm7_internal_iwram_diagram.jpg]
+Para fazer essa estrutura rodar a inacreditáveis 30 quadros por segundo constantes, a dupla programou as rotinas do motor diretamente em linguagem Assembly, sem utilizar as bibliotecas padrão da Nintendo.
+
+Eles carregaram todo o código de renderização crítico dentro da IWRAM, a memória interna de 32 Kilobytes localizada diretamente dentro do processador ARM, que operava sem nenhum ciclo de espera. Cada instrução de máquina era aproveitada até o limite máximo do silício.
+
+[broll: asterix_obelix_xxl_gba_combat_third_person_gameplay.mp4]
+Depois de dominar o gênero de corrida, a mesma dupla da VD-Dev resolveu encarar o teste supremo de qualquer hardware tridimensional: um jogo de ação e aventura em terceira pessoa com câmera completamente livre.
+
+[broll: fernando_velez_guillaume_dubail_vddev_devs.jpg]
+Em 2004, chegava às lojas Asterix & Obelix XXL. Qualquer pessoa desavisada que olhasse para a tela jurava estar diante de um título de primeira geração do PlayStation ou do Sega Saturn.
+
+[broll: asterix_obelix_xxl_smashing_romans_effects.mp4]
+O jogo colocava os personagens em vilarejos e florestas inteiramente compostos por polígonos texturizados. Mais impressionante ainda: enquanto a maioria dos jogos de ação do portátil colocava no máximo dois ou três adversários na tela, aqui você enfrentava mais de dez soldados romanos ao mesmo tempo.
+
+[broll: frustum_culling_viewport_clipping_diagram.jpg]
+Para que o processador não entrasse em colapso, o motor executava um descarte geométrico agressivo. Apenas os polígonos que estavam estritamente dentro do campo de visão da tela de duzentos e quarenta por cento e sessenta pixels eram processados. Qualquer objeto localizado um milímetro fora das bordas da tela era imediatamente ignorado pela memória, liberando precioso tempo de cálculo para as animações dos personagens.
+
+[broll: wing_commander_prophecy_gba_space_combat_gameplay.mp4]
+Se existe um jogo que representa o ápice absoluto da renderização tridimensional no Game Boy Advance, esse título é Wing Commander Prophecy, lançado em 2003.
+
+[broll: raylight_games_blue_roses_engine_logo.jpg]
+O jogo foi construído sobre uma das tecnologias mais reverenciadas da época: a Blue Roses Engine, criada pelo estúdio italiano Raylight Games. Quando os engenheiros da Nintendo viram a demonstração técnica desse motor pela primeira vez em feiras internacionais, muitos se recusaram a acreditar que aquele código estava rodando em um Game Boy Advance comum sem nenhum chip acelerador dentro do cartucho.
+
+[broll: wing_commander_prophecy_capital_ship_lighting.mp4]
+O motor não apenas colocava naves espaciais colossais e estações estelares formadas por centenas de polígonos na tela. Ele executava uma técnica avançada chamada Gouraud Shading, calculando gradientes de luz e sombra nas faces dos polígonos para eliminar a aparência facetada e criar superfícies curvas e metálicas convincentes.
+
+[broll: lookup_table_lut_sin_cos_memory_diagram.jpg]
+Como a CPU ARM7 não possuía uma unidade de ponto flutuante para resolver contas com números decimais, os programadores pré-calcularam milhares de operações trigonométricas de seno e cosseno e armazenaram tudo em tabelas estáticas dentro do cartucho.
+
+Em vez de forçar o processador a calcular matrizes complexas no meio de uma batalha com lasers voando por todos os lados, o jogo apenas consultava os valores prontos na memória, criando um simulador espacial de combate digno de computadores da década de noventa na palma da sua mão.
+
+[broll: gba_3d_games_tribute_montage.mp4]
+Hoje nós vivemos em uma época em que motores gráficos modernos exigem placas de vídeo gigantescas, gigabytes incontáveis de memória e centenas de watts de energia para renderizar mundos virtuais.
+
+Olhar para a biblioteca do Game Boy Advance é um lembrete fundamental sobre o poder da engenharia de software em baixo nível. Quando as ferramentas e os componentes físicos diziam que era impossível, desenvolvedores talentosos recorreram à matemática pura, ao domínio absoluto da arquitetura do processador e à criatividade para extrair magia de onde só existia silício básico.
+
+[broll: bear_pixel_br_official_logo_retro.jpg]
+Qual desses feitos técnicos mais impressionou você na tela do portátil da Nintendo? Você chegou a jogar algum desses títulos na época, ou acreditava que o console só servia para jogos bidimensionais?
+
+Deixe a sua análise técnica nos comentários. Inscreva-se no Bear Pixel BR para mais documentários profundos sobre a engenharia dos consoles clássicos. Até o próximo arquivo da história dos videogames.

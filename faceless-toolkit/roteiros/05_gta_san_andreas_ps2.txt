@@ -1,0 +1,85 @@
+[broll: 01_b1_ps2_fat_boot_gta_sa_los_santos_sunset.mp4]
+Em 26 de outubro de 2004, GTA San Andreas colocou no PlayStation 2 3 cidades inteiras — Los Santos, San Fierro e Las Venturas — cercadas por campo e deserto em cerca de 38 quilômetros quadrados sem nenhuma tela de loading. O detalhe absurdo é que o console tinha apenas 32 MB de memória RAM e 4 MB de memória de vídeo, num processador de 300 MHz.
+
+[broll: 02_b1_ps2_motherboard_32mb_ram_blur.jpg]
+Toda a RAM do PlayStation 2 era menor que uma única atualização de aplicativo hoje. Dentro desses 32 MB precisavam viver ao mesmo tempo o código do jogo, o trânsito, a polícia, a física dos carros, 11 estações de rádio e todas as ruas à frente.
+
+[broll: 03_b1_gta_sa_twin_cars_and_orange_sky_montage.mp4]
+E os carros repetidos que enchiam a rua do nada — ou aquela neblina alaranjada de Los Santos — não eram bug nem só estética. Eram regras de sobrevivência de memória. Para manter tudo em pé sem travar o PS2, a Rockstar North criou 5 truques impossíveis que você viu jogando a vida inteira sem saber o porquê.
+
+[broll: 04_b1_gta_sa_grove_street_bmx_nostalgia.mp4]
+Quem alugou o jogo na locadora em 2004 lembra do choque de pegar uma bicicleta na Grove Street e cruzar até Las Venturas sem ver nenhuma barra de carregamento. A gente achava que era magia pura da geração de 128 bits.
+
+[broll: 05_b1_obbe_vermeij_rockstar_north_blur.jpg]
+Só que anos depois, Obbe Vermeij, ex-diretor técnico da Rockstar North, revelou que esse mapa contínuo quase nem existiu. Nos planos iniciais, GTA San Andreas ia repetir GTA 1 e GTA 2: 3 mapas separados, onde você só mudaria de cidade de avião, trem ou ônibus com tela de loading.
+
+[broll: 06_b1_gta_sa_san_fierro_to_las_venturas_bridge.mp4]
+No papel, separar as cidades facilitava tudo — sem misturar horizontes, viaturas regionais e texturas na RAM. Mas antes da produção fechar, rolou uma reunião decisiva com Obbe Vermeij, Leslie Benzies, Aaron Garbut, Adam Fowler e Sandy Roger.
+
+Vermeij defendeu que dirigir sem cortes da cidade até o deserto era a alma do jogo, mesmo no limite do hardware. O estúdio topou a aposta e derrubou as paredes. Só faltava resolver um problema gigante: como carregar um estado inteiro em 32 MB usando um leitor de DVD lento?
+
+[broll: 07_b2_gta_sa_highway_driving_fast_infernus.mp4]
+Para entender o tamanho do sufoco, imagina tentar arrumar a mudança de uma casa inteira dentro de um guarda-roupa minúsculo. Se você vai tirando caixas de tamanhos aleatórios e tentando enfiar móveis maiores nos buracos vazios, chega uma hora em que o espaço sobra em migalhas — mas nada inteiro cabe ali dentro.
+
+Na programação, isso se chama fragmentação de memória. Se os 32 MB do PlayStation 2 ficassem picotados depois de 2 horas de tiroteio e perseguição, o jogo simplesmente congelava na sua TV.
+
+[broll: 08_b2_intervention_1_dvd_blocks_2kb_4kb_blur.jpg]
+Foi aí que entrou o programador Adam Fowler. Em cima do motor RenderWare, ele criou um gerenciador de memória próprio com duas armas geniais. Primeiro, o sistema movia e juntava pedaços livres da RAM em tempo real para eliminar buracos. Segundo, centenas de arquivos de ruas, prédios e texturas foram padronizados em tamanhos exatos — múltiplos de 2 KB e 4 KB.
+
+[broll: 09_b2_gta_sa_countryside_road_streaming.mp4]
+Assim, quando o carro passava por uma avenida e deixava os quarteirões para trás, o jogo apagava aquela vizinhança da memória e encaixava o setor novo da frente no buraco exato que acabou de abrir, como peças de Tetris sem desperdício.
+
+[broll: 10_b2_gta_sa_radio_wheel_kdst_los_santos.mp4]
+E não era só o mapa brigando pelo leitor 4x do PlayStation 2. Enquanto GTA Vice City já tinha estourado o disco simples, San Andreas conseguiu enfiar tudo num único DVD5 de 4,7 GB — carregando em paralelo 11 estações de rádio com mais de 150 músicas, locutores e comerciais comprimidos direto do disco.
+
+[broll: 11_b2_gta_sa_hydra_jet_fast_flight_popin.mp4]
+Para o canhão do leitor não ficar dando saltos lentos o tempo todo, a equipe até planejou a posição física dos arquivos na trilha do DVD, deixando modelos do mesmo bairro colados lado a lado. Mesmo assim, quando você pegava o jato Hydra e voava no máximo, às vezes ganhava a corrida contra o leitor — e via o chão ou um poste brotar na cara do avião. Mas se o DVD já estava no limite para os 32 MB de RAM, o chip de vídeo tinha um aperto ainda pior.
+
+[broll: 12_b3_gta_sa_los_santos_skyline_highway_view.mp4]
+Ler o disco na hora certa resolvia a entrada de dados, mas ainda sobrava o maior gargalo gráfico do PlayStation 2: os míseros 4 MB de memória de vídeo — chamados de eDRAM dentro do Graphics Synthesizer. Se o console tentasse desenhar ao mesmo tempo dezenas de arranha-céus detalhados, postes, árvores e placas lá no fundo do horizonte, o chip gráfico engasgava na hora.
+
+[broll: 13_b3_gta_vice_city_old_lod_comparison.mp4]
+Em GTA 3 e Vice City, cada prédio grande tinha a sua própria versão simplificada individual lá longe. Isso até funcionava em ilhas menores, mas num estado inteiro com 3 cidades e montanhas enormes no meio, manter centenas de objetos separados na fila de desenho explodiria os 4 MB de VRAM.
+
+[broll: 14_b3_intervention_2_freeze_punchin_shared_lod.mp4]
+Segundo Obbe Vermeij, a solução em San Andreas foi criar um sistema de nível de detalhe compartilhado. Em vez de cada arranha-céu distante ter o seu arquivo separado, vários prédios inteiros de um mesmo bairro eram fundidos em uma única malha simples, com pouquíssimos polígonos.
+
+[broll: 15_b3_gta_sa_approaching_downtown_buildings_swap.mp4]
+Quando você olhava para o centro de Los Santos lá da estrada, não estava vendo dezenas de construções independentes — estava vendo só grandes blocos leves pintados com texturas minúsculas. Só quando você chegava perto a poucos quarteirões é que o motor trocava aquele blocão coletivo pelos prédios reais com portas, janelas e letreiros individuais.
+
+[broll: 16_b3_gta_sa_vinewood_sign_distant_view.mp4]
+Unir dezenas de prédios distantes em uma única malha cortava drasticamente as chamadas de desenho enviadas ao chip gráfico do PS2 e reaproveitava texturas minúsculas em memória de vídeo até o segundo exato da troca progressiva. Só que economizar nos prédios ainda não salvava o trânsito lá embaixo na rua.
+
+[broll: 17_b4_gta_sa_rare_sports_car_steal_street.mp4]
+Todo mundo que jogou GTA San Andreas no PlayStation 2 já passou por isso: você rodava o mapa inteiro procurando um Infernus ou um carro raro, finalmente achava um, entrava nele... e dois quarteirões depois tinha 5 cópias idênticas daquele mesmo carro passando no seu lado.
+
+[broll: 18_b4_intervention_3_freeze_punchin_car_slots.mp4]
+Muita gente jurava que era bug ou preguiça do jogo. Mas Obbe Vermeij explicou que isso era uma regra matemática dura de sobrevivência. Entre cerca de 80 modelos de veículos gravados no disco, a memória RAM do PS2 só aguentava carregar 7 a 8 modelos diferentes ao mesmo tempo na rua.
+
+[broll: 19_b4_gta_sa_police_ambulance_chase_traffic.mp4]
+E o funil ficava ainda mais apertado porque parte dessas 7 ou 8 vagas ficava obrigatoriamente travada para viatura de polícia, ambulância, caminhão de bombeiro e qualquer carro ligado à missão ativa. Como o carrão raro que você estava dirigindo já ocupava uma dessas vagas preciosas na RAM, o algoritmo de trânsito multiplicava esse mesmo modelo ao seu redor para a cidade parecer cheia sem gastar 1 byte a mais de memória.
+
+[broll: 20_b4_gta_sa_pedestrians_grove_street_sidewalk.mp4]
+A mesma reciclagem inteligente acontecia com os pedestres na calçada: o jogo girava poucos moldes na memória por bairro, trocando roupas e cores para parecer uma multidão variada. Mas e quando você saía do carro e entrava dentro de uma casa ou loja sem nenhuma tela de loading longa?
+
+[broll: 21_b5_gta_sa_cj_house_enter_marker_interior.mp4]
+Se o PS2 já sofria para manter as ruas na RAM, ele não podia destruir a cidade inteira só porque você entrou na casa do CJ. A saída foi construir os interiores escondidos lá em cima no céu — coordenadas vazias fora do mapa que a comunidade chamou de "Heaven". Ao pisar na porta, o jogo só teletransportava o CJ e a câmera até aquela sala flutuante.
+
+[broll: 22_b5_gta_sa_los_santos_orange_sunset_smog.mp4]
+E aí entra a marca registrada do PS2: aquela neblina alaranjada e espessa cobrindo o pôr do sol de Los Santos. Muita gente acha que era só filtro de estilo dos anos 2000, mas no arquivo timecyc aquela cortina fazia trabalho duplo de engenharia.
+
+[broll: 23_b5_intervention_4_split_ps2_fog_vs_pc_clear.mp4]
+Derrubando a visibilidade com o ar alaranjado em Los Santos, a névoa em San Fierro e o calor seco em Las Venturas, a Rockstar North encurtava a distância de desenho. Tudo atrás da cortina não consumia os 4 MB de VRAM, escondendo prédios surgindo do disco.
+
+[broll: 24_b5_gta_sa_crt_tv_textures_4bit_8bit.mp4]
+Enquanto isso, várias texturas eram comprimidas em 4 e 8 bits de cor, disfarçadas pelo brilho das TVs de tubo de 2004. Quando saiu para PC e Xbox sem essa neblina, muita gente sentiu o mapa vazio e sem alma — levando fãs a criarem o mod SkyGfx para restaurar o visual do PS2.
+
+[broll: 25_b6_gta_sa_ps2_night_drive_las_venturas.mp4]
+GTA San Andreas no PlayStation 2 prova que limitação técnica não trava criatividade — ela cria gênios. Em apenas 32 MB de RAM e 4 MB de VRAM, a equipe entregou 3 cidades, 11 rádios, interiores e um mapa contínuo histórico.
+
+Transformaram um DVD em extensão da RAM, fundiram bairros em blocos únicos, reciclaram 7 a 8 carros como trânsito infinito e transformaram a falta de alcance visual na neblina mais icônica dos games.
+
+[broll: 26_b6_bear_pixel_cta_and_crash_ps1_preview.mp4]
+E você, qual desses truques mais notava no PS2 — os carros gêmeos, os aviões brotando no céu ou a neblina de Los Santos? Comenta aqui embaixo! E se curte entender como os devs faziam milagres com quase nada de memória, se inscreve no canal e salva o seu jogo no Bloco 1 do Memory Card!
+
+E se achou insano transformar o leitor de DVD do PS2 em RAM, clica agora no vídeo aqui na tela para ver como a Naughty Dog inventou esse mesmo truque 8 anos antes, rodando Crash Bandicoot no PS1 com apenas 2 MB de RAM — fazendo até a Sony pedir silêncio. Te vejo lá!

@@ -1,0 +1,251 @@
+<template>
+  <style>
+    .thps-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 22px;
+    }
+
+    .stack-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .stack-stage {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stack-stage svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .fps-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fps-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .fps-num {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 1;
+    }
+
+    .bar-track {
+      height: 16px;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      transform-origin: left center;
+    }
+
+    .physics-box {
+      flex: 1;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .vec-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+    }
+
+    .vec-k {
+      font-family: 'Silkscreen', monospace;
+      font-size: 14px;
+      color: var(--bp-cream);
+    }
+
+    .vec-v {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--bp-ink);
+    }
+
+    .sub {
+      font-size: 16px;
+      line-height: 1.38;
+      color: var(--bp-muted);
+    }
+
+    .sub strong { color: var(--bp-ink); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.2" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">VICARIOUS VISIONS • TONY HAWK'S PRO SKATER 2 (2001)</span>
+        </div>
+        <span class="bp-pill">SISTEMA HÍBRIDO 2D+3D</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">CENÁRIO ISOMÉTRICO + <span class="bp-title-accent">MALHA 3D INVISÍVEL</span></h1>
+    </header>
+
+    <div class="thps-grid">
+      <section class="bp-card stack-card" id="left-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="bp-kicker">DECOMPOSIÇÃO EM 3 CAMADAS NO PORTÁTIL</span>
+          <span class="bp-kicker" style="color:var(--bp-orange);">HANGAR • PERSPECTIVA FIXA</span>
+        </div>
+        <div class="stack-stage">
+          <svg viewBox="0 0 1000 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="gba-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" stroke="#1b2333" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="1000" height="620" fill="url(#gba-grid)"/>
+
+            <!-- CAMADA 1: CENARIO 2D ISOMETRICO -->
+            <g id="layer-2d">
+              <polygon points="180,470 500,375 820,470 500,565" fill="#182232" stroke="#9ca7b8" stroke-width="3"/>
+              <polygon points="230,470 500,395 770,470 500,545" fill="#1e2a3f" stroke="#2c364a" stroke-width="2"/>
+              <line x1="360" y1="432" x2="640" y2="508" stroke="#2c364a" stroke-width="2" stroke-dasharray="6 4"/>
+              <line x1="640" y1="432" x2="360" y2="508" stroke="#2c364a" stroke-width="2" stroke-dasharray="6 4"/>
+              <rect x="64" y="476" width="250" height="58" rx="2" fill="#0d1117" stroke="#9ca7b8" stroke-width="2"/>
+              <text x="80" y="500" fill="#f5f7fa" font-family="Silkscreen, monospace" font-size="14" font-weight="700">1. FUNDO 2D ESTÁTICO</text>
+              <text x="80" y="522" fill="#9ca7b8" font-family="Inter, sans-serif" font-size="14">Imagem isométrica pré-desenhada</text>
+            </g>
+
+            <!-- CAMADA 2: MALHA DE COLISAO 3D INVISIVEL -->
+            <g id="layer-mesh">
+              <polygon points="180,310 500,215 820,310 500,405" fill="rgba(232,111,36,0.12)" stroke="#e86f24" stroke-width="3" stroke-dasharray="10 6"/>
+              <!-- Halfpipe / Rampa Wireframe 3D -->
+              <path d="M 330 305 Q 420 355 500 285 L 620 245 Q 540 315 450 345 Z" fill="rgba(232,111,36,0.22)" stroke="#e86f24" stroke-width="3"/>
+              <line x1="405" y1="322" x2="525" y2="282" stroke="#cfcb7b" stroke-width="2"/>
+              <line x1="465" y1="312" x2="585" y2="272" stroke="#cfcb7b" stroke-width="2"/>
+              <rect x="64" y="255" width="254" height="58" rx="2" fill="#0d1117" stroke="#e86f24" stroke-width="2"/>
+              <text x="80" y="279" fill="#e86f24" font-family="Silkscreen, monospace" font-size="14" font-weight="700">2. MALHA 3D INVISÍVEL</text>
+              <text x="80" y="301" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="14">Planos matemáticos de rampa &amp; rail</text>
+            </g>
+
+            <!-- CAMADA 3: SKATISTA POLIGONAL 3D + SOMBRA -->
+            <g id="layer-skater">
+              <!-- Sombra dinâmica sobre o concreto -->
+              <ellipse cx="520" cy="240" rx="44" ry="16" fill="rgba(0,0,0,0.65)" stroke="#cfcb7b" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Skatista em poligonos + flip 360 -->
+              <g id="skater-fig" transform="translate(520,145)">
+                <!-- Shape Skate -->
+                <polygon points="-42,32 34,20 44,28 -32,40" fill="#e86f24" stroke="#ffffff" stroke-width="2"/>
+                <!-- Pernas/Corpo Low Poly -->
+                <polygon points="-14,24 -4,-10 10,-8 20,22 6,24 0,4 -6,24" fill="#cfcb7b" stroke="#0d1117" stroke-width="2"/>
+                <polygon points="-16,-10 16,-14 22,-42 -12,-38" fill="#4aa3ff" stroke="#ffffff" stroke-width="2"/>
+                <polygon points="-8,-42 14,-44 10,-62 -10,-60" fill="#f5c9a6" stroke="#0d1117" stroke-width="2"/>
+                <!-- Arco 360 -->
+                <path d="M -58 5 C -68 -28, 68 -28, 58 5" stroke="#cfcb7b" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>
+              </g>
+              <rect x="64" y="62" width="268" height="60" rx="2" fill="#0d1117" stroke="#cfcb7b" stroke-width="2"/>
+              <text x="80" y="88" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="14" font-weight="700">3. TONY HAWK 3D REAL</text>
+              <text x="80" y="110" fill="#f5f7fa" font-family="Inter, sans-serif" font-size="14">Polígonos na CPU + sombra 360°</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="right-col">
+        <div class="bp-card-alert fps-card" id="card-fail">
+          <div class="fps-row">
+            <span class="bp-kicker" style="color:#ffd5d1;">PISTA 100% EM POLÍGONOS</span>
+            <span class="fps-num" style="color:var(--bp-danger);">&lt; 10 FPS</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" id="bar-fail" style="width:16%;background:var(--bp-danger);"></div></div>
+          <p class="sub" style="color:#ffd5d1;">ARM7 travaria tentando calcular parede, chão e teto por software.</p>
+        </div>
+
+        <div class="bp-card-focus fps-card" id="card-win">
+          <div class="fps-row">
+            <span class="bp-kicker" style="color:var(--bp-cream);">SOLUÇÃO HÍBRIDA GBA</span>
+            <span class="fps-num" id="fps-val" style="color:var(--bp-orange);">0 FPS</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" id="bar-win" style="width:100%;background:var(--bp-orange);"></div></div>
+          <p class="sub">Quase todo o orçamento de CPU vai apenas para o skatista e a física.</p>
+        </div>
+
+        <div class="bp-card physics-box" id="phys-card">
+          <span class="bp-kicker" style="color:var(--bp-cream);">CÁLCULOS POR QUADRO NA CPU ARM7</span>
+          <div class="vec-item"><span class="vec-k">GRAVIDADE Z</span><span class="vec-v">-9,81 m/s²</span></div>
+          <div class="vec-item"><span class="vec-k">PROJEÇÃO ANGULAR</span><span class="vec-v">Rampa θ = 42°</span></div>
+          <div class="vec-item"><span class="vec-k">ATRITO &amp; GRIND</span><span class="vec-v">μ dinâmico</span></div>
+          <div class="vec-item"><span class="vec-k">ANIMAÇÃO</span><span class="vec-v">Rotação 360° fluida</span></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Ilusão perfeita:</strong> cenário leve em bitmap 2D por baixo, colisão invisível no meio e personagem 3D real no topo.</p>
+      <span class="bp-footer-badge">ARQUIVO #05 • THPS2 (2001)</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#layer-2d', { opacity: 0.75, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#layer-mesh', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.28);
+    tl.fromTo('#layer-skater', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.56);
+    tl.to('#skater-fig', { y: 126, rotation: 14, duration: 0.65, yoyo: true, repeat: 2, ease: 'sine.inOut' }, 1.1);
+    tl.fromTo(['#card-fail', '#card-win', '#phys-card'], { opacity: 0.9, x: 14 }, { opacity: 1, x: 0, stagger: 0.1, duration: 0.28, ease: 'power3.out' }, 0.05);
+    tl.fromTo('#bar-fail', { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power3.out' }, 0.25);
+    tl.fromTo('#bar-win', { scaleX: 0 }, { scaleX: 1, duration: 0.75, ease: 'power3.out' }, 0.45);
+    const fpsObj = { v: 10 };
+    const fpsEl = document.getElementById('fps-val');
+    tl.to(fpsObj, {
+      v: 60,
+      duration: 0.85,
+      ease: 'power3.out',
+      onUpdate: () => { fpsEl.textContent = `${Math.round(fpsObj.v)} FPS`; }
+    }, 0.45);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

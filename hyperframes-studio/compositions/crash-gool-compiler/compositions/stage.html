@@ -1,0 +1,191 @@
+<template>
+  <style>
+    .gool-pipe {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.08fr 0.42fr 1.08fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .code-pane {
+      display: flex;
+      flex-direction: column;
+      padding: 20px 24px;
+      gap: 14px;
+    }
+
+    .pane-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--bp-border);
+      padding-bottom: 10px;
+    }
+
+    .code-well {
+      flex: 1;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      padding: 22px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 24px;
+      line-height: 1.68;
+      color: var(--bp-ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .kw { color: var(--bp-orange); font-weight: 700; }
+    .sym { color: var(--bp-cream); font-weight: 700; }
+    .cmt { color: var(--bp-muted); }
+
+    .bridge-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .compiler-box {
+      width: 100%;
+      padding: 24px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .compiler-title {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--bp-orange);
+    }
+
+    .op-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .op-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      border-left: 5px solid var(--bp-orange);
+      padding: 14px 18px;
+      border-radius: 2px;
+    }
+
+    .op-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--bp-cream);
+    }
+
+    .op-desc {
+      font-size: 18px;
+      color: var(--bp-ink);
+      font-weight: 600;
+    }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="6.2" data-width="1920" data-height="1080">
+    <header class="bp-header">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">GAME OBJECT ORIENTED LISP</span>
+        </div>
+        <span class="bp-pill">LINGUAGEM PRÓPRIA (GOOL)</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">COMPILADOR <span class="bp-title-accent">GOOL EM LISP</span></h1>
+    </header>
+
+    <div class="gool-pipe">
+      <section class="bp-card code-pane" id="pane-src">
+        <div class="pane-head">
+          <span class="bp-kicker">1. CÓDIGO-FONTE ALTO NÍVEL</span>
+          <span style="font-family:'Silkscreen',monospace; font-size:14px; color:var(--bp-cream);">SGI / LISP</span>
+        </div>
+        <div class="code-well">
+          <div><span class="cmt">;; Lógica cooperativa de ator</span></div>
+          <div>(<span class="kw">defstate</span> <span class="sym">crash-spin-atk</span> ()</div>
+          <div>&nbsp;&nbsp;(<span class="kw">anim-seq</span> <span class="sym">frames: 0..12</span>)</div>
+          <div>&nbsp;&nbsp;(<span class="kw">hitbox-r</span> <span class="sym">96</span>)</div>
+          <div>&nbsp;&nbsp;(<span class="kw">on-crate</span> (<span class="kw">spawn-wumpa</span> <span class="sym">3</span>))</div>
+          <div>&nbsp;&nbsp;(<span class="kw">yield-frame</span>))</div>
+        </div>
+        <p style="font-size:19px; color:var(--bp-muted);">Escrito na estação UNIX por Andy Gavin como máquina de estados enxuta.</p>
+      </section>
+
+      <section class="bridge-col">
+        <div class="bp-card-focus compiler-box" id="compiler-hub">
+          <span class="bp-kicker">TRADUÇÃO OFFLINE</span>
+          <div class="compiler-title">GOOL</div>
+          <svg viewBox="0 0 180 56" width="180" height="56" fill="none">
+            <line x1="12" y1="28" x2="150" y2="28" stroke="#2C364A" stroke-width="6" />
+            <polygon points="146,16 172,28 146,40" fill="#E86F24" />
+            <rect id="gool-pkt-1" x="14" y="21" width="22" height="14" rx="2" fill="#E86F24" />
+            <rect id="gool-pkt-2" x="14" y="21" width="22" height="14" rx="2" fill="#CFCB7B" />
+          </svg>
+          <span style="font-family:'Silkscreen',monospace; font-size:14px; color:var(--bp-ink);">~80 KB TOTAIS</span>
+        </div>
+      </section>
+
+      <section class="bp-card code-pane" id="pane-vm">
+        <div class="pane-head">
+          <span class="bp-kicker">2. BYTECODE NO PLAYSTATION</span>
+          <span style="font-family:'Silkscreen',monospace; font-size:14px; color:var(--bp-orange);">MIPS R3000A</span>
+        </div>
+        <div class="op-list">
+          <div class="op-row" id="op-1">
+            <span class="op-code">0x1A ANIM_STEP</span>
+            <span class="op-desc">Ponteiro direto GPU/GTE</span>
+          </div>
+          <div class="op-row" id="op-2">
+            <span class="op-code">0x42 COL_BOX</span>
+            <span class="op-desc">Teste AABB em inteiros</span>
+          </div>
+          <div class="op-row" id="op-3">
+            <span class="op-code">0x7F YIELD_CTX</span>
+            <span class="op-desc">Pausa estado em 1 instrução</span>
+          </div>
+          <div class="op-row" id="op-4">
+            <span class="op-code">VM INTERPRETER</span>
+            <span class="op-desc">~2.000 ciclos/frame</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer">
+      <p class="bp-footer-text"><strong>Vantagem brutal:</strong> scripts inteiros de fases e chefes comprimidos em <strong>poucos kilobytes</strong>.</p>
+      <span class="bp-footer-badge">ARQUIVO • ENGINE LISP GOOL</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gool-pkt-1', { x: 0, opacity: 1 }, { x: 112, opacity: 0.2, duration: 0.9, repeat: 4, ease: 'power2.inOut' }, 0.1);
+    tl.fromTo('#gool-pkt-2', { x: 0, opacity: 0.2 }, { x: 112, opacity: 1, duration: 0.9, repeat: 4, ease: 'power2.inOut' }, 0.55);
+    tl.fromTo(['#op-1', '#op-2', '#op-3', '#op-4'], { opacity: 0.75, x: 12 }, { opacity: 1, x: 0, stagger: 0.14, duration: 0.35, ease: 'power3.out' }, 0.15);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

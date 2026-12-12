@@ -1,0 +1,8402 @@
+[
+  {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.32
+  },
+  {
+    "word": "própria",
+    "start": 0.32,
+    "end": 0.66
+  },
+  {
+    "word": "Capcom",
+    "start": 0.66,
+    "end": 1.1
+  },
+  {
+    "word": "achava",
+    "start": 1.1,
+    "end": 1.5
+  },
+  {
+    "word": "que",
+    "start": 1.5,
+    "end": 1.6
+  },
+  {
+    "word": "era",
+    "start": 1.6,
+    "end": 1.8
+  },
+  {
+    "word": "impossível",
+    "start": 1.8,
+    "end": 2.78
+  },
+  {
+    "word": "e",
+    "start": 2.78,
+    "end": 3.02
+  },
+  {
+    "word": "quase",
+    "start": 3.02,
+    "end": 3.28
+  },
+  {
+    "word": "obrigou",
+    "start": 3.28,
+    "end": 3.64
+  },
+  {
+    "word": "a",
+    "start": 3.64,
+    "end": 3.78
+  },
+  {
+    "word": "equipe",
+    "start": 3.78,
+    "end": 3.96
+  },
+  {
+    "word": "apagar",
+    "start": 3.96,
+    "end": 4.36
+  },
+  {
+    "word": "todos",
+    "start": 4.36,
+    "end": 4.7
+  },
+  {
+    "word": "os",
+    "start": 4.7,
+    "end": 4.92
+  },
+  {
+    "word": "filmes",
+    "start": 4.92,
+    "end": 5.12
+  },
+  {
+    "word": "do",
+    "start": 5.12,
+    "end": 5.3
+  },
+  {
+    "word": "Resident",
+    "start": 5.3,
+    "end": 5.68
+  },
+  {
+    "word": "Evil",
+    "start": 5.68,
+    "end": 5.9
+  },
+  {
+    "word": "2",
+    "start": 5.9,
+    "end": 6.18
+  },
+  {
+    "word": "no",
+    "start": 6.18,
+    "end": 6.32
+  },
+  {
+    "word": "Nintendo",
+    "start": 6.32,
+    "end": 6.64
+  },
+  {
+    "word": "64.",
+    "start": 6.64,
+    "end": 7.72
+  },
+  {
+    "word": "Afinal,",
+    "start": 7.94,
+    "end": 8.32
+  },
+  {
+    "word": "como",
+    "start": 8.44,
+    "end": 8.62
+  },
+  {
+    "word": "enfiar",
+    "start": 8.62,
+    "end": 9.06
+  },
+  {
+    "word": "dois",
+    "start": 9.06,
+    "end": 9.3
+  },
+  {
+    "word": "CDs",
+    "start": 9.3,
+    "end": 9.7
+  },
+  {
+    "word": "inteiros",
+    "start": 9.7,
+    "end": 10.26
+  },
+  {
+    "word": "do",
+    "start": 10.26,
+    "end": 10.4
+  },
+  {
+    "word": "PlayStation,",
+    "start": 10.4,
+    "end": 10.98
+  },
+  {
+    "word": "200",
+    "start": 11.46,
+    "end": 11.66
+  },
+  {
+    "word": "minutos",
+    "start": 11.66,
+    "end": 12.06
+  },
+  {
+    "word": "de",
+    "start": 12.06,
+    "end": 12.24
+  },
+  {
+    "word": "música",
+    "start": 12.24,
+    "end": 12.6
+  },
+  {
+    "word": "e",
+    "start": 12.6,
+    "end": 13.0
+  },
+  {
+    "word": "15",
+    "start": 13.0,
+    "end": 13.3
+  },
+  {
+    "word": "minutos",
+    "start": 13.3,
+    "end": 13.72
+  },
+  {
+    "word": "de",
+    "start": 13.72,
+    "end": 13.9
+  },
+  {
+    "word": "vídeo",
+    "start": 13.9,
+    "end": 14.24
+  },
+  {
+    "word": "dentro",
+    "start": 14.24,
+    "end": 14.68
+  },
+  {
+    "word": "de",
+    "start": 14.68,
+    "end": 14.88
+  },
+  {
+    "word": "um",
+    "start": 14.88,
+    "end": 15.02
+  },
+  {
+    "word": "único",
+    "start": 15.02,
+    "end": 15.24
+  },
+  {
+    "word": "cartucho",
+    "start": 15.24,
+    "end": 15.72
+  },
+  {
+    "word": "de",
+    "start": 15.72,
+    "end": 15.92
+  },
+  {
+    "word": "64",
+    "start": 15.92,
+    "end": 16.5
+  },
+  {
+    "word": "MB?",
+    "start": 16.5,
+    "end": 17.06
+  },
+  {
+    "word": "Sem",
+    "start": 17.76,
+    "end": 17.98
+  },
+  {
+    "word": "chip",
+    "start": 17.98,
+    "end": 18.24
+  },
+  {
+    "word": "de",
+    "start": 18.24,
+    "end": 18.5
+  },
+  {
+    "word": "vídeo,",
+    "start": 18.5,
+    "end": 18.82
+  },
+  {
+    "word": "sem",
+    "start": 19.1,
+    "end": 19.3
+  },
+  {
+    "word": "chip",
+    "start": 19.3,
+    "end": 19.54
+  },
+  {
+    "word": "de",
+    "start": 19.54,
+    "end": 19.82
+  },
+  {
+    "word": "som",
+    "start": 19.82,
+    "end": 20.02
+  },
+  {
+    "word": "e",
+    "start": 20.02,
+    "end": 20.4
+  },
+  {
+    "word": "com",
+    "start": 20.4,
+    "end": 20.74
+  },
+  {
+    "word": "apenas",
+    "start": 20.74,
+    "end": 21.02
+  },
+  {
+    "word": "9",
+    "start": 21.02,
+    "end": 21.3
+  },
+  {
+    "word": "programadores",
+    "start": 21.3,
+    "end": 22.0
+  },
+  {
+    "word": "e",
+    "start": 22.0,
+    "end": 22.18
+  },
+  {
+    "word": "12",
+    "start": 22.18,
+    "end": 22.44
+  },
+  {
+    "word": "meses",
+    "start": 22.44,
+    "end": 22.7
+  },
+  {
+    "word": "de",
+    "start": 22.7,
+    "end": 22.98
+  },
+  {
+    "word": "prazo.",
+    "start": 22.98,
+    "end": 23.32
+  },
+  {
+    "word": "O",
+    "start": 23.32,
+    "end": 23.66
+  },
+  {
+    "word": "que",
+    "start": 23.66,
+    "end": 23.8
+  },
+  {
+    "word": "essa",
+    "start": 23.8,
+    "end": 23.96
+  },
+  {
+    "word": "equipe",
+    "start": 23.96,
+    "end": 24.16
+  },
+  {
+    "word": "fez",
+    "start": 24.16,
+    "end": 24.42
+  },
+  {
+    "word": "em",
+    "start": 24.42,
+    "end": 24.58
+  },
+  {
+    "word": "1999",
+    "start": 24.58,
+    "end": 25.52
+  },
+  {
+    "word": "parece",
+    "start": 25.52,
+    "end": 25.98
+  },
+  {
+    "word": "bruxaria,",
+    "start": 25.98,
+    "end": 26.66
+  },
+  {
+    "word": "e",
+    "start": 27.04,
+    "end": 27.08
+  },
+  {
+    "word": "inclui",
+    "start": 27.06,
+    "end": 27.18
+  },
+  {
+    "word": "um",
+    "start": 27.18,
+    "end": 27.44
+  },
+  {
+    "word": "truque",
+    "start": 27.44,
+    "end": 27.78
+  },
+  {
+    "word": "em",
+    "start": 27.78,
+    "end": 28.02
+  },
+  {
+    "word": "que",
+    "start": 28.02,
+    "end": 28.28
+  },
+  {
+    "word": "até",
+    "start": 28.28,
+    "end": 28.66
+  },
+  {
+    "word": "a",
+    "start": 28.66,
+    "end": 28.8
+  },
+  {
+    "word": "quantidade",
+    "start": 28.8,
+    "end": 29.24
+  },
+  {
+    "word": "de",
+    "start": 29.24,
+    "end": 29.44
+  },
+  {
+    "word": "zumbis",
+    "start": 29.44,
+    "end": 29.7
+  },
+  {
+    "word": "na",
+    "start": 29.7,
+    "end": 29.9
+  },
+  {
+    "word": "sala",
+    "start": 29.9,
+    "end": 30.24
+  },
+  {
+    "word": "mudava",
+    "start": 30.24,
+    "end": 30.72
+  },
+  {
+    "word": "a",
+    "start": 30.72,
+    "end": 30.82
+  },
+  {
+    "word": "resolução",
+    "start": 30.82,
+    "end": 31.22
+  },
+  {
+    "word": "da",
+    "start": 31.22,
+    "end": 31.48
+  },
+  {
+    "word": "tela.",
+    "start": 31.48,
+    "end": 31.8
+  },
+  {
+    "word": "No",
+    "start": 38.54,
+    "end": 39.14
+  },
+  {
+    "word": "PlayStation",
+    "start": 39.14,
+    "end": 39.6
+  },
+  {
+    "word": "1,",
+    "start": 39.6,
+    "end": 39.96
+  },
+  {
+    "word": "Resident",
+    "start": 40.28,
+    "end": 40.44
+  },
+  {
+    "word": "Evil",
+    "start": 40.44,
+    "end": 40.58
+  },
+  {
+    "word": "2",
+    "start": 40.58,
+    "end": 40.9
+  },
+  {
+    "word": "ocupava",
+    "start": 40.9,
+    "end": 41.34
+  },
+  {
+    "word": "cerca",
+    "start": 41.34,
+    "end": 41.68
+  },
+  {
+    "word": "de",
+    "start": 41.68,
+    "end": 42.0
+  },
+  {
+    "word": "1",
+    "start": 42.0,
+    "end": 42.28
+  },
+  {
+    "word": ",2",
+    "start": 42.28,
+    "end": 42.92
+  },
+  {
+    "word": "GB",
+    "start": 42.92,
+    "end": 43.36
+  },
+  {
+    "word": "espalhados",
+    "start": 43.36,
+    "end": 44.1
+  },
+  {
+    "word": "entre",
+    "start": 44.1,
+    "end": 44.4
+  },
+  {
+    "word": "discos",
+    "start": 44.4,
+    "end": 45.06
+  },
+  {
+    "word": "do",
+    "start": 45.06,
+    "end": 45.36
+  },
+  {
+    "word": "Leon",
+    "start": 45.36,
+    "end": 45.76
+  },
+  {
+    "word": "e",
+    "start": 45.76,
+    "end": 46.06
+  },
+  {
+    "word": "Claire.",
+    "start": 46.06,
+    "end": 46.36
+  },
+  {
+    "word": "No",
+    "start": 46.68,
+    "end": 46.84
+  },
+  {
+    "word": "cartucho",
+    "start": 46.84,
+    "end": 47.34
+  },
+  {
+    "word": "de",
+    "start": 47.34,
+    "end": 47.46
+  },
+  {
+    "word": "Nintendo",
+    "start": 47.46,
+    "end": 47.7
+  },
+  {
+    "word": "64,",
+    "start": 47.7,
+    "end": 48.48
+  },
+  {
+    "word": "a",
+    "start": 48.78,
+    "end": 48.84
+  },
+  {
+    "word": "equipe",
+    "start": 48.84,
+    "end": 49.12
+  },
+  {
+    "word": "tinha",
+    "start": 49.12,
+    "end": 49.34
+  },
+  {
+    "word": "menos",
+    "start": 49.34,
+    "end": 49.7
+  },
+  {
+    "word": "de",
+    "start": 49.7,
+    "end": 49.94
+  },
+  {
+    "word": "10",
+    "start": 49.94,
+    "end": 50.14
+  },
+  {
+    "word": "%",
+    "start": 50.14,
+    "end": 50.54
+  },
+  {
+    "word": "do",
+    "start": 50.54,
+    "end": 50.74
+  },
+  {
+    "word": "espaço",
+    "start": 50.74,
+    "end": 51.02
+  },
+  {
+    "word": "de",
+    "start": 51.02,
+    "end": 51.24
+  },
+  {
+    "word": "um",
+    "start": 51.24,
+    "end": 51.36
+  },
+  {
+    "word": "único",
+    "start": 51.36,
+    "end": 51.52
+  },
+  {
+    "word": "CD.",
+    "start": 51.52,
+    "end": 51.88
+  },
+  {
+    "word": "Na",
+    "start": 51.88,
+    "end": 52.44
+  },
+  {
+    "word": "prática,",
+    "start": 52.44,
+    "end": 52.96
+  },
+  {
+    "word": "era",
+    "start": 53.0,
+    "end": 53.18
+  },
+  {
+    "word": "como",
+    "start": 53.18,
+    "end": 53.4
+  },
+  {
+    "word": "tentar",
+    "start": 53.4,
+    "end": 53.7
+  },
+  {
+    "word": "guardar",
+    "start": 53.7,
+    "end": 54.1
+  },
+  {
+    "word": "toda",
+    "start": 54.1,
+    "end": 54.28
+  },
+  {
+    "word": "a",
+    "start": 54.28,
+    "end": 54.48
+  },
+  {
+    "word": "bagagem",
+    "start": 54.48,
+    "end": 54.78
+  },
+  {
+    "word": "de",
+    "start": 54.78,
+    "end": 54.98
+  },
+  {
+    "word": "duas",
+    "start": 54.98,
+    "end": 55.26
+  },
+  {
+    "word": "malas",
+    "start": 55.26,
+    "end": 55.64
+  },
+  {
+    "word": "grandes",
+    "start": 55.64,
+    "end": 55.98
+  },
+  {
+    "word": "dentro",
+    "start": 55.98,
+    "end": 56.38
+  },
+  {
+    "word": "de",
+    "start": 56.38,
+    "end": 56.52
+  },
+  {
+    "word": "um",
+    "start": 56.52,
+    "end": 56.64
+  },
+  {
+    "word": "mochila",
+    "start": 56.64,
+    "end": 56.9
+  },
+  {
+    "word": "pequena,",
+    "start": 56.9,
+    "end": 57.56
+  },
+  {
+    "word": "e",
+    "start": 57.84,
+    "end": 57.94
+  },
+  {
+    "word": "sem",
+    "start": 57.94,
+    "end": 58.06
+  },
+  {
+    "word": "deixar",
+    "start": 58.06,
+    "end": 58.3
+  },
+  {
+    "word": "nada",
+    "start": 58.3,
+    "end": 58.6
+  },
+  {
+    "word": "sobrando.",
+    "start": 58.6,
+    "end": 59.24
+  },
+  {
+    "word": "Pra",
+    "start": 59.36,
+    "end": 59.48
+  },
+  {
+    "word": "você",
+    "start": 59.48,
+    "end": 59.78
+  },
+  {
+    "word": "ter",
+    "start": 59.78,
+    "end": 59.94
+  },
+  {
+    "word": "noção",
+    "start": 59.94,
+    "end": 60.34
+  },
+  {
+    "word": "do",
+    "start": 60.34,
+    "end": 60.54
+  },
+  {
+    "word": "tamanho",
+    "start": 60.54,
+    "end": 60.8
+  },
+  {
+    "word": "desse",
+    "start": 60.8,
+    "end": 61.18
+  },
+  {
+    "word": "salto",
+    "start": 61.18,
+    "end": 61.54
+  },
+  {
+    "word": "no",
+    "start": 61.54,
+    "end": 61.7
+  },
+  {
+    "word": "console",
+    "start": 61.7,
+    "end": 62.02
+  },
+  {
+    "word": "da",
+    "start": 62.02,
+    "end": 62.2
+  },
+  {
+    "word": "Nintendo,",
+    "start": 62.2,
+    "end": 62.68
+  },
+  {
+    "word": "Super",
+    "start": 63.3,
+    "end": 63.46
+  },
+  {
+    "word": "Mario",
+    "start": 63.46,
+    "end": 63.58
+  },
+  {
+    "word": "64",
+    "start": 63.58,
+    "end": 64.26
+  },
+  {
+    "word": "ocupava",
+    "start": 64.26,
+    "end": 64.78
+  },
+  {
+    "word": "só",
+    "start": 64.78,
+    "end": 65.08
+  },
+  {
+    "word": "8",
+    "start": 65.08,
+    "end": 65.4
+  },
+  {
+    "word": "MB.",
+    "start": 65.4,
+    "end": 65.88
+  },
+  {
+    "word": "Zelda",
+    "start": 66.64,
+    "end": 66.9
+  },
+  {
+    "word": "Ocarina",
+    "start": 66.9,
+    "end": 67.28
+  },
+  {
+    "word": "of",
+    "start": 67.28,
+    "end": 67.52
+  },
+  {
+    "word": "Time",
+    "start": 67.52,
+    "end": 67.88
+  },
+  {
+    "word": "usava",
+    "start": 67.88,
+    "end": 68.46
+  },
+  {
+    "word": "32",
+    "start": 68.46,
+    "end": 69.04
+  },
+  {
+    "word": "MB.",
+    "start": 69.04,
+    "end": 69.66
+  },
+  {
+    "word": "Em",
+    "start": 70.1,
+    "end": 70.32
+  },
+  {
+    "word": "toda",
+    "start": 70.32,
+    "end": 70.5
+  },
+  {
+    "word": "a",
+    "start": 70.5,
+    "end": 70.74
+  },
+  {
+    "word": "história",
+    "start": 70.74,
+    "end": 70.92
+  },
+  {
+    "word": "comercial",
+    "start": 70.92,
+    "end": 71.42
+  },
+  {
+    "word": "do",
+    "start": 71.42,
+    "end": 71.58
+  },
+  {
+    "word": "Nintendo",
+    "start": 71.58,
+    "end": 71.84
+  },
+  {
+    "word": "64,",
+    "start": 71.84,
+    "end": 72.68
+  },
+  {
+    "word": "apenas",
+    "start": 72.9,
+    "end": 73.26
+  },
+  {
+    "word": "três",
+    "start": 73.26,
+    "end": 73.56
+  },
+  {
+    "word": "cartuchos",
+    "start": 73.56,
+    "end": 74.14
+  },
+  {
+    "word": "chegaram",
+    "start": 74.14,
+    "end": 74.6
+  },
+  {
+    "word": "ao",
+    "start": 74.6,
+    "end": 74.72
+  },
+  {
+    "word": "limite",
+    "start": 74.72,
+    "end": 75.02
+  },
+  {
+    "word": "máximo",
+    "start": 75.02,
+    "end": 75.38
+  },
+  {
+    "word": "de",
+    "start": 75.38,
+    "end": 75.62
+  },
+  {
+    "word": "64",
+    "start": 75.62,
+    "end": 76.22
+  },
+  {
+    "word": "MB,",
+    "start": 76.22,
+    "end": 76.84
+  },
+  {
+    "word": "que",
+    "start": 76.84,
+    "end": 77.3
+  },
+  {
+    "word": "seria",
+    "start": 77.3,
+    "end": 77.74
+  },
+  {
+    "word": "o",
+    "start": 77.74,
+    "end": 78.06
+  },
+  {
+    "word": "Conker's",
+    "start": 78.06,
+    "end": 78.5
+  },
+  {
+    "word": "Bad",
+    "start": 78.5,
+    "end": 78.68
+  },
+  {
+    "word": "Fur",
+    "start": 78.68,
+    "end": 78.88
+  },
+  {
+    "word": "Day,",
+    "start": 78.88,
+    "end": 79.32
+  },
+  {
+    "word": "Pokémon",
+    "start": 79.56,
+    "end": 79.86
+  },
+  {
+    "word": "Stadium",
+    "start": 79.86,
+    "end": 80.32
+  },
+  {
+    "word": "2",
+    "start": 80.32,
+    "end": 80.8
+  },
+  {
+    "word": "e",
+    "start": 80.8,
+    "end": 81.24
+  },
+  {
+    "word": "Resident",
+    "start": 81.24,
+    "end": 81.78
+  },
+  {
+    "word": "Evil",
+    "start": 81.78,
+    "end": 82.0
+  },
+  {
+    "word": "2.",
+    "start": 82.0,
+    "end": 82.74
+  },
+  {
+    "word": "O",
+    "start": 82.92,
+    "end": 83.06
+  },
+  {
+    "word": "cartucho",
+    "start": 83.06,
+    "end": 83.6
+  },
+  {
+    "word": "era",
+    "start": 83.6,
+    "end": 83.76
+  },
+  {
+    "word": "caro",
+    "start": 83.76,
+    "end": 84.08
+  },
+  {
+    "word": "demais",
+    "start": 84.08,
+    "end": 84.5
+  },
+  {
+    "word": "e",
+    "start": 84.5,
+    "end": 84.82
+  },
+  {
+    "word": "quase",
+    "start": 84.82,
+    "end": 85.16
+  },
+  {
+    "word": "todas",
+    "start": 85.16,
+    "end": 85.36
+  },
+  {
+    "word": "as",
+    "start": 85.36,
+    "end": 85.62
+  },
+  {
+    "word": "produtoras",
+    "start": 85.62,
+    "end": 86.12
+  },
+  {
+    "word": "fugiam",
+    "start": 86.12,
+    "end": 86.48
+  },
+  {
+    "word": "desse",
+    "start": 86.48,
+    "end": 86.72
+  },
+  {
+    "word": "risco.",
+    "start": 86.72,
+    "end": 87.26
+  },
+  {
+    "word": "Mesmo",
+    "start": 87.4,
+    "end": 87.8
+  },
+  {
+    "word": "assim,",
+    "start": 87.8,
+    "end": 88.14
+  },
+  {
+    "word": "a",
+    "start": 88.36,
+    "end": 88.48
+  },
+  {
+    "word": "Capcom",
+    "start": 88.48,
+    "end": 88.8
+  },
+  {
+    "word": "topou",
+    "start": 88.8,
+    "end": 89.24
+  },
+  {
+    "word": "depois",
+    "start": 89.24,
+    "end": 89.54
+  },
+  {
+    "word": "do",
+    "start": 89.54,
+    "end": 89.68
+  },
+  {
+    "word": "ceticismo",
+    "start": 89.68,
+    "end": 90.04
+  },
+  {
+    "word": "inicial.",
+    "start": 90.04,
+    "end": 90.5
+  },
+  {
+    "word": "O",
+    "start": 90.92,
+    "end": 91.1
+  },
+  {
+    "word": "diretor",
+    "start": 91.1,
+    "end": 91.36
+  },
+  {
+    "word": "do",
+    "start": 91.36,
+    "end": 91.52
+  },
+  {
+    "word": "projeto,",
+    "start": 91.52,
+    "end": 91.98
+  },
+  {
+    "word": "Chris",
+    "start": 92.2,
+    "end": 92.44
+  },
+  {
+    "word": "Fodor,",
+    "start": 92.44,
+    "end": 93.04
+  },
+  {
+    "word": "lembrava",
+    "start": 93.28,
+    "end": 93.62
+  },
+  {
+    "word": "até",
+    "start": 93.62,
+    "end": 93.82
+  },
+  {
+    "word": "do",
+    "start": 93.82,
+    "end": 94.0
+  },
+  {
+    "word": "peso",
+    "start": 94.0,
+    "end": 94.34
+  },
+  {
+    "word": "físico",
+    "start": 94.34,
+    "end": 94.84
+  },
+  {
+    "word": "em",
+    "start": 94.84,
+    "end": 94.88
+  },
+  {
+    "word": "comum",
+    "start": 94.88,
+    "end": 95.18
+  },
+  {
+    "word": "do",
+    "start": 95.18,
+    "end": 95.34
+  },
+  {
+    "word": "cartucho",
+    "start": 95.34,
+    "end": 95.84
+  },
+  {
+    "word": "final,",
+    "start": 95.84,
+    "end": 96.12
+  },
+  {
+    "word": "porque",
+    "start": 96.4,
+    "end": 96.66
+  },
+  {
+    "word": "ficar",
+    "start": 96.66,
+    "end": 96.88
+  },
+  {
+    "word": "nos",
+    "start": 96.88,
+    "end": 97.12
+  },
+  {
+    "word": "32",
+    "start": 97.12,
+    "end": 97.7
+  },
+  {
+    "word": "MB",
+    "start": 97.7,
+    "end": 98.16
+  },
+  {
+    "word": "teria",
+    "start": 98.16,
+    "end": 98.62
+  },
+  {
+    "word": "obrigado",
+    "start": 98.62,
+    "end": 99.02
+  },
+  {
+    "word": "o",
+    "start": 99.02,
+    "end": 99.18
+  },
+  {
+    "word": "time",
+    "start": 99.18,
+    "end": 99.42
+  },
+  {
+    "word": "a",
+    "start": 99.42,
+    "end": 99.7
+  },
+  {
+    "word": "cortar",
+    "start": 99.7,
+    "end": 99.86
+  },
+  {
+    "word": "todos",
+    "start": 99.86,
+    "end": 100.24
+  },
+  {
+    "word": "os",
+    "start": 100.24,
+    "end": 100.44
+  },
+  {
+    "word": "vídeos",
+    "start": 100.44,
+    "end": 100.64
+  },
+  {
+    "word": "do",
+    "start": 100.64,
+    "end": 100.82
+  },
+  {
+    "word": "jogo.",
+    "start": 100.82,
+    "end": 101.14
+  },
+  {
+    "word": "Essa",
+    "start": 101.64,
+    "end": 101.96
+  },
+  {
+    "word": "aposta",
+    "start": 101.96,
+    "end": 102.34
+  },
+  {
+    "word": "nasceu",
+    "start": 102.34,
+    "end": 102.64
+  },
+  {
+    "word": "em",
+    "start": 102.64,
+    "end": 102.76
+  },
+  {
+    "word": "outubro",
+    "start": 102.76,
+    "end": 103.26
+  },
+  {
+    "word": "de",
+    "start": 103.26,
+    "end": 103.4
+  },
+  {
+    "word": "1997,",
+    "start": 103.4,
+    "end": 104.64
+  },
+  {
+    "word": "quando",
+    "start": 104.64,
+    "end": 105.14
+  },
+  {
+    "word": "dois",
+    "start": 105.14,
+    "end": 105.36
+  },
+  {
+    "word": "funcionários",
+    "start": 105.36,
+    "end": 105.94
+  },
+  {
+    "word": "da",
+    "start": 105.94,
+    "end": 106.24
+  },
+  {
+    "word": "Angel",
+    "start": 106.24,
+    "end": 106.5
+  },
+  {
+    "word": "Studios,",
+    "start": 106.5,
+    "end": 107.06
+  },
+  {
+    "word": "que",
+    "start": 107.4,
+    "end": 107.6
+  },
+  {
+    "word": "anos",
+    "start": 107.6,
+    "end": 107.88
+  },
+  {
+    "word": "depois",
+    "start": 107.88,
+    "end": 108.42
+  },
+  {
+    "word": "viraria",
+    "start": 108.42,
+    "end": 108.88
+  },
+  {
+    "word": "Rockstar",
+    "start": 108.88,
+    "end": 109.46
+  },
+  {
+    "word": "San",
+    "start": 109.46,
+    "end": 109.78
+  },
+  {
+    "word": "Diego,",
+    "start": 109.78,
+    "end": 110.2
+  },
+  {
+    "word": "colocaram",
+    "start": 110.5,
+    "end": 110.72
+  },
+  {
+    "word": "na",
+    "start": 110.72,
+    "end": 110.88
+  },
+  {
+    "word": "parede",
+    "start": 110.88,
+    "end": 111.32
+  },
+  {
+    "word": "a",
+    "start": 111.32,
+    "end": 111.46
+  },
+  {
+    "word": "meta",
+    "start": 111.46,
+    "end": 111.64
+  },
+  {
+    "word": "de",
+    "start": 111.64,
+    "end": 111.84
+  },
+  {
+    "word": "lançar",
+    "start": 111.84,
+    "end": 112.2
+  },
+  {
+    "word": "até",
+    "start": 112.2,
+    "end": 112.44
+  },
+  {
+    "word": "setembro",
+    "start": 112.44,
+    "end": 112.98
+  },
+  {
+    "word": "de",
+    "start": 112.98,
+    "end": 113.16
+  },
+  {
+    "word": "1999",
+    "start": 113.16,
+    "end": 114.3
+  },
+  {
+    "word": "um",
+    "start": 114.3,
+    "end": 114.66
+  },
+  {
+    "word": "jogo",
+    "start": 114.66,
+    "end": 114.88
+  },
+  {
+    "word": "que",
+    "start": 114.88,
+    "end": 115.1
+  },
+  {
+    "word": "vendesse",
+    "start": 115.1,
+    "end": 115.44
+  },
+  {
+    "word": "2",
+    "start": 115.44,
+    "end": 115.66
+  },
+  {
+    "word": "milhões",
+    "start": 115.66,
+    "end": 115.94
+  },
+  {
+    "word": "de",
+    "start": 115.94,
+    "end": 116.18
+  },
+  {
+    "word": "cópias.",
+    "start": 116.18,
+    "end": 116.94
+  },
+  {
+    "word": "Quando",
+    "start": 117.08,
+    "end": 117.28
+  },
+  {
+    "word": "a",
+    "start": 117.28,
+    "end": 117.54
+  },
+  {
+    "word": "Capcom",
+    "start": 117.54,
+    "end": 117.84
+  },
+  {
+    "word": "colocou",
+    "start": 117.84,
+    "end": 118.22
+  },
+  {
+    "word": "as",
+    "start": 118.22,
+    "end": 118.46
+  },
+  {
+    "word": "cartas",
+    "start": 118.46,
+    "end": 118.7
+  },
+  {
+    "word": "na",
+    "start": 118.7,
+    "end": 118.9
+  },
+  {
+    "word": "mesa,",
+    "start": 118.9,
+    "end": 119.18
+  },
+  {
+    "word": "o",
+    "start": 119.48,
+    "end": 119.6
+  },
+  {
+    "word": "estúdio",
+    "start": 119.6,
+    "end": 119.88
+  },
+  {
+    "word": "recusou",
+    "start": 119.88,
+    "end": 120.36
+  },
+  {
+    "word": "criar",
+    "start": 120.36,
+    "end": 120.6
+  },
+  {
+    "word": "um",
+    "start": 120.6,
+    "end": 120.78
+  },
+  {
+    "word": "jogo",
+    "start": 120.78,
+    "end": 121.04
+  },
+  {
+    "word": "inédito",
+    "start": 121.04,
+    "end": 121.5
+  },
+  {
+    "word": "do",
+    "start": 121.5,
+    "end": 121.62
+  },
+  {
+    "word": "Homem",
+    "start": 121.62,
+    "end": 121.9
+  },
+  {
+    "word": "-Aranha",
+    "start": 121.9,
+    "end": 122.12
+  },
+  {
+    "word": "para",
+    "start": 122.12,
+    "end": 122.3
+  },
+  {
+    "word": "o",
+    "start": 122.3,
+    "end": 122.4
+  },
+  {
+    "word": "Nintendo",
+    "start": 122.4,
+    "end": 122.6
+  },
+  {
+    "word": "64,",
+    "start": 122.6,
+    "end": 123.38
+  },
+  {
+    "word": "e",
+    "start": 123.62,
+    "end": 123.78
+  },
+  {
+    "word": "escolheu",
+    "start": 123.78,
+    "end": 124.14
+  },
+  {
+    "word": "converter",
+    "start": 124.14,
+    "end": 124.68
+  },
+  {
+    "word": "o",
+    "start": 124.68,
+    "end": 124.94
+  },
+  {
+    "word": "Resident",
+    "start": 124.94,
+    "end": 125.26
+  },
+  {
+    "word": "Evil",
+    "start": 125.26,
+    "end": 125.44
+  },
+  {
+    "word": "2.",
+    "start": 125.44,
+    "end": 126.02
+  },
+  {
+    "word": "O",
+    "start": 126.2,
+    "end": 126.42
+  },
+  {
+    "word": "design",
+    "start": 126.42,
+    "end": 126.66
+  },
+  {
+    "word": "já",
+    "start": 126.66,
+    "end": 126.86
+  },
+  {
+    "word": "era",
+    "start": 126.86,
+    "end": 126.98
+  },
+  {
+    "word": "um",
+    "start": 126.98,
+    "end": 127.1
+  },
+  {
+    "word": "sucesso",
+    "start": 127.1,
+    "end": 127.34
+  },
+  {
+    "word": "absoluto.",
+    "start": 127.34,
+    "end": 128.42
+  },
+  {
+    "word": "O",
+    "start": 128.56,
+    "end": 128.7
+  },
+  {
+    "word": "desafio",
+    "start": 128.7,
+    "end": 129.22
+  },
+  {
+    "word": "inteiro",
+    "start": 129.22,
+    "end": 129.56
+  },
+  {
+    "word": "seria",
+    "start": 129.56,
+    "end": 130.04
+  },
+  {
+    "word": "pura",
+    "start": 130.04,
+    "end": 130.26
+  },
+  {
+    "word": "engenharia.",
+    "start": 130.26,
+    "end": 130.86
+  },
+  {
+    "word": "Enquanto",
+    "start": 130.86,
+    "end": 131.46
+  },
+  {
+    "word": "o",
+    "start": 131.46,
+    "end": 131.66
+  },
+  {
+    "word": "original",
+    "start": 131.66,
+    "end": 131.94
+  },
+  {
+    "word": "do",
+    "start": 131.94,
+    "end": 132.1
+  },
+  {
+    "word": "PlayStation",
+    "start": 132.1,
+    "end": 132.52
+  },
+  {
+    "word": "1",
+    "start": 132.52,
+    "end": 133.04
+  },
+  {
+    "word": "levou",
+    "start": 133.04,
+    "end": 133.4
+  },
+  {
+    "word": "21",
+    "start": 133.4,
+    "end": 133.88
+  },
+  {
+    "word": "meses",
+    "start": 133.88,
+    "end": 134.36
+  },
+  {
+    "word": "com",
+    "start": 134.36,
+    "end": 134.58
+  },
+  {
+    "word": "cerca",
+    "start": 134.58,
+    "end": 134.86
+  },
+  {
+    "word": "de",
+    "start": 134.86,
+    "end": 135.12
+  },
+  {
+    "word": "50",
+    "start": 135.12,
+    "end": 135.4
+  },
+  {
+    "word": "pessoas,",
+    "start": 135.4,
+    "end": 136.04
+  },
+  {
+    "word": "eles",
+    "start": 136.28,
+    "end": 136.54
+  },
+  {
+    "word": "receberam",
+    "start": 136.54,
+    "end": 136.96
+  },
+  {
+    "word": "só",
+    "start": 136.96,
+    "end": 137.2
+  },
+  {
+    "word": "12",
+    "start": 137.2,
+    "end": 137.58
+  },
+  {
+    "word": "meses,",
+    "start": 137.58,
+    "end": 138.16
+  },
+  {
+    "word": "1",
+    "start": 138.52,
+    "end": 138.68
+  },
+  {
+    "word": "milhão",
+    "start": 138.68,
+    "end": 138.9
+  },
+  {
+    "word": "de",
+    "start": 138.9,
+    "end": 139.1
+  },
+  {
+    "word": "dólares",
+    "start": 139.1,
+    "end": 139.44
+  },
+  {
+    "word": "e",
+    "start": 139.44,
+    "end": 139.84
+  },
+  {
+    "word": "9",
+    "start": 139.84,
+    "end": 140.14
+  },
+  {
+    "word": "programadores",
+    "start": 140.14,
+    "end": 140.68
+  },
+  {
+    "word": "fixos",
+    "start": 140.68,
+    "end": 141.34
+  },
+  {
+    "word": "com",
+    "start": 141.34,
+    "end": 141.6
+  },
+  {
+    "word": "um",
+    "start": 141.6,
+    "end": 141.84
+  },
+  {
+    "word": "contratado.",
+    "start": 141.84,
+    "end": 142.42
+  },
+  {
+    "word": "E",
+    "start": 142.64,
+    "end": 142.82
+  },
+  {
+    "word": "a",
+    "start": 142.82,
+    "end": 142.96
+  },
+  {
+    "word": "primeira",
+    "start": 142.96,
+    "end": 143.24
+  },
+  {
+    "word": "grande",
+    "start": 143.24,
+    "end": 143.62
+  },
+  {
+    "word": "arma",
+    "start": 143.62,
+    "end": 143.94
+  },
+  {
+    "word": "deles",
+    "start": 143.94,
+    "end": 144.4
+  },
+  {
+    "word": "estava",
+    "start": 144.4,
+    "end": 144.64
+  },
+  {
+    "word": "escondida",
+    "start": 144.64,
+    "end": 145.08
+  },
+  {
+    "word": "num",
+    "start": 145.08,
+    "end": 145.24
+  },
+  {
+    "word": "erro",
+    "start": 145.24,
+    "end": 145.48
+  },
+  {
+    "word": "de",
+    "start": 145.48,
+    "end": 145.74
+  },
+  {
+    "word": "cálculo",
+    "start": 145.74,
+    "end": 146.0
+  },
+  {
+    "word": "da",
+    "start": 146.0,
+    "end": 146.26
+  },
+  {
+    "word": "própria",
+    "start": 146.26,
+    "end": 146.6
+  },
+  {
+    "word": "Capcom.",
+    "start": 146.6,
+    "end": 147.26
+  },
+  {
+    "word": "Quando",
+    "start": 150.38,
+    "end": 150.56
+  },
+  {
+    "word": "a",
+    "start": 150.56,
+    "end": 150.82
+  },
+  {
+    "word": "Angel",
+    "start": 150.82,
+    "end": 150.98
+  },
+  {
+    "word": "Studios",
+    "start": 150.98,
+    "end": 151.46
+  },
+  {
+    "word": "abriu",
+    "start": 151.46,
+    "end": 151.92
+  },
+  {
+    "word": "os",
+    "start": 151.92,
+    "end": 152.12
+  },
+  {
+    "word": "dois",
+    "start": 152.12,
+    "end": 152.26
+  },
+  {
+    "word": "CDs",
+    "start": 152.26,
+    "end": 152.6
+  },
+  {
+    "word": "de",
+    "start": 152.6,
+    "end": 152.9
+  },
+  {
+    "word": "Resident",
+    "start": 152.9,
+    "end": 153.3
+  },
+  {
+    "word": "Evil",
+    "start": 153.3,
+    "end": 153.44
+  },
+  {
+    "word": "2",
+    "start": 153.44,
+    "end": 153.68
+  },
+  {
+    "word": "no",
+    "start": 153.68,
+    "end": 153.84
+  },
+  {
+    "word": "PlayStation,",
+    "start": 153.84,
+    "end": 154.38
+  },
+  {
+    "word": "veio",
+    "start": 154.88,
+    "end": 154.98
+  },
+  {
+    "word": "a",
+    "start": 154.98,
+    "end": 155.16
+  },
+  {
+    "word": "primeira",
+    "start": 155.16,
+    "end": 155.38
+  },
+  {
+    "word": "surpresa.",
+    "start": 155.38,
+    "end": 156.06
+  },
+  {
+    "word": "Embora",
+    "start": 156.06,
+    "end": 156.58
+  },
+  {
+    "word": "a",
+    "start": 156.58,
+    "end": 156.74
+  },
+  {
+    "word": "soma",
+    "start": 156.74,
+    "end": 157.0
+  },
+  {
+    "word": "passasse",
+    "start": 157.0,
+    "end": 157.38
+  },
+  {
+    "word": "de",
+    "start": 157.38,
+    "end": 157.62
+  },
+  {
+    "word": "1",
+    "start": 157.62,
+    "end": 157.84
+  },
+  {
+    "word": ",2",
+    "start": 157.84,
+    "end": 158.38
+  },
+  {
+    "word": "GB",
+    "start": 158.38,
+    "end": 158.9
+  },
+  {
+    "word": "chegando",
+    "start": 158.9,
+    "end": 159.4
+  },
+  {
+    "word": "perto",
+    "start": 159.4,
+    "end": 159.7
+  },
+  {
+    "word": "de",
+    "start": 159.7,
+    "end": 159.94
+  },
+  {
+    "word": "1",
+    "start": 159.94,
+    "end": 160.12
+  },
+  {
+    "word": ",4",
+    "start": 160.12,
+    "end": 160.78
+  },
+  {
+    "word": "GB",
+    "start": 160.78,
+    "end": 161.32
+  },
+  {
+    "word": "nas",
+    "start": 161.32,
+    "end": 161.56
+  },
+  {
+    "word": "edições",
+    "start": 161.56,
+    "end": 162.42
+  },
+  {
+    "word": "DualShock,",
+    "start": 162.42,
+    "end": 163.24
+  },
+  {
+    "word": "os",
+    "start": 163.46,
+    "end": 163.6
+  },
+  {
+    "word": "discos",
+    "start": 163.6,
+    "end": 163.82
+  },
+  {
+    "word": "não",
+    "start": 163.82,
+    "end": 164.06
+  },
+  {
+    "word": "guardavam",
+    "start": 164.06,
+    "end": 164.52
+  },
+  {
+    "word": "apenas",
+    "start": 164.52,
+    "end": 164.96
+  },
+  {
+    "word": "material",
+    "start": 164.96,
+    "end": 165.36
+  },
+  {
+    "word": "único.",
+    "start": 165.36,
+    "end": 165.7
+  },
+  {
+    "word": "Como",
+    "start": 166.08,
+    "end": 166.3
+  },
+  {
+    "word": "o",
+    "start": 166.3,
+    "end": 166.46
+  },
+  {
+    "word": "jogador",
+    "start": 166.46,
+    "end": 166.8
+  },
+  {
+    "word": "podia",
+    "start": 166.8,
+    "end": 167.04
+  },
+  {
+    "word": "começar",
+    "start": 167.04,
+    "end": 167.52
+  },
+  {
+    "word": "direto",
+    "start": 167.52,
+    "end": 168.04
+  },
+  {
+    "word": "pelo",
+    "start": 168.04,
+    "end": 168.26
+  },
+  {
+    "word": "disco",
+    "start": 168.26,
+    "end": 168.54
+  },
+  {
+    "word": "do",
+    "start": 168.54,
+    "end": 168.8
+  },
+  {
+    "word": "Leon",
+    "start": 168.8,
+    "end": 169.02
+  },
+  {
+    "word": "ou",
+    "start": 169.02,
+    "end": 169.32
+  },
+  {
+    "word": "pelo",
+    "start": 169.32,
+    "end": 169.56
+  },
+  {
+    "word": "da",
+    "start": 169.56,
+    "end": 169.78
+  },
+  {
+    "word": "Claire,",
+    "start": 169.78,
+    "end": 170.06
+  },
+  {
+    "word": "sem",
+    "start": 170.42,
+    "end": 170.6
+  },
+  {
+    "word": "trocar",
+    "start": 170.6,
+    "end": 170.94
+  },
+  {
+    "word": "de",
+    "start": 170.94,
+    "end": 171.12
+  },
+  {
+    "word": "CD",
+    "start": 171.12,
+    "end": 171.28
+  },
+  {
+    "word": "durante",
+    "start": 171.28,
+    "end": 171.58
+  },
+  {
+    "word": "a",
+    "start": 171.58,
+    "end": 171.78
+  },
+  {
+    "word": "campanha,",
+    "start": 171.78,
+    "end": 172.32
+  },
+  {
+    "word": "cada",
+    "start": 172.54,
+    "end": 172.72
+  },
+  {
+    "word": "mídia",
+    "start": 172.72,
+    "end": 173.1
+  },
+  {
+    "word": "carregava",
+    "start": 173.1,
+    "end": 173.62
+  },
+  {
+    "word": "cópias",
+    "start": 173.62,
+    "end": 173.98
+  },
+  {
+    "word": "repetidas",
+    "start": 173.98,
+    "end": 174.68
+  },
+  {
+    "word": "da",
+    "start": 174.68,
+    "end": 174.86
+  },
+  {
+    "word": "delegacia,",
+    "start": 174.86,
+    "end": 175.56
+  },
+  {
+    "word": "dos",
+    "start": 175.74,
+    "end": 175.84
+  },
+  {
+    "word": "inimigos,",
+    "start": 175.84,
+    "end": 176.42
+  },
+  {
+    "word": "das",
+    "start": 176.78,
+    "end": 176.96
+  },
+  {
+    "word": "músicas",
+    "start": 176.96,
+    "end": 177.48
+  },
+  {
+    "word": "e",
+    "start": 177.48,
+    "end": 177.68
+  },
+  {
+    "word": "de",
+    "start": 177.68,
+    "end": 177.9
+  },
+  {
+    "word": "várias",
+    "start": 177.9,
+    "end": 178.14
+  },
+  {
+    "word": "cutscenes.",
+    "start": 178.14,
+    "end": 178.68
+  },
+  {
+    "word": "Na",
+    "start": 179.12,
+    "end": 179.28
+  },
+  {
+    "word": "verdade,",
+    "start": 179.28,
+    "end": 179.84
+  },
+  {
+    "word": "a",
+    "start": 179.98,
+    "end": 180.12
+  },
+  {
+    "word": "Capcom",
+    "start": 180.12,
+    "end": 180.42
+  },
+  {
+    "word": "planejava",
+    "start": 180.42,
+    "end": 180.98
+  },
+  {
+    "word": "lançar",
+    "start": 180.98,
+    "end": 181.4
+  },
+  {
+    "word": "o",
+    "start": 181.4,
+    "end": 181.54
+  },
+  {
+    "word": "jogo",
+    "start": 181.54,
+    "end": 181.7
+  },
+  {
+    "word": "em",
+    "start": 181.7,
+    "end": 181.86
+  },
+  {
+    "word": "um",
+    "start": 181.86,
+    "end": 182.0
+  },
+  {
+    "word": "único",
+    "start": 182.0,
+    "end": 182.14
+  },
+  {
+    "word": "CD,",
+    "start": 182.14,
+    "end": 182.5
+  },
+  {
+    "word": "mas",
+    "start": 182.5,
+    "end": 182.9
+  },
+  {
+    "word": "estourou",
+    "start": 182.9,
+    "end": 183.38
+  },
+  {
+    "word": "o",
+    "start": 183.38,
+    "end": 183.48
+  },
+  {
+    "word": "limite",
+    "start": 183.48,
+    "end": 183.66
+  },
+  {
+    "word": "de",
+    "start": 183.66,
+    "end": 183.96
+  },
+  {
+    "word": "espaço",
+    "start": 183.96,
+    "end": 184.24
+  },
+  {
+    "word": "no",
+    "start": 184.24,
+    "end": 184.4
+  },
+  {
+    "word": "meio",
+    "start": 184.4,
+    "end": 184.54
+  },
+  {
+    "word": "da",
+    "start": 184.54,
+    "end": 184.76
+  },
+  {
+    "word": "produção",
+    "start": 184.76,
+    "end": 185.22
+  },
+  {
+    "word": "e",
+    "start": 185.22,
+    "end": 185.74
+  },
+  {
+    "word": "dividiu",
+    "start": 185.74,
+    "end": 186.02
+  },
+  {
+    "word": "tudo",
+    "start": 186.02,
+    "end": 186.18
+  },
+  {
+    "word": "em",
+    "start": 186.18,
+    "end": 186.38
+  },
+  {
+    "word": "dois.",
+    "start": 186.38,
+    "end": 186.72
+  },
+  {
+    "word": "Ao",
+    "start": 187.12,
+    "end": 187.2
+  },
+  {
+    "word": "juntar",
+    "start": 187.2,
+    "end": 187.66
+  },
+  {
+    "word": "Leon",
+    "start": 187.66,
+    "end": 187.92
+  },
+  {
+    "word": "e",
+    "start": 187.92,
+    "end": 188.16
+  },
+  {
+    "word": "Claire",
+    "start": 188.16,
+    "end": 188.32
+  },
+  {
+    "word": "no",
+    "start": 188.32,
+    "end": 188.48
+  },
+  {
+    "word": "mesmo",
+    "start": 188.48,
+    "end": 188.74
+  },
+  {
+    "word": "cartucho,",
+    "start": 188.74,
+    "end": 189.48
+  },
+  {
+    "word": "a",
+    "start": 189.62,
+    "end": 189.7
+  },
+  {
+    "word": "equipe",
+    "start": 189.7,
+    "end": 189.9
+  },
+  {
+    "word": "cortou",
+    "start": 189.9,
+    "end": 190.42
+  },
+  {
+    "word": "toda",
+    "start": 190.42,
+    "end": 190.6
+  },
+  {
+    "word": "essa",
+    "start": 190.6,
+    "end": 190.84
+  },
+  {
+    "word": "duplicação",
+    "start": 190.84,
+    "end": 191.4
+  },
+  {
+    "word": "de",
+    "start": 191.4,
+    "end": 191.62
+  },
+  {
+    "word": "uma",
+    "start": 191.62,
+    "end": 191.74
+  },
+  {
+    "word": "vez",
+    "start": 191.74,
+    "end": 191.92
+  },
+  {
+    "word": "só.",
+    "start": 191.92,
+    "end": 192.14
+  },
+  {
+    "word": "Mas",
+    "start": 192.7,
+    "end": 192.9
+  },
+  {
+    "word": "o",
+    "start": 192.9,
+    "end": 193.04
+  },
+  {
+    "word": "alívio",
+    "start": 193.04,
+    "end": 193.28
+  },
+  {
+    "word": "durou",
+    "start": 193.28,
+    "end": 193.58
+  },
+  {
+    "word": "pouco.",
+    "start": 193.58,
+    "end": 193.74
+  },
+  {
+    "word": "O",
+    "start": 194.14,
+    "end": 194.26
+  },
+  {
+    "word": "código",
+    "start": 194.26,
+    "end": 194.58
+  },
+  {
+    "word": "herdado",
+    "start": 194.58,
+    "end": 194.94
+  },
+  {
+    "word": "do",
+    "start": 194.94,
+    "end": 195.08
+  },
+  {
+    "word": "PlayStation",
+    "start": 195.08,
+    "end": 195.62
+  },
+  {
+    "word": "tinha",
+    "start": 195.62,
+    "end": 195.94
+  },
+  {
+    "word": "cerca",
+    "start": 195.94,
+    "end": 196.36
+  },
+  {
+    "word": "de",
+    "start": 196.36,
+    "end": 196.66
+  },
+  {
+    "word": "200",
+    "start": 196.66,
+    "end": 196.98
+  },
+  {
+    "word": "mil",
+    "start": 196.98,
+    "end": 197.34
+  },
+  {
+    "word": "linhas",
+    "start": 197.34,
+    "end": 197.7
+  },
+  {
+    "word": "em",
+    "start": 197.7,
+    "end": 197.86
+  },
+  {
+    "word": "linguagem",
+    "start": 197.86,
+    "end": 198.26
+  },
+  {
+    "word": "C",
+    "start": 198.26,
+    "end": 198.54
+  },
+  {
+    "word": "tão",
+    "start": 198.54,
+    "end": 198.82
+  },
+  {
+    "word": "próximas",
+    "start": 198.82,
+    "end": 199.2
+  },
+  {
+    "word": "do",
+    "start": 199.2,
+    "end": 199.42
+  },
+  {
+    "word": "Assembly",
+    "start": 199.42,
+    "end": 199.84
+  },
+  {
+    "word": "que",
+    "start": 199.84,
+    "end": 200.14
+  },
+  {
+    "word": "pareciam",
+    "start": 200.14,
+    "end": 200.58
+  },
+  {
+    "word": "quebra",
+    "start": 200.58,
+    "end": 200.9
+  },
+  {
+    "word": "-cabeça.",
+    "start": 200.9,
+    "end": 201.62
+  },
+  {
+    "word": "E",
+    "start": 201.78,
+    "end": 201.86
+  },
+  {
+    "word": "o",
+    "start": 201.86,
+    "end": 201.98
+  },
+  {
+    "word": "pior,",
+    "start": 201.98,
+    "end": 202.18
+  },
+  {
+    "word": "cheias",
+    "start": 202.62,
+    "end": 202.94
+  },
+  {
+    "word": "de",
+    "start": 202.94,
+    "end": 203.22
+  },
+  {
+    "word": "comentários",
+    "start": 203.22,
+    "end": 203.56
+  },
+  {
+    "word": "japonês.",
+    "start": 203.56,
+    "end": 204.46
+  },
+  {
+    "word": "Depois",
+    "start": 204.6,
+    "end": 204.86
+  },
+  {
+    "word": "de",
+    "start": 204.86,
+    "end": 205.08
+  },
+  {
+    "word": "atrasar",
+    "start": 205.08,
+    "end": 205.5
+  },
+  {
+    "word": "logo",
+    "start": 205.5,
+    "end": 205.74
+  },
+  {
+    "word": "no",
+    "start": 205.74,
+    "end": 205.86
+  },
+  {
+    "word": "primeiro",
+    "start": 205.86,
+    "end": 206.16
+  },
+  {
+    "word": "mês,",
+    "start": 206.16,
+    "end": 206.5
+  },
+  {
+    "word": "o",
+    "start": 206.88,
+    "end": 207.02
+  },
+  {
+    "word": "time",
+    "start": 207.02,
+    "end": 207.12
+  },
+  {
+    "word": "abandonou",
+    "start": 207.12,
+    "end": 207.6
+  },
+  {
+    "word": "salas",
+    "start": 207.6,
+    "end": 207.9
+  },
+  {
+    "word": "fechadas,",
+    "start": 207.9,
+    "end": 208.62
+  },
+  {
+    "word": "colocou",
+    "start": 208.88,
+    "end": 209.14
+  },
+  {
+    "word": "todas",
+    "start": 209.14,
+    "end": 209.4
+  },
+  {
+    "word": "as",
+    "start": 209.4,
+    "end": 209.64
+  },
+  {
+    "word": "mesas",
+    "start": 209.64,
+    "end": 209.84
+  },
+  {
+    "word": "em",
+    "start": 209.84,
+    "end": 210.16
+  },
+  {
+    "word": "semicírculos",
+    "start": 210.16,
+    "end": 210.82
+  },
+  {
+    "word": "no",
+    "start": 210.82,
+    "end": 211.02
+  },
+  {
+    "word": "mesmo",
+    "start": 211.02,
+    "end": 211.24
+  },
+  {
+    "word": "salão",
+    "start": 211.24,
+    "end": 211.66
+  },
+  {
+    "word": "e",
+    "start": 211.66,
+    "end": 212.02
+  },
+  {
+    "word": "padronizou",
+    "start": 212.02,
+    "end": 212.64
+  },
+  {
+    "word": "todo",
+    "start": 212.64,
+    "end": 212.9
+  },
+  {
+    "word": "mundo",
+    "start": 212.9,
+    "end": 213.12
+  },
+  {
+    "word": "no",
+    "start": 213.12,
+    "end": 213.3
+  },
+  {
+    "word": "mesmo",
+    "start": 213.3,
+    "end": 213.46
+  },
+  {
+    "word": "editor",
+    "start": 213.46,
+    "end": 213.76
+  },
+  {
+    "word": "de",
+    "start": 213.76,
+    "end": 214.02
+  },
+  {
+    "word": "código.",
+    "start": 214.02,
+    "end": 214.36
+  },
+  {
+    "word": "Liderados",
+    "start": 214.78,
+    "end": 215.28
+  },
+  {
+    "word": "por",
+    "start": 215.28,
+    "end": 215.52
+  },
+  {
+    "word": "Jamie",
+    "start": 215.52,
+    "end": 215.86
+  },
+  {
+    "word": "Briant,",
+    "start": 215.86,
+    "end": 216.38
+  },
+  {
+    "word": "os",
+    "start": 216.72,
+    "end": 216.9
+  },
+  {
+    "word": "programadores",
+    "start": 216.9,
+    "end": 217.34
+  },
+  {
+    "word": "jogaram",
+    "start": 217.34,
+    "end": 217.74
+  },
+  {
+    "word": "fora",
+    "start": 217.74,
+    "end": 218.04
+  },
+  {
+    "word": "as",
+    "start": 218.04,
+    "end": 218.18
+  },
+  {
+    "word": "camadas",
+    "start": 218.18,
+    "end": 218.52
+  },
+  {
+    "word": "pesadas",
+    "start": 218.52,
+    "end": 219.08
+  },
+  {
+    "word": "convencionais",
+    "start": 219.08,
+    "end": 219.9
+  },
+  {
+    "word": "e",
+    "start": 219.9,
+    "end": 220.36
+  },
+  {
+    "word": "escreveram",
+    "start": 220.36,
+    "end": 220.76
+  },
+  {
+    "word": "um",
+    "start": 220.76,
+    "end": 220.9
+  },
+  {
+    "word": "sistema",
+    "start": 220.9,
+    "end": 221.16
+  },
+  {
+    "word": "operacional",
+    "start": 221.16,
+    "end": 221.68
+  },
+  {
+    "word": "próprio",
+    "start": 221.68,
+    "end": 222.04
+  },
+  {
+    "word": "para",
+    "start": 222.04,
+    "end": 222.28
+  },
+  {
+    "word": "o",
+    "start": 222.28,
+    "end": 222.38
+  },
+  {
+    "word": "Nintendo",
+    "start": 222.38,
+    "end": 222.58
+  },
+  {
+    "word": "64.",
+    "start": 222.58,
+    "end": 223.2
+  },
+  {
+    "word": "Eles",
+    "start": 223.56,
+    "end": 223.9
+  },
+  {
+    "word": "liberaram",
+    "start": 223.9,
+    "end": 224.48
+  },
+  {
+    "word": "as",
+    "start": 224.48,
+    "end": 224.74
+  },
+  {
+    "word": "unidades",
+    "start": 224.74,
+    "end": 225.1
+  },
+  {
+    "word": "vetoriais",
+    "start": 225.1,
+    "end": 225.84
+  },
+  {
+    "word": "do",
+    "start": 225.84,
+    "end": 225.98
+  },
+  {
+    "word": "console,",
+    "start": 225.98,
+    "end": 226.48
+  },
+  {
+    "word": "emularam",
+    "start": 226.92,
+    "end": 227.38
+  },
+  {
+    "word": "funções",
+    "start": 227.38,
+    "end": 227.82
+  },
+  {
+    "word": "do",
+    "start": 227.82,
+    "end": 228.02
+  },
+  {
+    "word": "PlayStation",
+    "start": 228.02,
+    "end": 228.46
+  },
+  {
+    "word": "para",
+    "start": 228.46,
+    "end": 228.76
+  },
+  {
+    "word": "reaproveitar",
+    "start": 228.76,
+    "end": 229.4
+  },
+  {
+    "word": "a",
+    "start": 229.4,
+    "end": 229.54
+  },
+  {
+    "word": "lógica",
+    "start": 229.54,
+    "end": 229.8
+  },
+  {
+    "word": "original",
+    "start": 229.8,
+    "end": 230.28
+  },
+  {
+    "word": "e",
+    "start": 230.28,
+    "end": 230.76
+  },
+  {
+    "word": "automatizaram",
+    "start": 230.76,
+    "end": 231.48
+  },
+  {
+    "word": "a",
+    "start": 231.48,
+    "end": 231.58
+  },
+  {
+    "word": "conversão",
+    "start": 231.58,
+    "end": 232.0
+  },
+  {
+    "word": "dos",
+    "start": 232.0,
+    "end": 232.24
+  },
+  {
+    "word": "gráficos",
+    "start": 232.24,
+    "end": 232.66
+  },
+  {
+    "word": "2D.",
+    "start": 232.66,
+    "end": 233.32
+  },
+  {
+    "word": "Só",
+    "start": 233.44,
+    "end": 233.7
+  },
+  {
+    "word": "que",
+    "start": 233.7,
+    "end": 234.04
+  },
+  {
+    "word": "o",
+    "start": 234.04,
+    "end": 234.3
+  },
+  {
+    "word": "pior",
+    "start": 234.3,
+    "end": 234.46
+  },
+  {
+    "word": "muro",
+    "start": 234.46,
+    "end": 234.8
+  },
+  {
+    "word": "ainda",
+    "start": 234.8,
+    "end": 235.04
+  },
+  {
+    "word": "estava",
+    "start": 235.04,
+    "end": 235.44
+  },
+  {
+    "word": "intacto.",
+    "start": 235.44,
+    "end": 236.1
+  },
+  {
+    "word": "Como",
+    "start": 236.16,
+    "end": 236.32
+  },
+  {
+    "word": "colocar",
+    "start": 236.32,
+    "end": 236.82
+  },
+  {
+    "word": "15",
+    "start": 236.82,
+    "end": 237.14
+  },
+  {
+    "word": "minutos",
+    "start": 237.14,
+    "end": 237.58
+  },
+  {
+    "word": "de",
+    "start": 237.58,
+    "end": 237.9
+  },
+  {
+    "word": "filmes",
+    "start": 237.9,
+    "end": 238.46
+  },
+  {
+    "word": "em",
+    "start": 238.46,
+    "end": 238.66
+  },
+  {
+    "word": "um",
+    "start": 238.66,
+    "end": 238.88
+  },
+  {
+    "word": "console",
+    "start": 238.88,
+    "end": 239.1
+  },
+  {
+    "word": "que",
+    "start": 239.1,
+    "end": 239.32
+  },
+  {
+    "word": "nem",
+    "start": 239.32,
+    "end": 239.52
+  },
+  {
+    "word": "sabia",
+    "start": 239.52,
+    "end": 239.78
+  },
+  {
+    "word": "rodar",
+    "start": 239.78,
+    "end": 240.12
+  },
+  {
+    "word": "vídeos?",
+    "start": 240.12,
+    "end": 240.5
+  },
+  {
+    "word": "Nos",
+    "start": 242.92,
+    "end": 243.52
+  },
+  {
+    "word": "bastidores",
+    "start": 243.52,
+    "end": 244.12
+  },
+  {
+    "word": "chegou",
+    "start": 244.12,
+    "end": 244.42
+  },
+  {
+    "word": "a",
+    "start": 244.42,
+    "end": 244.54
+  },
+  {
+    "word": "surgir",
+    "start": 244.54,
+    "end": 244.86
+  },
+  {
+    "word": "um",
+    "start": 244.86,
+    "end": 244.96
+  },
+  {
+    "word": "plano",
+    "start": 244.96,
+    "end": 245.16
+  },
+  {
+    "word": "de",
+    "start": 245.16,
+    "end": 245.36
+  },
+  {
+    "word": "emergência,",
+    "start": 245.36,
+    "end": 245.98
+  },
+  {
+    "word": "trocar",
+    "start": 246.2,
+    "end": 246.46
+  },
+  {
+    "word": "todos",
+    "start": 246.46,
+    "end": 246.78
+  },
+  {
+    "word": "os",
+    "start": 246.78,
+    "end": 247.06
+  },
+  {
+    "word": "filmes",
+    "start": 247.06,
+    "end": 247.34
+  },
+  {
+    "word": "por",
+    "start": 247.34,
+    "end": 247.62
+  },
+  {
+    "word": "telas",
+    "start": 247.62,
+    "end": 247.98
+  },
+  {
+    "word": "paradas",
+    "start": 247.98,
+    "end": 248.56
+  },
+  {
+    "word": "com",
+    "start": 248.56,
+    "end": 248.84
+  },
+  {
+    "word": "texto",
+    "start": 248.84,
+    "end": 249.18
+  },
+  {
+    "word": "e",
+    "start": 249.18,
+    "end": 249.44
+  },
+  {
+    "word": "áudio.",
+    "start": 249.44,
+    "end": 249.74
+  },
+  {
+    "word": "A",
+    "start": 250.02,
+    "end": 250.12
+  },
+  {
+    "word": "equipe",
+    "start": 250.12,
+    "end": 250.44
+  },
+  {
+    "word": "inteira",
+    "start": 250.44,
+    "end": 250.76
+  },
+  {
+    "word": "bateu",
+    "start": 250.76,
+    "end": 251.16
+  },
+  {
+    "word": "o",
+    "start": 251.16,
+    "end": 251.24
+  },
+  {
+    "word": "pé",
+    "start": 251.24,
+    "end": 251.4
+  },
+  {
+    "word": "e",
+    "start": 251.4,
+    "end": 251.66
+  },
+  {
+    "word": "recusou",
+    "start": 251.66,
+    "end": 252.0
+  },
+  {
+    "word": "o",
+    "start": 252.0,
+    "end": 252.2
+  },
+  {
+    "word": "atalho.",
+    "start": 252.2,
+    "end": 252.6
+  },
+  {
+    "word": "E",
+    "start": 252.78,
+    "end": 252.96
+  },
+  {
+    "word": "como",
+    "start": 252.96,
+    "end": 253.2
+  },
+  {
+    "word": "definido",
+    "start": 253.2,
+    "end": 253.7
+  },
+  {
+    "word": "por",
+    "start": 253.7,
+    "end": 253.96
+  },
+  {
+    "word": "Chris",
+    "start": 253.96,
+    "end": 254.32
+  },
+  {
+    "word": "Fodor,",
+    "start": 254.32,
+    "end": 254.68
+  },
+  {
+    "word": "foi",
+    "start": 255.0,
+    "end": 255.1
+  },
+  {
+    "word": "um",
+    "start": 255.1,
+    "end": 255.24
+  },
+  {
+    "word": "caso",
+    "start": 255.24,
+    "end": 255.6
+  },
+  {
+    "word": "clássico",
+    "start": 255.6,
+    "end": 256.1
+  },
+  {
+    "word": "de",
+    "start": 256.1,
+    "end": 256.28
+  },
+  {
+    "word": "setolo",
+    "start": 256.28,
+    "end": 256.68
+  },
+  {
+    "word": "bastante",
+    "start": 256.68,
+    "end": 257.3
+  },
+  {
+    "word": "para",
+    "start": 257.3,
+    "end": 257.56
+  },
+  {
+    "word": "ignorar",
+    "start": 257.56,
+    "end": 257.88
+  },
+  {
+    "word": "o",
+    "start": 257.88,
+    "end": 257.98
+  },
+  {
+    "word": "impossível",
+    "start": 257.98,
+    "end": 258.52
+  },
+  {
+    "word": "e",
+    "start": 258.52,
+    "end": 258.9
+  },
+  {
+    "word": "acabar",
+    "start": 258.9,
+    "end": 259.18
+  },
+  {
+    "word": "fazendo",
+    "start": 259.18,
+    "end": 259.54
+  },
+  {
+    "word": "acontecer",
+    "start": 259.54,
+    "end": 260.06
+  },
+  {
+    "word": "mesmo",
+    "start": 260.06,
+    "end": 260.36
+  },
+  {
+    "word": "assim.",
+    "start": 260.36,
+    "end": 260.66
+  },
+  {
+    "word": "O",
+    "start": 261.3,
+    "end": 261.38
+  },
+  {
+    "word": "tamanho",
+    "start": 261.38,
+    "end": 261.74
+  },
+  {
+    "word": "do",
+    "start": 261.74,
+    "end": 262.0
+  },
+  {
+    "word": "problema",
+    "start": 262.0,
+    "end": 262.32
+  },
+  {
+    "word": "assustava.",
+    "start": 262.32,
+    "end": 262.98
+  },
+  {
+    "word": "Diferente",
+    "start": 263.32,
+    "end": 263.62
+  },
+  {
+    "word": "do",
+    "start": 263.62,
+    "end": 263.74
+  },
+  {
+    "word": "PlayStation,",
+    "start": 263.74,
+    "end": 264.38
+  },
+  {
+    "word": "o",
+    "start": 264.66,
+    "end": 264.7
+  },
+  {
+    "word": "Nintendo",
+    "start": 264.68,
+    "end": 265.0
+  },
+  {
+    "word": "64",
+    "start": 265.0,
+    "end": 265.62
+  },
+  {
+    "word": "não",
+    "start": 265.62,
+    "end": 265.84
+  },
+  {
+    "word": "tinha",
+    "start": 265.84,
+    "end": 265.98
+  },
+  {
+    "word": "nenhum",
+    "start": 265.98,
+    "end": 266.2
+  },
+  {
+    "word": "chip",
+    "start": 266.2,
+    "end": 266.58
+  },
+  {
+    "word": "dedicado",
+    "start": 266.58,
+    "end": 267.22
+  },
+  {
+    "word": "para",
+    "start": 267.22,
+    "end": 267.58
+  },
+  {
+    "word": "decodificar",
+    "start": 267.58,
+    "end": 268.18
+  },
+  {
+    "word": "vídeo.",
+    "start": 268.18,
+    "end": 268.56
+  },
+  {
+    "word": "Os",
+    "start": 268.56,
+    "end": 269.08
+  },
+  {
+    "word": "15",
+    "start": 269.08,
+    "end": 269.38
+  },
+  {
+    "word": "minutos",
+    "start": 269.38,
+    "end": 269.8
+  },
+  {
+    "word": "de",
+    "start": 269.8,
+    "end": 269.98
+  },
+  {
+    "word": "cutscenes",
+    "start": 269.98,
+    "end": 270.64
+  },
+  {
+    "word": "somavam",
+    "start": 270.64,
+    "end": 271.18
+  },
+  {
+    "word": "mais",
+    "start": 271.18,
+    "end": 271.44
+  },
+  {
+    "word": "de",
+    "start": 271.44,
+    "end": 271.62
+  },
+  {
+    "word": "27",
+    "start": 271.62,
+    "end": 272.06
+  },
+  {
+    "word": "mil",
+    "start": 272.06,
+    "end": 272.28
+  },
+  {
+    "word": "quadros,",
+    "start": 272.28,
+    "end": 272.88
+  },
+  {
+    "word": "a",
+    "start": 273.0,
+    "end": 273.18
+  },
+  {
+    "word": "30",
+    "start": 273.18,
+    "end": 273.5
+  },
+  {
+    "word": "quadros",
+    "start": 273.5,
+    "end": 273.86
+  },
+  {
+    "word": "por",
+    "start": 273.86,
+    "end": 273.98
+  },
+  {
+    "word": "segundo,",
+    "start": 273.98,
+    "end": 274.42
+  },
+  {
+    "word": "em",
+    "start": 274.8,
+    "end": 274.96
+  },
+  {
+    "word": "320",
+    "start": 274.96,
+    "end": 275.72
+  },
+  {
+    "word": "por",
+    "start": 275.72,
+    "end": 276.0
+  },
+  {
+    "word": "160",
+    "start": 276.0,
+    "end": 276.62
+  },
+  {
+    "word": "pixels",
+    "start": 276.62,
+    "end": 277.16
+  },
+  {
+    "word": "e",
+    "start": 277.16,
+    "end": 277.48
+  },
+  {
+    "word": "cor",
+    "start": 277.48,
+    "end": 277.64
+  },
+  {
+    "word": "de",
+    "start": 277.64,
+    "end": 277.8
+  },
+  {
+    "word": "24",
+    "start": 277.8,
+    "end": 278.24
+  },
+  {
+    "word": "bits.",
+    "start": 278.24,
+    "end": 278.76
+  },
+  {
+    "word": "Sem",
+    "start": 279.1,
+    "end": 279.34
+  },
+  {
+    "word": "compressão,",
+    "start": 279.34,
+    "end": 280.06
+  },
+  {
+    "word": "era",
+    "start": 280.2,
+    "end": 280.3
+  },
+  {
+    "word": "cerca",
+    "start": 280.3,
+    "end": 280.54
+  },
+  {
+    "word": "de",
+    "start": 280.54,
+    "end": 280.92
+  },
+  {
+    "word": "4",
+    "start": 280.92,
+    "end": 281.06
+  },
+  {
+    "word": ",15",
+    "start": 281.06,
+    "end": 281.78
+  },
+  {
+    "word": "GB",
+    "start": 281.78,
+    "end": 282.18
+  },
+  {
+    "word": "de",
+    "start": 282.18,
+    "end": 282.52
+  },
+  {
+    "word": "vídeo",
+    "start": 282.52,
+    "end": 282.84
+  },
+  {
+    "word": "bruto",
+    "start": 282.84,
+    "end": 283.22
+  },
+  {
+    "word": "para",
+    "start": 283.22,
+    "end": 283.42
+  },
+  {
+    "word": "caber",
+    "start": 283.42,
+    "end": 283.72
+  },
+  {
+    "word": "numa",
+    "start": 283.72,
+    "end": 283.9
+  },
+  {
+    "word": "fração",
+    "start": 283.9,
+    "end": 284.34
+  },
+  {
+    "word": "de",
+    "start": 284.34,
+    "end": 284.56
+  },
+  {
+    "word": "64",
+    "start": 284.56,
+    "end": 285.08
+  },
+  {
+    "word": "MB.",
+    "start": 285.08,
+    "end": 285.6
+  },
+  {
+    "word": "Em",
+    "start": 286.18,
+    "end": 286.4
+  },
+  {
+    "word": "dezembro",
+    "start": 286.4,
+    "end": 286.92
+  },
+  {
+    "word": "de",
+    "start": 286.92,
+    "end": 287.08
+  },
+  {
+    "word": "1998,",
+    "start": 287.08,
+    "end": 288.18
+  },
+  {
+    "word": "o",
+    "start": 288.58,
+    "end": 288.68
+  },
+  {
+    "word": "engenheiro",
+    "start": 288.68,
+    "end": 289.1
+  },
+  {
+    "word": "Todd",
+    "start": 289.1,
+    "end": 289.44
+  },
+  {
+    "word": "Meynink",
+    "start": 289.44,
+    "end": 290.06
+  },
+  {
+    "word": "assumiu",
+    "start": 290.06,
+    "end": 290.54
+  },
+  {
+    "word": "a",
+    "start": 290.54,
+    "end": 290.66
+  },
+  {
+    "word": "missão",
+    "start": 290.66,
+    "end": 291.04
+  },
+  {
+    "word": "e",
+    "start": 291.04,
+    "end": 291.22
+  },
+  {
+    "word": "criou",
+    "start": 291.22,
+    "end": 291.4
+  },
+  {
+    "word": "um",
+    "start": 291.4,
+    "end": 291.5
+  },
+  {
+    "word": "sistema",
+    "start": 291.5,
+    "end": 291.88
+  },
+  {
+    "word": "proprietário",
+    "start": 291.88,
+    "end": 292.58
+  },
+  {
+    "word": "de",
+    "start": 292.58,
+    "end": 292.8
+  },
+  {
+    "word": "vídeo",
+    "start": 292.8,
+    "end": 293.06
+  },
+  {
+    "word": "em",
+    "start": 293.06,
+    "end": 293.32
+  },
+  {
+    "word": "seis",
+    "start": 293.32,
+    "end": 293.56
+  },
+  {
+    "word": "camadas.",
+    "start": 293.56,
+    "end": 294.1
+  },
+  {
+    "word": "Primeiro,",
+    "start": 294.1,
+    "end": 294.94
+  },
+  {
+    "word": "separou",
+    "start": 295.12,
+    "end": 295.4
+  },
+  {
+    "word": "o",
+    "start": 295.4,
+    "end": 295.56
+  },
+  {
+    "word": "brilho",
+    "start": 295.56,
+    "end": 295.82
+  },
+  {
+    "word": "e",
+    "start": 295.82,
+    "end": 295.96
+  },
+  {
+    "word": "cor",
+    "start": 295.96,
+    "end": 296.08
+  },
+  {
+    "word": "no",
+    "start": 296.08,
+    "end": 296.3
+  },
+  {
+    "word": "formato",
+    "start": 296.3,
+    "end": 296.84
+  },
+  {
+    "word": "YCBCR",
+    "start": 296.84,
+    "end": 298.2
+  },
+  {
+    "word": "para",
+    "start": 298.2,
+    "end": 298.38
+  },
+  {
+    "word": "cortar",
+    "start": 298.38,
+    "end": 298.72
+  },
+  {
+    "word": "informações",
+    "start": 298.72,
+    "end": 299.36
+  },
+  {
+    "word": "de",
+    "start": 299.36,
+    "end": 299.64
+  },
+  {
+    "word": "cor",
+    "start": 299.64,
+    "end": 299.84
+  },
+  {
+    "word": "que",
+    "start": 299.84,
+    "end": 300.02
+  },
+  {
+    "word": "o",
+    "start": 300.02,
+    "end": 300.08
+  },
+  {
+    "word": "olho",
+    "start": 300.08,
+    "end": 300.22
+  },
+  {
+    "word": "humano",
+    "start": 300.22,
+    "end": 300.5
+  },
+  {
+    "word": "quase",
+    "start": 300.5,
+    "end": 300.8
+  },
+  {
+    "word": "não",
+    "start": 300.8,
+    "end": 301.02
+  },
+  {
+    "word": "percebe",
+    "start": 301.02,
+    "end": 301.6
+  },
+  {
+    "word": "e",
+    "start": 301.6,
+    "end": 301.84
+  },
+  {
+    "word": "ainda",
+    "start": 301.84,
+    "end": 302.08
+  },
+  {
+    "word": "reduziu",
+    "start": 302.08,
+    "end": 302.42
+  },
+  {
+    "word": "o",
+    "start": 302.42,
+    "end": 302.56
+  },
+  {
+    "word": "brilho",
+    "start": 302.56,
+    "end": 302.72
+  },
+  {
+    "word": "pela",
+    "start": 302.72,
+    "end": 302.94
+  },
+  {
+    "word": "metade.",
+    "start": 302.94,
+    "end": 303.84
+  },
+  {
+    "word": "Depois,",
+    "start": 304.0,
+    "end": 304.4
+  },
+  {
+    "word": "aplicou",
+    "start": 304.62,
+    "end": 304.86
+  },
+  {
+    "word": "taxa",
+    "start": 304.86,
+    "end": 305.28
+  },
+  {
+    "word": "de",
+    "start": 305.28,
+    "end": 305.4
+  },
+  {
+    "word": "bits",
+    "start": 305.4,
+    "end": 305.64
+  },
+  {
+    "word": "variável,",
+    "start": 305.64,
+    "end": 306.24
+  },
+  {
+    "word": "jogando",
+    "start": 306.6,
+    "end": 306.86
+  },
+  {
+    "word": "mais",
+    "start": 306.86,
+    "end": 307.14
+  },
+  {
+    "word": "dados",
+    "start": 307.14,
+    "end": 307.48
+  },
+  {
+    "word": "nas",
+    "start": 307.48,
+    "end": 307.68
+  },
+  {
+    "word": "explosões",
+    "start": 307.68,
+    "end": 308.46
+  },
+  {
+    "word": "e",
+    "start": 308.46,
+    "end": 308.72
+  },
+  {
+    "word": "economizando",
+    "start": 308.72,
+    "end": 309.14
+  },
+  {
+    "word": "nas",
+    "start": 309.14,
+    "end": 309.36
+  },
+  {
+    "word": "cenas",
+    "start": 309.36,
+    "end": 309.56
+  },
+  {
+    "word": "paradas.",
+    "start": 309.56,
+    "end": 310.18
+  },
+  {
+    "word": "Na",
+    "start": 310.52,
+    "end": 310.74
+  },
+  {
+    "word": "sequência,",
+    "start": 310.74,
+    "end": 311.28
+  },
+  {
+    "word": "cortou",
+    "start": 311.48,
+    "end": 311.64
+  },
+  {
+    "word": "a",
+    "start": 311.64,
+    "end": 311.68
+  },
+  {
+    "word": "animação",
+    "start": 311.68,
+    "end": 312.1
+  },
+  {
+    "word": "de",
+    "start": 312.1,
+    "end": 312.34
+  },
+  {
+    "word": "30",
+    "start": 312.34,
+    "end": 312.76
+  },
+  {
+    "word": "para",
+    "start": 312.76,
+    "end": 312.98
+  },
+  {
+    "word": "15",
+    "start": 312.98,
+    "end": 313.34
+  },
+  {
+    "word": "quadros",
+    "start": 313.34,
+    "end": 313.7
+  },
+  {
+    "word": "por",
+    "start": 313.7,
+    "end": 313.88
+  },
+  {
+    "word": "segundo",
+    "start": 313.88,
+    "end": 314.28
+  },
+  {
+    "word": "com",
+    "start": 314.28,
+    "end": 314.54
+  },
+  {
+    "word": "a",
+    "start": 314.54,
+    "end": 314.66
+  },
+  {
+    "word": "interpolação",
+    "start": 314.66,
+    "end": 315.1
+  },
+  {
+    "word": "de",
+    "start": 315.1,
+    "end": 315.26
+  },
+  {
+    "word": "movimento.",
+    "start": 315.26,
+    "end": 315.66
+  },
+  {
+    "word": "Segurou",
+    "start": 316.06,
+    "end": 316.4
+  },
+  {
+    "word": "quadros",
+    "start": 316.4,
+    "end": 316.88
+  },
+  {
+    "word": "idênticos",
+    "start": 316.88,
+    "end": 317.54
+  },
+  {
+    "word": "sem",
+    "start": 317.54,
+    "end": 317.86
+  },
+  {
+    "word": "gastar",
+    "start": 317.86,
+    "end": 318.24
+  },
+  {
+    "word": "memória",
+    "start": 318.24,
+    "end": 318.52
+  },
+  {
+    "word": "repetida",
+    "start": 318.52,
+    "end": 319.16
+  },
+  {
+    "word": "e",
+    "start": 319.16,
+    "end": 319.64
+  },
+  {
+    "word": "deixou",
+    "start": 319.64,
+    "end": 319.98
+  },
+  {
+    "word": "o",
+    "start": 319.98,
+    "end": 320.16
+  },
+  {
+    "word": "coprocessador",
+    "start": 320.16,
+    "end": 320.92
+  },
+  {
+    "word": "gráfico",
+    "start": 320.92,
+    "end": 321.34
+  },
+  {
+    "word": "do",
+    "start": 321.34,
+    "end": 321.46
+  },
+  {
+    "word": "Nintendo",
+    "start": 321.46,
+    "end": 321.74
+  },
+  {
+    "word": "64",
+    "start": 321.74,
+    "end": 322.68
+  },
+  {
+    "word": "ampliar",
+    "start": 322.68,
+    "end": 323.18
+  },
+  {
+    "word": "a",
+    "start": 323.18,
+    "end": 323.28
+  },
+  {
+    "word": "imagem",
+    "start": 323.28,
+    "end": 323.54
+  },
+  {
+    "word": "na",
+    "start": 323.54,
+    "end": 323.76
+  },
+  {
+    "word": "tela",
+    "start": 323.76,
+    "end": 323.94
+  },
+  {
+    "word": "em",
+    "start": 323.94,
+    "end": 324.1
+  },
+  {
+    "word": "tempo",
+    "start": 324.1,
+    "end": 324.32
+  },
+  {
+    "word": "real.",
+    "start": 324.32,
+    "end": 324.64
+  },
+  {
+    "word": "Como",
+    "start": 325.1,
+    "end": 325.34
+  },
+  {
+    "word": "sexto",
+    "start": 325.34,
+    "end": 325.78
+  },
+  {
+    "word": "pilar,",
+    "start": 325.78,
+    "end": 326.12
+  },
+  {
+    "word": "a",
+    "start": 326.46,
+    "end": 326.56
+  },
+  {
+    "word": "equipe",
+    "start": 326.56,
+    "end": 326.78
+  },
+  {
+    "word": "mapeou",
+    "start": 326.78,
+    "end": 327.18
+  },
+  {
+    "word": "cada",
+    "start": 327.18,
+    "end": 327.6
+  },
+  {
+    "word": "trecho",
+    "start": 327.6,
+    "end": 327.92
+  },
+  {
+    "word": "de",
+    "start": 327.92,
+    "end": 328.1
+  },
+  {
+    "word": "filme",
+    "start": 328.1,
+    "end": 328.32
+  },
+  {
+    "word": "compartilhado",
+    "start": 328.32,
+    "end": 328.96
+  },
+  {
+    "word": "entre",
+    "start": 328.96,
+    "end": 329.26
+  },
+  {
+    "word": "os",
+    "start": 329.26,
+    "end": 329.38
+  },
+  {
+    "word": "cenários",
+    "start": 329.38,
+    "end": 329.64
+  },
+  {
+    "word": "A",
+    "start": 329.64,
+    "end": 330.1
+  },
+  {
+    "word": "e",
+    "start": 330.1,
+    "end": 330.18
+  },
+  {
+    "word": "B",
+    "start": 330.18,
+    "end": 330.66
+  },
+  {
+    "word": "do",
+    "start": 330.66,
+    "end": 330.86
+  },
+  {
+    "word": "Leon",
+    "start": 330.86,
+    "end": 331.18
+  },
+  {
+    "word": "e",
+    "start": 331.18,
+    "end": 331.48
+  },
+  {
+    "word": "Claire.",
+    "start": 331.48,
+    "end": 331.7
+  },
+  {
+    "word": "Cada",
+    "start": 332.06,
+    "end": 332.42
+  },
+  {
+    "word": "clipe",
+    "start": 332.42,
+    "end": 332.86
+  },
+  {
+    "word": "foi",
+    "start": 332.86,
+    "end": 333.06
+  },
+  {
+    "word": "gravado",
+    "start": 333.06,
+    "end": 333.4
+  },
+  {
+    "word": "uma",
+    "start": 333.4,
+    "end": 333.7
+  },
+  {
+    "word": "única",
+    "start": 333.7,
+    "end": 334.04
+  },
+  {
+    "word": "vez",
+    "start": 334.04,
+    "end": 334.3
+  },
+  {
+    "word": "e",
+    "start": 334.3,
+    "end": 334.54
+  },
+  {
+    "word": "o",
+    "start": 334.54,
+    "end": 334.68
+  },
+  {
+    "word": "motor",
+    "start": 334.68,
+    "end": 334.86
+  },
+  {
+    "word": "disparava",
+    "start": 334.86,
+    "end": 335.44
+  },
+  {
+    "word": "as",
+    "start": 335.44,
+    "end": 335.62
+  },
+  {
+    "word": "cenas",
+    "start": 335.62,
+    "end": 335.84
+  },
+  {
+    "word": "em",
+    "start": 335.84,
+    "end": 336.06
+  },
+  {
+    "word": "ordens",
+    "start": 336.06,
+    "end": 336.4
+  },
+  {
+    "word": "diferentes",
+    "start": 336.4,
+    "end": 337.08
+  },
+  {
+    "word": "conforme",
+    "start": 337.08,
+    "end": 337.82
+  },
+  {
+    "word": "a",
+    "start": 337.82,
+    "end": 337.96
+  },
+  {
+    "word": "rota",
+    "start": 337.96,
+    "end": 338.16
+  },
+  {
+    "word": "do",
+    "start": 338.16,
+    "end": 338.34
+  },
+  {
+    "word": "jogador,",
+    "start": 338.34,
+    "end": 338.88
+  },
+  {
+    "word": "unificando",
+    "start": 339.1,
+    "end": 339.76
+  },
+  {
+    "word": "até",
+    "start": 339.76,
+    "end": 339.92
+  },
+  {
+    "word": "os",
+    "start": 339.92,
+    "end": 340.16
+  },
+  {
+    "word": "créditos",
+    "start": 340.16,
+    "end": 340.54
+  },
+  {
+    "word": "finais.",
+    "start": 340.54,
+    "end": 341.06
+  },
+  {
+    "word": "A",
+    "start": 341.34,
+    "end": 341.52
+  },
+  {
+    "word": "imagem",
+    "start": 341.52,
+    "end": 341.9
+  },
+  {
+    "word": "ficou",
+    "start": 341.9,
+    "end": 342.14
+  },
+  {
+    "word": "mais",
+    "start": 342.14,
+    "end": 342.54
+  },
+  {
+    "word": "escura",
+    "start": 342.54,
+    "end": 342.88
+  },
+  {
+    "word": "e",
+    "start": 342.88,
+    "end": 343.08
+  },
+  {
+    "word": "suave,",
+    "start": 343.08,
+    "end": 343.48
+  },
+  {
+    "word": "mas",
+    "start": 343.6,
+    "end": 343.88
+  },
+  {
+    "word": "todos",
+    "start": 343.88,
+    "end": 344.2
+  },
+  {
+    "word": "os",
+    "start": 344.2,
+    "end": 344.46
+  },
+  {
+    "word": "filmes",
+    "start": 344.46,
+    "end": 344.68
+  },
+  {
+    "word": "permaneceram",
+    "start": 344.68,
+    "end": 345.36
+  },
+  {
+    "word": "inteiros.",
+    "start": 345.36,
+    "end": 345.84
+  },
+  {
+    "word": "Os",
+    "start": 346.18,
+    "end": 346.42
+  },
+  {
+    "word": "vídeos",
+    "start": 346.42,
+    "end": 346.78
+  },
+  {
+    "word": "foram",
+    "start": 346.78,
+    "end": 347.12
+  },
+  {
+    "word": "salvos,",
+    "start": 347.12,
+    "end": 347.72
+  },
+  {
+    "word": "mas",
+    "start": 347.86,
+    "end": 348.06
+  },
+  {
+    "word": "aí",
+    "start": 348.06,
+    "end": 348.26
+  },
+  {
+    "word": "bateu",
+    "start": 348.26,
+    "end": 348.54
+  },
+  {
+    "word": "o",
+    "start": 348.54,
+    "end": 348.68
+  },
+  {
+    "word": "segundo",
+    "start": 348.68,
+    "end": 348.82
+  },
+  {
+    "word": "muro.",
+    "start": 348.82,
+    "end": 349.38
+  },
+  {
+    "word": "Como",
+    "start": 349.38,
+    "end": 349.7
+  },
+  {
+    "word": "colocar",
+    "start": 349.7,
+    "end": 350.18
+  },
+  {
+    "word": "200",
+    "start": 350.18,
+    "end": 350.72
+  },
+  {
+    "word": "minutos",
+    "start": 350.72,
+    "end": 351.24
+  },
+  {
+    "word": "de",
+    "start": 351.24,
+    "end": 351.5
+  },
+  {
+    "word": "música",
+    "start": 351.5,
+    "end": 351.82
+  },
+  {
+    "word": "e",
+    "start": 351.82,
+    "end": 351.94
+  },
+  {
+    "word": "vozes",
+    "start": 351.94,
+    "end": 352.72
+  },
+  {
+    "word": "num",
+    "start": 352.72,
+    "end": 352.96
+  },
+  {
+    "word": "console",
+    "start": 352.96,
+    "end": 353.32
+  },
+  {
+    "word": "que",
+    "start": 353.32,
+    "end": 353.52
+  },
+  {
+    "word": "também",
+    "start": 353.52,
+    "end": 353.84
+  },
+  {
+    "word": "não",
+    "start": 353.84,
+    "end": 354.06
+  },
+  {
+    "word": "tinha",
+    "start": 354.06,
+    "end": 354.18
+  },
+  {
+    "word": "chip",
+    "start": 354.18,
+    "end": 354.42
+  },
+  {
+    "word": "de",
+    "start": 354.42,
+    "end": 354.66
+  },
+  {
+    "word": "som?",
+    "start": 354.66,
+    "end": 354.82
+  },
+  {
+    "word": "O",
+    "start": 357.64,
+    "end": 357.72
+  },
+  {
+    "word": "PlayStation",
+    "start": 357.72,
+    "end": 358.26
+  },
+  {
+    "word": "contava",
+    "start": 358.26,
+    "end": 358.72
+  },
+  {
+    "word": "com",
+    "start": 358.72,
+    "end": 358.92
+  },
+  {
+    "word": "chip",
+    "start": 358.92,
+    "end": 359.16
+  },
+  {
+    "word": "de",
+    "start": 359.16,
+    "end": 359.34
+  },
+  {
+    "word": "áudio",
+    "start": 359.34,
+    "end": 359.58
+  },
+  {
+    "word": "dedicado",
+    "start": 359.58,
+    "end": 360.26
+  },
+  {
+    "word": "e",
+    "start": 360.26,
+    "end": 360.56
+  },
+  {
+    "word": "espaço",
+    "start": 360.56,
+    "end": 360.84
+  },
+  {
+    "word": "de",
+    "start": 360.84,
+    "end": 361.16
+  },
+  {
+    "word": "sobra",
+    "start": 361.16,
+    "end": 361.42
+  },
+  {
+    "word": "no",
+    "start": 361.42,
+    "end": 361.58
+  },
+  {
+    "word": "CD",
+    "start": 361.58,
+    "end": 361.86
+  },
+  {
+    "word": "para",
+    "start": 361.86,
+    "end": 362.08
+  },
+  {
+    "word": "200",
+    "start": 362.08,
+    "end": 362.42
+  },
+  {
+    "word": "minutos",
+    "start": 362.42,
+    "end": 362.78
+  },
+  {
+    "word": "de",
+    "start": 362.78,
+    "end": 363.02
+  },
+  {
+    "word": "trilha",
+    "start": 363.02,
+    "end": 363.26
+  },
+  {
+    "word": "sonora,",
+    "start": 363.26,
+    "end": 363.88
+  },
+  {
+    "word": "falas",
+    "start": 364.18,
+    "end": 364.42
+  },
+  {
+    "word": "completas",
+    "start": 364.42,
+    "end": 364.92
+  },
+  {
+    "word": "e",
+    "start": 364.92,
+    "end": 365.02
+  },
+  {
+    "word": "efeitos",
+    "start": 365.02,
+    "end": 365.34
+  },
+  {
+    "word": "sonoros.",
+    "start": 365.34,
+    "end": 365.96
+  },
+  {
+    "word": "O",
+    "start": 366.22,
+    "end": 366.36
+  },
+  {
+    "word": "Nintendo",
+    "start": 366.36,
+    "end": 366.62
+  },
+  {
+    "word": "64",
+    "start": 366.62,
+    "end": 367.38
+  },
+  {
+    "word": "não",
+    "start": 367.38,
+    "end": 367.68
+  },
+  {
+    "word": "tinha",
+    "start": 367.68,
+    "end": 367.88
+  },
+  {
+    "word": "processado",
+    "start": 367.88,
+    "end": 368.38
+  },
+  {
+    "word": "o",
+    "start": 368.38,
+    "end": 368.5
+  },
+  {
+    "word": "próprio",
+    "start": 368.5,
+    "end": 368.7
+  },
+  {
+    "word": "de",
+    "start": 368.7,
+    "end": 368.92
+  },
+  {
+    "word": "áudio",
+    "start": 368.92,
+    "end": 369.16
+  },
+  {
+    "word": "e",
+    "start": 369.16,
+    "end": 369.4
+  },
+  {
+    "word": "as",
+    "start": 369.4,
+    "end": 369.6
+  },
+  {
+    "word": "ferramentas",
+    "start": 369.6,
+    "end": 370.06
+  },
+  {
+    "word": "oficiais",
+    "start": 370.06,
+    "end": 370.48
+  },
+  {
+    "word": "da",
+    "start": 370.48,
+    "end": 370.62
+  },
+  {
+    "word": "Nintendo",
+    "start": 370.62,
+    "end": 371.06
+  },
+  {
+    "word": "eram",
+    "start": 371.06,
+    "end": 371.3
+  },
+  {
+    "word": "limitadas",
+    "start": 371.3,
+    "end": 371.94
+  },
+  {
+    "word": "demais",
+    "start": 371.94,
+    "end": 372.26
+  },
+  {
+    "word": "para",
+    "start": 372.26,
+    "end": 372.48
+  },
+  {
+    "word": "um",
+    "start": 372.48,
+    "end": 372.6
+  },
+  {
+    "word": "jogo",
+    "start": 372.6,
+    "end": 372.76
+  },
+  {
+    "word": "de",
+    "start": 372.76,
+    "end": 373.04
+  },
+  {
+    "word": "esporte.",
+    "start": 373.04,
+    "end": 373.44
+  },
+  {
+    "word": "A",
+    "start": 373.82,
+    "end": 374.04
+  },
+  {
+    "word": "virada",
+    "start": 374.04,
+    "end": 374.44
+  },
+  {
+    "word": "veio",
+    "start": 374.44,
+    "end": 374.64
+  },
+  {
+    "word": "com",
+    "start": 374.64,
+    "end": 374.88
+  },
+  {
+    "word": "uma",
+    "start": 374.88,
+    "end": 375.04
+  },
+  {
+    "word": "parceria",
+    "start": 375.04,
+    "end": 375.38
+  },
+  {
+    "word": "de",
+    "start": 375.38,
+    "end": 375.6
+  },
+  {
+    "word": "peso,",
+    "start": 375.6,
+    "end": 375.92
+  },
+  {
+    "word": "a",
+    "start": 376.2,
+    "end": 376.34
+  },
+  {
+    "word": "Factor",
+    "start": 376.34,
+    "end": 376.66
+  },
+  {
+    "word": "5,",
+    "start": 376.66,
+    "end": 377.12
+  },
+  {
+    "word": "trazendo",
+    "start": 377.12,
+    "end": 377.6
+  },
+  {
+    "word": "o",
+    "start": 377.6,
+    "end": 377.76
+  },
+  {
+    "word": "lendário",
+    "start": 377.76,
+    "end": 378.06
+  },
+  {
+    "word": "compositor",
+    "start": 378.06,
+    "end": 378.64
+  },
+  {
+    "word": "Chris",
+    "start": 378.64,
+    "end": 379.04
+  },
+  {
+    "word": "Hussbeck",
+    "start": 379.04,
+    "end": 379.62
+  },
+  {
+    "word": "e",
+    "start": 379.62,
+    "end": 379.88
+  },
+  {
+    "word": "outros",
+    "start": 379.88,
+    "end": 380.12
+  },
+  {
+    "word": "dois",
+    "start": 380.12,
+    "end": 380.36
+  },
+  {
+    "word": "especialistas",
+    "start": 380.36,
+    "end": 381.04
+  },
+  {
+    "word": "para",
+    "start": 381.04,
+    "end": 381.26
+  },
+  {
+    "word": "adaptar",
+    "start": 381.26,
+    "end": 381.68
+  },
+  {
+    "word": "o",
+    "start": 381.68,
+    "end": 381.82
+  },
+  {
+    "word": "sistema",
+    "start": 381.82,
+    "end": 382.1
+  },
+  {
+    "word": "MusyX",
+    "start": 382.1,
+    "end": 382.8
+  },
+  {
+    "word": "ao",
+    "start": 382.8,
+    "end": 383.04
+  },
+  {
+    "word": "projeto.",
+    "start": 383.04,
+    "end": 383.42
+  },
+  {
+    "word": "Em",
+    "start": 384.0,
+    "end": 384.1
+  },
+  {
+    "word": "vez",
+    "start": 384.1,
+    "end": 384.22
+  },
+  {
+    "word": "de",
+    "start": 384.22,
+    "end": 384.42
+  },
+  {
+    "word": "gravar",
+    "start": 384.42,
+    "end": 384.74
+  },
+  {
+    "word": "um",
+    "start": 384.74,
+    "end": 384.9
+  },
+  {
+    "word": "orquestra",
+    "start": 384.9,
+    "end": 385.38
+  },
+  {
+    "word": "tocando",
+    "start": 385.38,
+    "end": 385.8
+  },
+  {
+    "word": "por",
+    "start": 385.8,
+    "end": 386.12
+  },
+  {
+    "word": "3",
+    "start": 386.12,
+    "end": 386.38
+  },
+  {
+    "word": "horas",
+    "start": 386.38,
+    "end": 386.7
+  },
+  {
+    "word": "em",
+    "start": 386.7,
+    "end": 386.88
+  },
+  {
+    "word": "faixas",
+    "start": 386.88,
+    "end": 387.3
+  },
+  {
+    "word": "gigantes",
+    "start": 387.3,
+    "end": 387.74
+  },
+  {
+    "word": "de",
+    "start": 387.74,
+    "end": 387.96
+  },
+  {
+    "word": "CD,",
+    "start": 387.96,
+    "end": 388.28
+  },
+  {
+    "word": "o",
+    "start": 388.58,
+    "end": 388.7
+  },
+  {
+    "word": "MusyX",
+    "start": 388.7,
+    "end": 389.2
+  },
+  {
+    "word": "guardava",
+    "start": 389.2,
+    "end": 389.64
+  },
+  {
+    "word": "só",
+    "start": 389.64,
+    "end": 389.8
+  },
+  {
+    "word": "partitura",
+    "start": 389.8,
+    "end": 390.34
+  },
+  {
+    "word": "digital",
+    "start": 390.34,
+    "end": 390.86
+  },
+  {
+    "word": "e",
+    "start": 390.86,
+    "end": 391.18
+  },
+  {
+    "word": "bancos",
+    "start": 391.18,
+    "end": 391.56
+  },
+  {
+    "word": "compactos",
+    "start": 391.56,
+    "end": 392.16
+  },
+  {
+    "word": "de",
+    "start": 392.16,
+    "end": 392.46
+  },
+  {
+    "word": "instrumentos,",
+    "start": 392.46,
+    "end": 393.16
+  },
+  {
+    "word": "tocando",
+    "start": 393.28,
+    "end": 393.58
+  },
+  {
+    "word": "toda",
+    "start": 393.58,
+    "end": 393.84
+  },
+  {
+    "word": "a",
+    "start": 393.84,
+    "end": 394.0
+  },
+  {
+    "word": "trilha",
+    "start": 394.0,
+    "end": 394.22
+  },
+  {
+    "word": "sonora",
+    "start": 394.22,
+    "end": 394.52
+  },
+  {
+    "word": "ao",
+    "start": 394.52,
+    "end": 394.76
+  },
+  {
+    "word": "vivo",
+    "start": 394.76,
+    "end": 394.94
+  },
+  {
+    "word": "dentro",
+    "start": 394.94,
+    "end": 395.22
+  },
+  {
+    "word": "do",
+    "start": 395.22,
+    "end": 395.38
+  },
+  {
+    "word": "cartucho.",
+    "start": 395.38,
+    "end": 396.12
+  },
+  {
+    "word": "O",
+    "start": 396.28,
+    "end": 396.48
+  },
+  {
+    "word": "resultado",
+    "start": 396.48,
+    "end": 396.88
+  },
+  {
+    "word": "ocupava",
+    "start": 396.88,
+    "end": 397.4
+  },
+  {
+    "word": "uma",
+    "start": 397.4,
+    "end": 397.62
+  },
+  {
+    "word": "fração",
+    "start": 397.62,
+    "end": 397.96
+  },
+  {
+    "word": "minúscula",
+    "start": 397.96,
+    "end": 398.56
+  },
+  {
+    "word": "da",
+    "start": 398.56,
+    "end": 398.7
+  },
+  {
+    "word": "memória",
+    "start": 398.7,
+    "end": 399.24
+  },
+  {
+    "word": "e",
+    "start": 399.24,
+    "end": 399.5
+  },
+  {
+    "word": "análises",
+    "start": 399.5,
+    "end": 400.0
+  },
+  {
+    "word": "técnicas",
+    "start": 400.0,
+    "end": 400.54
+  },
+  {
+    "word": "apontaram",
+    "start": 400.54,
+    "end": 401.12
+  },
+  {
+    "word": "até",
+    "start": 401.12,
+    "end": 401.34
+  },
+  {
+    "word": "uma",
+    "start": 401.34,
+    "end": 401.56
+  },
+  {
+    "word": "leve",
+    "start": 401.56,
+    "end": 401.84
+  },
+  {
+    "word": "melhora",
+    "start": 401.84,
+    "end": 402.24
+  },
+  {
+    "word": "na",
+    "start": 402.24,
+    "end": 402.38
+  },
+  {
+    "word": "qualidade",
+    "start": 402.38,
+    "end": 402.82
+  },
+  {
+    "word": "das",
+    "start": 402.82,
+    "end": 403.08
+  },
+  {
+    "word": "amostras",
+    "start": 403.08,
+    "end": 403.54
+  },
+  {
+    "word": "musicais",
+    "start": 403.54,
+    "end": 404.3
+  },
+  {
+    "word": "frente",
+    "start": 404.3,
+    "end": 404.66
+  },
+  {
+    "word": "ao",
+    "start": 404.66,
+    "end": 404.8
+  },
+  {
+    "word": "PlayStation.",
+    "start": 404.8,
+    "end": 405.3
+  },
+  {
+    "word": "Já",
+    "start": 405.3,
+    "end": 406.02
+  },
+  {
+    "word": "as",
+    "start": 406.02,
+    "end": 406.36
+  },
+  {
+    "word": "vozes",
+    "start": 406.36,
+    "end": 406.66
+  },
+  {
+    "word": "e",
+    "start": 406.66,
+    "end": 406.82
+  },
+  {
+    "word": "efeitos",
+    "start": 406.82,
+    "end": 407.14
+  },
+  {
+    "word": "sonoros",
+    "start": 407.14,
+    "end": 407.78
+  },
+  {
+    "word": "pagaram",
+    "start": 407.78,
+    "end": 408.18
+  },
+  {
+    "word": "preço",
+    "start": 408.18,
+    "end": 408.52
+  },
+  {
+    "word": "da",
+    "start": 408.52,
+    "end": 408.68
+  },
+  {
+    "word": "economia.",
+    "start": 408.68,
+    "end": 409.44
+  },
+  {
+    "word": "Como",
+    "start": 409.64,
+    "end": 409.8
+  },
+  {
+    "word": "o",
+    "start": 409.8,
+    "end": 409.98
+  },
+  {
+    "word": "diálogo",
+    "start": 409.98,
+    "end": 410.3
+  },
+  {
+    "word": "humano",
+    "start": 410.3,
+    "end": 410.62
+  },
+  {
+    "word": "não",
+    "start": 410.62,
+    "end": 410.86
+  },
+  {
+    "word": "pode",
+    "start": 410.86,
+    "end": 411.06
+  },
+  {
+    "word": "ser",
+    "start": 411.06,
+    "end": 411.28
+  },
+  {
+    "word": "reconstruído",
+    "start": 411.28,
+    "end": 411.7
+  },
+  {
+    "word": "com",
+    "start": 411.7,
+    "end": 411.92
+  },
+  {
+    "word": "notas",
+    "start": 411.92,
+    "end": 412.3
+  },
+  {
+    "word": "musicais,",
+    "start": 412.3,
+    "end": 412.96
+  },
+  {
+    "word": "as",
+    "start": 413.28,
+    "end": 413.4
+  },
+  {
+    "word": "falas",
+    "start": 413.4,
+    "end": 413.62
+  },
+  {
+    "word": "foram",
+    "start": 413.62,
+    "end": 413.88
+  },
+  {
+    "word": "comprimidas",
+    "start": 413.88,
+    "end": 414.6
+  },
+  {
+    "word": "em",
+    "start": 414.6,
+    "end": 414.82
+  },
+  {
+    "word": "taxas",
+    "start": 414.82,
+    "end": 415.12
+  },
+  {
+    "word": "de",
+    "start": 415.12,
+    "end": 415.2
+  },
+  {
+    "word": "amostragem",
+    "start": 415.2,
+    "end": 415.96
+  },
+  {
+    "word": "menores,",
+    "start": 415.96,
+    "end": 416.64
+  },
+  {
+    "word": "soando",
+    "start": 416.78,
+    "end": 417.1
+  },
+  {
+    "word": "mais",
+    "start": 417.1,
+    "end": 417.34
+  },
+  {
+    "word": "abafadas.",
+    "start": 417.34,
+    "end": 418.22
+  },
+  {
+    "word": "Ainda",
+    "start": 418.4,
+    "end": 418.66
+  },
+  {
+    "word": "assim,",
+    "start": 418.66,
+    "end": 419.1
+  },
+  {
+    "word": "nenhuma",
+    "start": 419.34,
+    "end": 419.54
+  },
+  {
+    "word": "fala",
+    "start": 419.54,
+    "end": 419.76
+  },
+  {
+    "word": "foi",
+    "start": 419.76,
+    "end": 419.94
+  },
+  {
+    "word": "cortada",
+    "start": 419.94,
+    "end": 420.6
+  },
+  {
+    "word": "e",
+    "start": 420.6,
+    "end": 420.8
+  },
+  {
+    "word": "o",
+    "start": 420.8,
+    "end": 420.98
+  },
+  {
+    "word": "MusyX",
+    "start": 420.98,
+    "end": 421.52
+  },
+  {
+    "word": "ainda",
+    "start": 421.52,
+    "end": 421.8
+  },
+  {
+    "word": "encaixou",
+    "start": 421.8,
+    "end": 422.28
+  },
+  {
+    "word": "o",
+    "start": 422.28,
+    "end": 422.48
+  },
+  {
+    "word": "Dolby",
+    "start": 422.48,
+    "end": 422.76
+  },
+  {
+    "word": "Surround",
+    "start": 422.76,
+    "end": 423.32
+  },
+  {
+    "word": "sem",
+    "start": 423.32,
+    "end": 423.78
+  },
+  {
+    "word": "pesar",
+    "start": 423.78,
+    "end": 424.16
+  },
+  {
+    "word": "na",
+    "start": 424.16,
+    "end": 424.36
+  },
+  {
+    "word": "memória,",
+    "start": 424.36,
+    "end": 424.84
+  },
+  {
+    "word": "entregando",
+    "start": 425.1,
+    "end": 425.54
+  },
+  {
+    "word": "o",
+    "start": 425.54,
+    "end": 425.72
+  },
+  {
+    "word": "som",
+    "start": 425.72,
+    "end": 425.8
+  },
+  {
+    "word": "espacial",
+    "start": 425.8,
+    "end": 426.36
+  },
+  {
+    "word": "superior",
+    "start": 426.36,
+    "end": 426.9
+  },
+  {
+    "word": "ao",
+    "start": 426.9,
+    "end": 427.04
+  },
+  {
+    "word": "do",
+    "start": 427.04,
+    "end": 427.2
+  },
+  {
+    "word": "PlayStation.",
+    "start": 427.2,
+    "end": 427.66
+  },
+  {
+    "word": "Vídeo",
+    "start": 428.14,
+    "end": 428.44
+  },
+  {
+    "word": "comprimido",
+    "start": 428.44,
+    "end": 429.02
+  },
+  {
+    "word": "e",
+    "start": 429.02,
+    "end": 429.28
+  },
+  {
+    "word": "áudio",
+    "start": 429.28,
+    "end": 429.52
+  },
+  {
+    "word": "resolvido,",
+    "start": 429.52,
+    "end": 430.2
+  },
+  {
+    "word": "mas",
+    "start": 430.28,
+    "end": 430.46
+  },
+  {
+    "word": "o",
+    "start": 430.46,
+    "end": 430.64
+  },
+  {
+    "word": "truque",
+    "start": 430.64,
+    "end": 430.86
+  },
+  {
+    "word": "mais",
+    "start": 430.86,
+    "end": 431.16
+  },
+  {
+    "word": "bizarro",
+    "start": 431.16,
+    "end": 431.68
+  },
+  {
+    "word": "do",
+    "start": 431.68,
+    "end": 431.8
+  },
+  {
+    "word": "cartucho",
+    "start": 431.8,
+    "end": 432.42
+  },
+  {
+    "word": "só",
+    "start": 432.42,
+    "end": 432.62
+  },
+  {
+    "word": "despertava",
+    "start": 432.62,
+    "end": 433.22
+  },
+  {
+    "word": "quando",
+    "start": 433.22,
+    "end": 433.4
+  },
+  {
+    "word": "você",
+    "start": 433.4,
+    "end": 434.0
+  },
+  {
+    "word": "conectava",
+    "start": 434.0,
+    "end": 434.54
+  },
+  {
+    "word": "um",
+    "start": 434.54,
+    "end": 434.7
+  },
+  {
+    "word": "acessório",
+    "start": 434.7,
+    "end": 435.02
+  },
+  {
+    "word": "vermelho",
+    "start": 435.02,
+    "end": 435.5
+  },
+  {
+    "word": "no",
+    "start": 435.5,
+    "end": 435.68
+  },
+  {
+    "word": "console.",
+    "start": 435.68,
+    "end": 436.2
+  },
+  {
+    "word": "Nos",
+    "start": 438.9,
+    "end": 439.12
+  },
+  {
+    "word": "gráficos,",
+    "start": 439.12,
+    "end": 439.72
+  },
+  {
+    "word": "o",
+    "start": 439.88,
+    "end": 439.94
+  },
+  {
+    "word": "jogo",
+    "start": 439.94,
+    "end": 440.16
+  },
+  {
+    "word": "combinava",
+    "start": 440.16,
+    "end": 440.72
+  },
+  {
+    "word": "o",
+    "start": 440.72,
+    "end": 440.96
+  },
+  {
+    "word": "personagem",
+    "start": 440.96,
+    "end": 441.28
+  },
+  {
+    "word": "em",
+    "start": 441.28,
+    "end": 441.68
+  },
+  {
+    "word": "três",
+    "start": 441.68,
+    "end": 441.92
+  },
+  {
+    "word": "dimensões",
+    "start": 441.92,
+    "end": 442.58
+  },
+  {
+    "word": "sobre",
+    "start": 442.58,
+    "end": 442.96
+  },
+  {
+    "word": "cenários",
+    "start": 442.96,
+    "end": 443.4
+  },
+  {
+    "word": "bidimensionais",
+    "start": 443.4,
+    "end": 444.5
+  },
+  {
+    "word": "pré",
+    "start": 444.5,
+    "end": 444.82
+  },
+  {
+    "word": "-renderizados.",
+    "start": 444.82,
+    "end": 445.44
+  },
+  {
+    "word": "Para",
+    "start": 445.7,
+    "end": 445.92
+  },
+  {
+    "word": "espremer",
+    "start": 445.92,
+    "end": 446.48
+  },
+  {
+    "word": "centenas",
+    "start": 446.48,
+    "end": 447.06
+  },
+  {
+    "word": "de",
+    "start": 447.06,
+    "end": 447.42
+  },
+  {
+    "word": "salas",
+    "start": 447.42,
+    "end": 447.6
+  },
+  {
+    "word": "no",
+    "start": 447.6,
+    "end": 447.72
+  },
+  {
+    "word": "cartucho,",
+    "start": 447.72,
+    "end": 448.46
+  },
+  {
+    "word": "os",
+    "start": 448.62,
+    "end": 448.74
+  },
+  {
+    "word": "fundos",
+    "start": 448.74,
+    "end": 448.9
+  },
+  {
+    "word": "passaram",
+    "start": 448.9,
+    "end": 449.3
+  },
+  {
+    "word": "por",
+    "start": 449.3,
+    "end": 449.5
+  },
+  {
+    "word": "redução",
+    "start": 449.5,
+    "end": 449.84
+  },
+  {
+    "word": "de",
+    "start": 449.84,
+    "end": 450.16
+  },
+  {
+    "word": "escala",
+    "start": 450.16,
+    "end": 450.42
+  },
+  {
+    "word": "e",
+    "start": 450.42,
+    "end": 450.6
+  },
+  {
+    "word": "compressão",
+    "start": 450.6,
+    "end": 451.02
+  },
+  {
+    "word": "parecida",
+    "start": 451.02,
+    "end": 451.48
+  },
+  {
+    "word": "com",
+    "start": 451.48,
+    "end": 451.7
+  },
+  {
+    "word": "o",
+    "start": 451.7,
+    "end": 451.88
+  },
+  {
+    "word": "JPEG,",
+    "start": 451.88,
+    "end": 452.4
+  },
+  {
+    "word": "ajustada",
+    "start": 452.64,
+    "end": 453.2
+  },
+  {
+    "word": "sala",
+    "start": 453.2,
+    "end": 453.44
+  },
+  {
+    "word": "a",
+    "start": 453.44,
+    "end": 453.5
+  },
+  {
+    "word": "sala",
+    "start": 453.5,
+    "end": 453.88
+  },
+  {
+    "word": "em",
+    "start": 453.88,
+    "end": 454.08
+  },
+  {
+    "word": "blocos",
+    "start": 454.08,
+    "end": 454.38
+  },
+  {
+    "word": "de",
+    "start": 454.38,
+    "end": 454.62
+  },
+  {
+    "word": "8x8",
+    "start": 454.62,
+    "end": 455.16
+  },
+  {
+    "word": "pixels",
+    "start": 455.16,
+    "end": 455.72
+  },
+  {
+    "word": "dentro",
+    "start": 455.72,
+    "end": 456.2
+  },
+  {
+    "word": "de",
+    "start": 456.2,
+    "end": 456.42
+  },
+  {
+    "word": "cotas",
+    "start": 456.42,
+    "end": 456.74
+  },
+  {
+    "word": "rígidas",
+    "start": 456.74,
+    "end": 457.2
+  },
+  {
+    "word": "da",
+    "start": 457.2,
+    "end": 457.38
+  },
+  {
+    "word": "memória.",
+    "start": 457.38,
+    "end": 457.78
+  },
+  {
+    "word": "Em",
+    "start": 458.12,
+    "end": 458.36
+  },
+  {
+    "word": "compensação,",
+    "start": 458.36,
+    "end": 459.08
+  },
+  {
+    "word": "os",
+    "start": 459.36,
+    "end": 459.52
+  },
+  {
+    "word": "modelos",
+    "start": 459.52,
+    "end": 459.86
+  },
+  {
+    "word": "tridimensionais",
+    "start": 459.86,
+    "end": 460.7
+  },
+  {
+    "word": "ganharam",
+    "start": 460.7,
+    "end": 461.16
+  },
+  {
+    "word": "texturas",
+    "start": 461.16,
+    "end": 461.6
+  },
+  {
+    "word": "novas,",
+    "start": 461.6,
+    "end": 462.28
+  },
+  {
+    "word": "cálculo",
+    "start": 462.42,
+    "end": 462.72
+  },
+  {
+    "word": "de",
+    "start": 462.72,
+    "end": 463.0
+  },
+  {
+    "word": "profundidade",
+    "start": 463.0,
+    "end": 463.5
+  },
+  {
+    "word": "por",
+    "start": 463.5,
+    "end": 463.72
+  },
+  {
+    "word": "z",
+    "start": 463.72,
+    "end": 463.96
+  },
+  {
+    "word": "-buffer",
+    "start": 463.96,
+    "end": 464.28
+  },
+  {
+    "word": "em",
+    "start": 464.28,
+    "end": 464.44
+  },
+  {
+    "word": "hardware,",
+    "start": 464.44,
+    "end": 464.76
+  },
+  {
+    "word": "filtragem",
+    "start": 465.16,
+    "end": 465.5
+  },
+  {
+    "word": "bilinear",
+    "start": 465.5,
+    "end": 466.08
+  },
+  {
+    "word": "e",
+    "start": 466.08,
+    "end": 466.38
+  },
+  {
+    "word": "suavização",
+    "start": 466.38,
+    "end": 466.96
+  },
+  {
+    "word": "de",
+    "start": 466.96,
+    "end": 467.12
+  },
+  {
+    "word": "serrilhado.",
+    "start": 467.12,
+    "end": 467.76
+  },
+  {
+    "word": "Por",
+    "start": 467.9,
+    "end": 468.1
+  },
+  {
+    "word": "isso,",
+    "start": 468.1,
+    "end": 468.44
+  },
+  {
+    "word": "Leon",
+    "start": 468.46,
+    "end": 468.84
+  },
+  {
+    "word": "Claire",
+    "start": 468.84,
+    "end": 469.14
+  },
+  {
+    "word": "e",
+    "start": 469.14,
+    "end": 469.4
+  },
+  {
+    "word": "os",
+    "start": 469.4,
+    "end": 469.54
+  },
+  {
+    "word": "zumbis",
+    "start": 469.54,
+    "end": 470.12
+  },
+  {
+    "word": "ficavam",
+    "start": 470.12,
+    "end": 470.62
+  },
+  {
+    "word": "firmes",
+    "start": 470.62,
+    "end": 471.04
+  },
+  {
+    "word": "na",
+    "start": 471.04,
+    "end": 471.22
+  },
+  {
+    "word": "tela",
+    "start": 471.22,
+    "end": 471.52
+  },
+  {
+    "word": "sem",
+    "start": 471.52,
+    "end": 471.88
+  },
+  {
+    "word": "aquele",
+    "start": 471.88,
+    "end": 472.24
+  },
+  {
+    "word": "tremor",
+    "start": 472.24,
+    "end": 472.58
+  },
+  {
+    "word": "constante",
+    "start": 472.58,
+    "end": 473.1
+  },
+  {
+    "word": "de",
+    "start": 473.1,
+    "end": 473.36
+  },
+  {
+    "word": "polígonos",
+    "start": 473.36,
+    "end": 473.9
+  },
+  {
+    "word": "típico",
+    "start": 473.9,
+    "end": 474.26
+  },
+  {
+    "word": "do",
+    "start": 474.26,
+    "end": 474.42
+  },
+  {
+    "word": "primeiro",
+    "start": 474.42,
+    "end": 474.72
+  },
+  {
+    "word": "PlayStation.",
+    "start": 474.72,
+    "end": 475.24
+  },
+  {
+    "word": "Só",
+    "start": 475.86,
+    "end": 476.1
+  },
+  {
+    "word": "que",
+    "start": 476.1,
+    "end": 476.24
+  },
+  {
+    "word": "o",
+    "start": 476.24,
+    "end": 476.38
+  },
+  {
+    "word": "truque",
+    "start": 476.38,
+    "end": 476.6
+  },
+  {
+    "word": "mais",
+    "start": 476.6,
+    "end": 476.94
+  },
+  {
+    "word": "engenhoso",
+    "start": 476.94,
+    "end": 477.48
+  },
+  {
+    "word": "só",
+    "start": 477.48,
+    "end": 477.7
+  },
+  {
+    "word": "parecia",
+    "start": 477.7,
+    "end": 478.1
+  },
+  {
+    "word": "com",
+    "start": 478.1,
+    "end": 478.28
+  },
+  {
+    "word": "o",
+    "start": 478.28,
+    "end": 478.42
+  },
+  {
+    "word": "Expansion",
+    "start": 478.42,
+    "end": 478.7
+  },
+  {
+    "word": "Pak",
+    "start": 478.7,
+    "end": 479.0
+  },
+  {
+    "word": "instalado.",
+    "start": 479.0,
+    "end": 479.78
+  },
+  {
+    "word": "Sem",
+    "start": 479.92,
+    "end": 480.1
+  },
+  {
+    "word": "acessório,",
+    "start": 480.1,
+    "end": 480.78
+  },
+  {
+    "word": "Resident",
+    "start": 480.84,
+    "end": 481.22
+  },
+  {
+    "word": "Evil",
+    "start": 481.22,
+    "end": 481.42
+  },
+  {
+    "word": "2",
+    "start": 481.42,
+    "end": 481.7
+  },
+  {
+    "word": "ficava",
+    "start": 481.7,
+    "end": 482.02
+  },
+  {
+    "word": "travado",
+    "start": 482.02,
+    "end": 482.42
+  },
+  {
+    "word": "em",
+    "start": 482.42,
+    "end": 482.62
+  },
+  {
+    "word": "320x240",
+    "start": 482.62,
+    "end": 484.18
+  },
+  {
+    "word": "pixels,",
+    "start": 484.18,
+    "end": 484.68
+  },
+  {
+    "word": "deixando",
+    "start": 485.02,
+    "end": 485.28
+  },
+  {
+    "word": "os",
+    "start": 485.28,
+    "end": 485.48
+  },
+  {
+    "word": "blocos",
+    "start": 485.48,
+    "end": 485.68
+  },
+  {
+    "word": "de",
+    "start": 485.68,
+    "end": 485.88
+  },
+  {
+    "word": "compressão",
+    "start": 485.88,
+    "end": 486.28
+  },
+  {
+    "word": "dos",
+    "start": 486.28,
+    "end": 486.4
+  },
+  {
+    "word": "cenários",
+    "start": 486.4,
+    "end": 486.88
+  },
+  {
+    "word": "bem",
+    "start": 486.88,
+    "end": 487.08
+  },
+  {
+    "word": "mais",
+    "start": 487.08,
+    "end": 487.34
+  },
+  {
+    "word": "visíveis.",
+    "start": 487.34,
+    "end": 487.86
+  },
+  {
+    "word": "Com",
+    "start": 488.24,
+    "end": 488.44
+  },
+  {
+    "word": "o",
+    "start": 488.44,
+    "end": 488.62
+  },
+  {
+    "word": "acessório",
+    "start": 488.62,
+    "end": 488.9
+  },
+  {
+    "word": "conectado,",
+    "start": 488.9,
+    "end": 489.58
+  },
+  {
+    "word": "o",
+    "start": 489.58,
+    "end": 489.8
+  },
+  {
+    "word": "jogo",
+    "start": 489.8,
+    "end": 490.04
+  },
+  {
+    "word": "ativava",
+    "start": 490.04,
+    "end": 490.48
+  },
+  {
+    "word": "resolução",
+    "start": 490.48,
+    "end": 491.06
+  },
+  {
+    "word": "dinâmica",
+    "start": 491.06,
+    "end": 491.52
+  },
+  {
+    "word": "em",
+    "start": 491.52,
+    "end": 491.64
+  },
+  {
+    "word": "tempo",
+    "start": 491.64,
+    "end": 491.86
+  },
+  {
+    "word": "real,",
+    "start": 491.86,
+    "end": 492.16
+  },
+  {
+    "word": "alternando",
+    "start": 492.56,
+    "end": 493.02
+  },
+  {
+    "word": "entre",
+    "start": 493.02,
+    "end": 493.28
+  },
+  {
+    "word": "240p",
+    "start": 493.28,
+    "end": 494.46
+  },
+  {
+    "word": "e",
+    "start": 494.46,
+    "end": 494.6
+  },
+  {
+    "word": "480i,",
+    "start": 494.6,
+    "end": 495.72
+  },
+  {
+    "word": "chegando",
+    "start": 495.94,
+    "end": 496.16
+  },
+  {
+    "word": "a",
+    "start": 496.16,
+    "end": 496.22
+  },
+  {
+    "word": "trocar",
+    "start": 496.22,
+    "end": 496.46
+  },
+  {
+    "word": "de",
+    "start": 496.46,
+    "end": 496.76
+  },
+  {
+    "word": "definição",
+    "start": 496.76,
+    "end": 497.26
+  },
+  {
+    "word": "5",
+    "start": 497.26,
+    "end": 497.64
+  },
+  {
+    "word": "ou",
+    "start": 497.64,
+    "end": 497.72
+  },
+  {
+    "word": "6",
+    "start": 497.72,
+    "end": 497.98
+  },
+  {
+    "word": "vezes",
+    "start": 497.98,
+    "end": 498.44
+  },
+  {
+    "word": "logo",
+    "start": 498.44,
+    "end": 498.74
+  },
+  {
+    "word": "nas",
+    "start": 498.74,
+    "end": 498.9
+  },
+  {
+    "word": "cenas",
+    "start": 498.9,
+    "end": 499.2
+  },
+  {
+    "word": "iniciais.",
+    "start": 499.2,
+    "end": 499.88
+  },
+  {
+    "word": "O",
+    "start": 500.34,
+    "end": 500.48
+  },
+  {
+    "word": "segredo",
+    "start": 500.48,
+    "end": 500.84
+  },
+  {
+    "word": "por",
+    "start": 500.84,
+    "end": 501.06
+  },
+  {
+    "word": "trás",
+    "start": 501.06,
+    "end": 501.22
+  },
+  {
+    "word": "dessa",
+    "start": 501.22,
+    "end": 501.48
+  },
+  {
+    "word": "troca",
+    "start": 501.48,
+    "end": 501.88
+  },
+  {
+    "word": "era",
+    "start": 501.88,
+    "end": 502.08
+  },
+  {
+    "word": "a",
+    "start": 502.08,
+    "end": 502.2
+  },
+  {
+    "word": "quantidade",
+    "start": 502.2,
+    "end": 502.64
+  },
+  {
+    "word": "de",
+    "start": 502.64,
+    "end": 502.8
+  },
+  {
+    "word": "zumbis",
+    "start": 502.8,
+    "end": 503.1
+  },
+  {
+    "word": "na",
+    "start": 503.1,
+    "end": 503.3
+  },
+  {
+    "word": "sala.",
+    "start": 503.3,
+    "end": 503.56
+  },
+  {
+    "word": "Se",
+    "start": 503.92,
+    "end": 504.06
+  },
+  {
+    "word": "você",
+    "start": 504.06,
+    "end": 504.36
+  },
+  {
+    "word": "limpasse",
+    "start": 504.36,
+    "end": 504.8
+  },
+  {
+    "word": "um",
+    "start": 504.8,
+    "end": 504.98
+  },
+  {
+    "word": "corredor,",
+    "start": 504.98,
+    "end": 505.54
+  },
+  {
+    "word": "saísse",
+    "start": 505.82,
+    "end": 506.04
+  },
+  {
+    "word": "pela",
+    "start": 506.04,
+    "end": 506.22
+  },
+  {
+    "word": "porta",
+    "start": 506.22,
+    "end": 506.5
+  },
+  {
+    "word": "e",
+    "start": 506.5,
+    "end": 506.66
+  },
+  {
+    "word": "voltasse,",
+    "start": 506.66,
+    "end": 507.3
+  },
+  {
+    "word": "o",
+    "start": 507.42,
+    "end": 507.54
+  },
+  {
+    "word": "motor",
+    "start": 507.54,
+    "end": 507.76
+  },
+  {
+    "word": "recalculava",
+    "start": 507.76,
+    "end": 508.54
+  },
+  {
+    "word": "a",
+    "start": 508.54,
+    "end": 508.7
+  },
+  {
+    "word": "carga",
+    "start": 508.7,
+    "end": 508.94
+  },
+  {
+    "word": "menor",
+    "start": 508.94,
+    "end": 509.32
+  },
+  {
+    "word": "e",
+    "start": 509.32,
+    "end": 509.7
+  },
+  {
+    "word": "subia",
+    "start": 509.7,
+    "end": 509.98
+  },
+  {
+    "word": "a",
+    "start": 509.98,
+    "end": 510.14
+  },
+  {
+    "word": "definição",
+    "start": 510.14,
+    "end": 510.48
+  },
+  {
+    "word": "vertical",
+    "start": 510.48,
+    "end": 510.86
+  },
+  {
+    "word": "dos",
+    "start": 510.86,
+    "end": 511.04
+  },
+  {
+    "word": "modelos",
+    "start": 511.04,
+    "end": 511.42
+  },
+  {
+    "word": "3D",
+    "start": 511.42,
+    "end": 512.12
+  },
+  {
+    "word": "para",
+    "start": 512.12,
+    "end": 512.4
+  },
+  {
+    "word": "480",
+    "start": 512.4,
+    "end": 513.2
+  },
+  {
+    "word": "linhas",
+    "start": 513.2,
+    "end": 513.54
+  },
+  {
+    "word": "entrelaçadas.",
+    "start": 513.54,
+    "end": 514.46
+  },
+  {
+    "word": "Invisível",
+    "start": 514.82,
+    "end": 515.18
+  },
+  {
+    "word": "nas",
+    "start": 515.18,
+    "end": 515.34
+  },
+  {
+    "word": "TVs",
+    "start": 515.34,
+    "end": 515.6
+  },
+  {
+    "word": "de",
+    "start": 515.6,
+    "end": 515.9
+  },
+  {
+    "word": "tubo",
+    "start": 515.9,
+    "end": 516.1
+  },
+  {
+    "word": "dos",
+    "start": 516.1,
+    "end": 516.28
+  },
+  {
+    "word": "anos",
+    "start": 516.28,
+    "end": 516.46
+  },
+  {
+    "word": "90,",
+    "start": 516.46,
+    "end": 516.88
+  },
+  {
+    "word": "essa",
+    "start": 516.88,
+    "end": 517.34
+  },
+  {
+    "word": "troca",
+    "start": 517.34,
+    "end": 517.72
+  },
+  {
+    "word": "rápida",
+    "start": 517.72,
+    "end": 518.22
+  },
+  {
+    "word": "hoje",
+    "start": 518.22,
+    "end": 518.64
+  },
+  {
+    "word": "faz",
+    "start": 518.64,
+    "end": 519.0
+  },
+  {
+    "word": "muitos",
+    "start": 519.0,
+    "end": 519.36
+  },
+  {
+    "word": "conversores",
+    "start": 519.36,
+    "end": 519.96
+  },
+  {
+    "word": "digitais",
+    "start": 519.96,
+    "end": 520.54
+  },
+  {
+    "word": "modernos",
+    "start": 520.54,
+    "end": 521.14
+  },
+  {
+    "word": "perderem",
+    "start": 521.14,
+    "end": 521.56
+  },
+  {
+    "word": "o",
+    "start": 521.56,
+    "end": 521.72
+  },
+  {
+    "word": "sinal",
+    "start": 521.72,
+    "end": 521.88
+  },
+  {
+    "word": "na",
+    "start": 521.88,
+    "end": 522.12
+  },
+  {
+    "word": "hora.",
+    "start": 522.12,
+    "end": 522.4
+  },
+  {
+    "word": "E",
+    "start": 523.1,
+    "end": 523.14
+  },
+  {
+    "word": "como",
+    "start": 523.1,
+    "end": 523.28
+  },
+  {
+    "word": "se",
+    "start": 523.28,
+    "end": 523.64
+  },
+  {
+    "word": "espremer",
+    "start": 523.64,
+    "end": 523.98
+  },
+  {
+    "word": "dois",
+    "start": 523.98,
+    "end": 524.26
+  },
+  {
+    "word": "CDs",
+    "start": 524.26,
+    "end": 524.64
+  },
+  {
+    "word": "em",
+    "start": 524.64,
+    "end": 524.88
+  },
+  {
+    "word": "64",
+    "start": 524.88,
+    "end": 525.46
+  },
+  {
+    "word": "MB",
+    "start": 525.46,
+    "end": 525.96
+  },
+  {
+    "word": "não",
+    "start": 525.96,
+    "end": 526.24
+  },
+  {
+    "word": "bastasse,",
+    "start": 526.24,
+    "end": 526.94
+  },
+  {
+    "word": "ainda",
+    "start": 527.14,
+    "end": 527.26
+  },
+  {
+    "word": "sobrou",
+    "start": 527.26,
+    "end": 527.52
+  },
+  {
+    "word": "espaço",
+    "start": 527.52,
+    "end": 527.96
+  },
+  {
+    "word": "para",
+    "start": 527.96,
+    "end": 528.2
+  },
+  {
+    "word": "extras",
+    "start": 528.2,
+    "end": 528.52
+  },
+  {
+    "word": "inéditos.",
+    "start": 528.52,
+    "end": 529.24
+  },
+  {
+    "word": "O",
+    "start": 529.5,
+    "end": 529.68
+  },
+  {
+    "word": "cartucho",
+    "start": 529.68,
+    "end": 530.02
+  },
+  {
+    "word": "ganhou",
+    "start": 530.02,
+    "end": 530.34
+  },
+  {
+    "word": "controles",
+    "start": 530.34,
+    "end": 530.9
+  },
+  {
+    "word": "diretos",
+    "start": 530.9,
+    "end": 531.5
+  },
+  {
+    "word": "no",
+    "start": 531.5,
+    "end": 531.66
+  },
+  {
+    "word": "analógico",
+    "start": 531.66,
+    "end": 532.22
+  },
+  {
+    "word": "tão",
+    "start": 532.22,
+    "end": 532.5
+  },
+  {
+    "word": "ágeis",
+    "start": 532.5,
+    "end": 532.92
+  },
+  {
+    "word": "frente",
+    "start": 532.92,
+    "end": 533.16
+  },
+  {
+    "word": "ao",
+    "start": 533.16,
+    "end": 533.32
+  },
+  {
+    "word": "controle",
+    "start": 533.32,
+    "end": 533.82
+  },
+  {
+    "word": "tanque",
+    "start": 533.82,
+    "end": 534.4
+  },
+  {
+    "word": "que",
+    "start": 534.4,
+    "end": 534.6
+  },
+  {
+    "word": "quase",
+    "start": 534.6,
+    "end": 534.72
+  },
+  {
+    "word": "quebravam",
+    "start": 534.72,
+    "end": 535.32
+  },
+  {
+    "word": "o",
+    "start": 535.32,
+    "end": 535.5
+  },
+  {
+    "word": "equilíbrio",
+    "start": 535.5,
+    "end": 536.02
+  },
+  {
+    "word": "original",
+    "start": 536.02,
+    "end": 536.44
+  },
+  {
+    "word": "do",
+    "start": 536.44,
+    "end": 536.66
+  },
+  {
+    "word": "terror.",
+    "start": 536.66,
+    "end": 536.92
+  },
+  {
+    "word": "Vieram",
+    "start": 537.42,
+    "end": 537.76
+  },
+  {
+    "word": "também",
+    "start": 537.76,
+    "end": 538.18
+  },
+  {
+    "word": "os",
+    "start": 538.18,
+    "end": 538.54
+  },
+  {
+    "word": "EX",
+    "start": 538.54,
+    "end": 538.9
+  },
+  {
+    "word": "Files,",
+    "start": 538.9,
+    "end": 539.4
+  },
+  {
+    "word": "que",
+    "start": 539.84,
+    "end": 539.88
+  },
+  {
+    "word": "são",
+    "start": 539.84,
+    "end": 540.12
+  },
+  {
+    "word": "documentos",
+    "start": 540.12,
+    "end": 540.68
+  },
+  {
+    "word": "exclusivos",
+    "start": 540.68,
+    "end": 541.34
+  },
+  {
+    "word": "que",
+    "start": 541.34,
+    "end": 541.64
+  },
+  {
+    "word": "conectavam",
+    "start": 541.64,
+    "end": 542.1
+  },
+  {
+    "word": "a",
+    "start": 542.1,
+    "end": 542.36
+  },
+  {
+    "word": "trama",
+    "start": 542.36,
+    "end": 542.6
+  },
+  {
+    "word": "a",
+    "start": 542.6,
+    "end": 542.84
+  },
+  {
+    "word": "Resident",
+    "start": 542.84,
+    "end": 543.1
+  },
+  {
+    "word": "Evil",
+    "start": 543.1,
+    "end": 543.28
+  },
+  {
+    "word": "1,",
+    "start": 543.28,
+    "end": 543.58
+  },
+  {
+    "word": "3,",
+    "start": 543.9,
+    "end": 544.34
+  },
+  {
+    "word": "Code",
+    "start": 544.5,
+    "end": 544.74
+  },
+  {
+    "word": "Veronica",
+    "start": 544.74,
+    "end": 545.2
+  },
+  {
+    "word": "e",
+    "start": 545.2,
+    "end": 545.52
+  },
+  {
+    "word": "Resident",
+    "start": 545.52,
+    "end": 545.96
+  },
+  {
+    "word": "Evil",
+    "start": 545.96,
+    "end": 546.12
+  },
+  {
+    "word": "Zero.",
+    "start": 546.12,
+    "end": 546.46
+  },
+  {
+    "word": "O",
+    "start": 546.46,
+    "end": 546.92
+  },
+  {
+    "word": "cartucho",
+    "start": 546.92,
+    "end": 547.42
+  },
+  {
+    "word": "inoculeu",
+    "start": 547.42,
+    "end": 548.04
+  },
+  {
+    "word": "um",
+    "start": 548.04,
+    "end": 548.16
+  },
+  {
+    "word": "modo",
+    "start": 548.16,
+    "end": 548.34
+  },
+  {
+    "word": "aleatório",
+    "start": 548.34,
+    "end": 548.94
+  },
+  {
+    "word": "de",
+    "start": 548.94,
+    "end": 549.16
+  },
+  {
+    "word": "itens,",
+    "start": 549.16,
+    "end": 549.64
+  },
+  {
+    "word": "ajuste",
+    "start": 549.9,
+    "end": 550.14
+  },
+  {
+    "word": "de",
+    "start": 550.14,
+    "end": 550.28
+  },
+  {
+    "word": "cor",
+    "start": 550.28,
+    "end": 550.42
+  },
+  {
+    "word": "do",
+    "start": 550.42,
+    "end": 550.64
+  },
+  {
+    "word": "sangue",
+    "start": 550.64,
+    "end": 550.88
+  },
+  {
+    "word": "com",
+    "start": 550.88,
+    "end": 551.04
+  },
+  {
+    "word": "opções",
+    "start": 551.04,
+    "end": 551.54
+  },
+  {
+    "word": "verde",
+    "start": 551.54,
+    "end": 551.98
+  },
+  {
+    "word": "e",
+    "start": 551.98,
+    "end": 552.24
+  },
+  {
+    "word": "azul",
+    "start": 552.24,
+    "end": 552.56
+  },
+  {
+    "word": "e",
+    "start": 552.56,
+    "end": 552.92
+  },
+  {
+    "word": "até",
+    "start": 552.92,
+    "end": 553.12
+  },
+  {
+    "word": "a",
+    "start": 553.12,
+    "end": 553.36
+  },
+  {
+    "word": "senha",
+    "start": 553.36,
+    "end": 553.48
+  },
+  {
+    "word": "do",
+    "start": 553.48,
+    "end": 553.72
+  },
+  {
+    "word": "laboratório",
+    "start": 553.72,
+    "end": 554.22
+  },
+  {
+    "word": "foi",
+    "start": 554.22,
+    "end": 554.44
+  },
+  {
+    "word": "trocada",
+    "start": 554.44,
+    "end": 554.72
+  },
+  {
+    "word": "de",
+    "start": 554.72,
+    "end": 554.98
+  },
+  {
+    "word": "GUEST",
+    "start": 554.98,
+    "end": 555.28
+  },
+  {
+    "word": "para",
+    "start": 555.28,
+    "end": 555.54
+  },
+  {
+    "word": "NEMESIS.",
+    "start": 555.54,
+    "end": 556.18
+  },
+  {
+    "word": "Lançado",
+    "start": 558.94,
+    "end": 559.3
+  },
+  {
+    "word": "em",
+    "start": 559.3,
+    "end": 559.44
+  },
+  {
+    "word": "16",
+    "start": 559.44,
+    "end": 560.02
+  },
+  {
+    "word": "de",
+    "start": 560.02,
+    "end": 560.18
+  },
+  {
+    "word": "novembro",
+    "start": 560.18,
+    "end": 560.68
+  },
+  {
+    "word": "de",
+    "start": 560.68,
+    "end": 560.88
+  },
+  {
+    "word": "1999,",
+    "start": 560.88,
+    "end": 562.24
+  },
+  {
+    "word": "Resident",
+    "start": 562.84,
+    "end": 563.0
+  },
+  {
+    "word": "Evil",
+    "start": 563.0,
+    "end": 563.2
+  },
+  {
+    "word": "2",
+    "start": 563.2,
+    "end": 563.48
+  },
+  {
+    "word": "do",
+    "start": 563.48,
+    "end": 563.64
+  },
+  {
+    "word": "Nintendo",
+    "start": 563.64,
+    "end": 563.94
+  },
+  {
+    "word": "64",
+    "start": 563.94,
+    "end": 564.82
+  },
+  {
+    "word": "eliminou",
+    "start": 564.82,
+    "end": 565.44
+  },
+  {
+    "word": "as",
+    "start": 565.44,
+    "end": 565.76
+  },
+  {
+    "word": "esperas",
+    "start": 565.76,
+    "end": 566.04
+  },
+  {
+    "word": "do",
+    "start": 566.04,
+    "end": 566.2
+  },
+  {
+    "word": "leitor",
+    "start": 566.2,
+    "end": 566.52
+  },
+  {
+    "word": "de",
+    "start": 566.52,
+    "end": 566.74
+  },
+  {
+    "word": "CD",
+    "start": 566.74,
+    "end": 567.02
+  },
+  {
+    "word": "e",
+    "start": 567.02,
+    "end": 567.5
+  },
+  {
+    "word": "entrou",
+    "start": 567.5,
+    "end": 567.66
+  },
+  {
+    "word": "para",
+    "start": 567.66,
+    "end": 567.82
+  },
+  {
+    "word": "a",
+    "start": 567.82,
+    "end": 568.04
+  },
+  {
+    "word": "história",
+    "start": 568.04,
+    "end": 568.3
+  },
+  {
+    "word": "como",
+    "start": 568.3,
+    "end": 568.62
+  },
+  {
+    "word": "a",
+    "start": 568.62,
+    "end": 568.76
+  },
+  {
+    "word": "aula",
+    "start": 568.76,
+    "end": 569.02
+  },
+  {
+    "word": "definitiva",
+    "start": 569.02,
+    "end": 569.68
+  },
+  {
+    "word": "de",
+    "start": 569.68,
+    "end": 569.84
+  },
+  {
+    "word": "engenharia",
+    "start": 569.84,
+    "end": 570.22
+  },
+  {
+    "word": "sob limite",
+    "start": 570.22,
+    "end": 570.78
+  },
+  {
+    "word": "extremo.",
+    "start": 570.78,
+    "end": 571.5
+  },
+  {
+    "word": "Em",
+    "start": 571.5,
+    "end": 571.72
+  },
+  {
+    "word": "12",
+    "start": 571.72,
+    "end": 572.02
+  },
+  {
+    "word": "meses",
+    "start": 572.02,
+    "end": 572.5
+  },
+  {
+    "word": "e",
+    "start": 572.5,
+    "end": 572.74
+  },
+  {
+    "word": "com",
+    "start": 572.74,
+    "end": 572.9
+  },
+  {
+    "word": "1",
+    "start": 572.9,
+    "end": 573.06
+  },
+  {
+    "word": "milhão",
+    "start": 573.06,
+    "end": 573.26
+  },
+  {
+    "word": "de",
+    "start": 573.26,
+    "end": 573.48
+  },
+  {
+    "word": "dólares,",
+    "start": 573.48,
+    "end": 573.88
+  },
+  {
+    "word": "9",
+    "start": 574.14,
+    "end": 574.3
+  },
+  {
+    "word": "desenvolvedores",
+    "start": 574.3,
+    "end": 575.06
+  },
+  {
+    "word": "fixos",
+    "start": 575.06,
+    "end": 575.62
+  },
+  {
+    "word": "e",
+    "start": 575.62,
+    "end": 575.96
+  },
+  {
+    "word": "1",
+    "start": 575.96,
+    "end": 576.22
+  },
+  {
+    "word": "contratado",
+    "start": 576.22,
+    "end": 576.74
+  },
+  {
+    "word": "provaram",
+    "start": 576.74,
+    "end": 577.2
+  },
+  {
+    "word": "que",
+    "start": 577.2,
+    "end": 577.52
+  },
+  {
+    "word": "organização",
+    "start": 577.52,
+    "end": 578.08
+  },
+  {
+    "word": "de",
+    "start": 578.08,
+    "end": 578.3
+  },
+  {
+    "word": "dados,",
+    "start": 578.3,
+    "end": 578.58
+  },
+  {
+    "word": "um",
+    "start": 578.88,
+    "end": 578.98
+  },
+  {
+    "word": "sistema",
+    "start": 578.98,
+    "end": 579.28
+  },
+  {
+    "word": "operacional",
+    "start": 579.28,
+    "end": 579.76
+  },
+  {
+    "word": "próprio",
+    "start": 579.76,
+    "end": 580.24
+  },
+  {
+    "word": "e",
+    "start": 580.24,
+    "end": 580.64
+  },
+  {
+    "word": "matemática",
+    "start": 580.64,
+    "end": 581.16
+  },
+  {
+    "word": "aplicada",
+    "start": 581.16,
+    "end": 581.68
+  },
+  {
+    "word": "podiam",
+    "start": 581.68,
+    "end": 581.96
+  },
+  {
+    "word": "colocar",
+    "start": 581.96,
+    "end": 582.32
+  },
+  {
+    "word": "2",
+    "start": 582.32,
+    "end": 582.56
+  },
+  {
+    "word": "CDs",
+    "start": 582.56,
+    "end": 582.86
+  },
+  {
+    "word": "inteiros",
+    "start": 582.86,
+    "end": 583.48
+  },
+  {
+    "word": "em",
+    "start": 583.48,
+    "end": 583.7
+  },
+  {
+    "word": "um",
+    "start": 583.7,
+    "end": 583.84
+  },
+  {
+    "word": "único",
+    "start": 583.84,
+    "end": 584.0
+  },
+  {
+    "word": "cartucho,",
+    "start": 584.0,
+    "end": 584.92
+  },
+  {
+    "word": "sem",
+    "start": 585.0,
+    "end": 585.22
+  },
+  {
+    "word": "cortar",
+    "start": 585.22,
+    "end": 585.54
+  },
+  {
+    "word": "campanha",
+    "start": 585.54,
+    "end": 586.04
+  },
+  {
+    "word": "nem",
+    "start": 586.04,
+    "end": 586.22
+  },
+  {
+    "word": "filmes.",
+    "start": 586.22,
+    "end": 586.9
+  },
+  {
+    "word": "Em",
+    "start": 587.0,
+    "end": 587.12
+  },
+  {
+    "word": "2002,",
+    "start": 587.12,
+    "end": 587.74
+  },
+  {
+    "word": "a",
+    "start": 587.96,
+    "end": 588.12
+  },
+  {
+    "word": "Angel",
+    "start": 588.12,
+    "end": 588.24
+  },
+  {
+    "word": "Studios",
+    "start": 588.24,
+    "end": 588.64
+  },
+  {
+    "word": "foi",
+    "start": 588.64,
+    "end": 588.88
+  },
+  {
+    "word": "comprada",
+    "start": 588.88,
+    "end": 589.22
+  },
+  {
+    "word": "pela",
+    "start": 589.22,
+    "end": 589.44
+  },
+  {
+    "word": "Take",
+    "start": 589.44,
+    "end": 589.78
+  },
+  {
+    "word": "-Two",
+    "start": 589.78,
+    "end": 590.14
+  },
+  {
+    "word": "e",
+    "start": 590.14,
+    "end": 590.36
+  },
+  {
+    "word": "virou",
+    "start": 590.36,
+    "end": 590.6
+  },
+  {
+    "word": "a",
+    "start": 590.6,
+    "end": 590.7
+  },
+  {
+    "word": "Rockstar",
+    "start": 590.7,
+    "end": 591.16
+  },
+  {
+    "word": "San",
+    "start": 591.16,
+    "end": 591.44
+  },
+  {
+    "word": "Diego,",
+    "start": 591.44,
+    "end": 591.7
+  },
+  {
+    "word": "levando",
+    "start": 592.02,
+    "end": 592.26
+  },
+  {
+    "word": "essa",
+    "start": 592.26,
+    "end": 592.46
+  },
+  {
+    "word": "mesma",
+    "start": 592.46,
+    "end": 592.74
+  },
+  {
+    "word": "escola",
+    "start": 592.74,
+    "end": 593.14
+  },
+  {
+    "word": "técnica",
+    "start": 593.14,
+    "end": 593.56
+  },
+  {
+    "word": "para",
+    "start": 593.56,
+    "end": 593.82
+  },
+  {
+    "word": "séries",
+    "start": 593.82,
+    "end": 594.12
+  },
+  {
+    "word": "como",
+    "start": 594.12,
+    "end": 594.34
+  },
+  {
+    "word": "Midnight",
+    "start": 594.34,
+    "end": 594.84
+  },
+  {
+    "word": "Club",
+    "start": 594.84,
+    "end": 595.16
+  },
+  {
+    "word": "e",
+    "start": 595.16,
+    "end": 595.62
+  },
+  {
+    "word": "Red",
+    "start": 595.62,
+    "end": 595.9
+  },
+  {
+    "word": "Dead",
+    "start": 595.9,
+    "end": 596.1
+  },
+  {
+    "word": "Redemption.",
+    "start": 596.1,
+    "end": 597.02
+  },
+  {
+    "word": "Entre",
+    "start": 597.3,
+    "end": 597.48
+  },
+  {
+    "word": "os",
+    "start": 597.48,
+    "end": 597.7
+  },
+  {
+    "word": "6",
+    "start": 597.7,
+    "end": 597.92
+  },
+  {
+    "word": "truques",
+    "start": 597.92,
+    "end": 598.24
+  },
+  {
+    "word": "que",
+    "start": 598.24,
+    "end": 598.46
+  },
+  {
+    "word": "comprimiram",
+    "start": 598.46,
+    "end": 598.86
+  },
+  {
+    "word": "mais",
+    "start": 598.86,
+    "end": 599.16
+  },
+  {
+    "word": "de",
+    "start": 599.16,
+    "end": 599.36
+  },
+  {
+    "word": "4GB",
+    "start": 599.36,
+    "end": 600.0
+  },
+  {
+    "word": "de",
+    "start": 600.0,
+    "end": 600.26
+  },
+  {
+    "word": "vídeo",
+    "start": 600.26,
+    "end": 600.66
+  },
+  {
+    "word": "ou",
+    "start": 600.66,
+    "end": 600.98
+  },
+  {
+    "word": "a",
+    "start": 600.98,
+    "end": 601.2
+  },
+  {
+    "word": "resolução",
+    "start": 601.2,
+    "end": 601.58
+  },
+  {
+    "word": "que",
+    "start": 601.58,
+    "end": 601.84
+  },
+  {
+    "word": "mudava",
+    "start": 601.84,
+    "end": 602.12
+  },
+  {
+    "word": "conforme",
+    "start": 602.12,
+    "end": 602.62
+  },
+  {
+    "word": "zumbis",
+    "start": 602.62,
+    "end": 602.88
+  },
+  {
+    "word": "na",
+    "start": 602.88,
+    "end": 603.06
+  },
+  {
+    "word": "sala,",
+    "start": 603.06,
+    "end": 603.34
+  },
+  {
+    "word": "qual",
+    "start": 603.34,
+    "end": 603.76
+  },
+  {
+    "word": "solução",
+    "start": 603.76,
+    "end": 604.2
+  },
+  {
+    "word": "desse",
+    "start": 604.2,
+    "end": 604.4
+  },
+  {
+    "word": "cartucho",
+    "start": 604.4,
+    "end": 604.9
+  },
+  {
+    "word": "mais",
+    "start": 604.9,
+    "end": 605.1
+  },
+  {
+    "word": "impressionou",
+    "start": 605.1,
+    "end": 605.54
+  },
+  {
+    "word": "você?",
+    "start": 605.54,
+    "end": 606.1
+  },
+  {
+    "word": "Comenta",
+    "start": 606.36,
+    "end": 606.56
+  },
+  {
+    "word": "aqui",
+    "start": 606.56,
+    "end": 606.74
+  },
+  {
+    "word": "embaixo",
+    "start": 606.74,
+    "end": 607.12
+  },
+  {
+    "word": "e",
+    "start": 607.12,
+    "end": 607.4
+  },
+  {
+    "word": "salva",
+    "start": 607.4,
+    "end": 607.66
+  },
+  {
+    "word": "o",
+    "start": 607.66,
+    "end": 607.74
+  },
+  {
+    "word": "seu",
+    "start": 607.74,
+    "end": 607.88
+  },
+  {
+    "word": "jogo",
+    "start": 607.88,
+    "end": 608.06
+  },
+  {
+    "word": "no",
+    "start": 608.06,
+    "end": 608.24
+  },
+  {
+    "word": "bloco",
+    "start": 608.24,
+    "end": 608.56
+  },
+  {
+    "word": "1",
+    "start": 608.56,
+    "end": 608.7
+  },
+  {
+    "word": "do",
+    "start": 608.7,
+    "end": 608.86
+  },
+  {
+    "word": "Memory",
+    "start": 608.86,
+    "end": 609.16
+  },
+  {
+    "word": "Card",
+    "start": 609.16,
+    "end": 609.52
+  },
+  {
+    "word": "se",
+    "start": 609.52,
+    "end": 609.88
+  },
+  {
+    "word": "inscrevendo",
+    "start": 609.88,
+    "end": 610.22
+  },
+  {
+    "word": "no",
+    "start": 610.22,
+    "end": 610.32
+  },
+  {
+    "word": "canal.",
+    "start": 610.32,
+    "end": 610.78
+  },
+  {
+    "word": "E",
+    "start": 611.5,
+    "end": 611.62
+  },
+  {
+    "word": "lembra",
+    "start": 611.62,
+    "end": 611.8
+  },
+  {
+    "word": "que",
+    "start": 611.8,
+    "end": 611.94
+  },
+  {
+    "word": "no",
+    "start": 611.94,
+    "end": 612.12
+  },
+  {
+    "word": "começo",
+    "start": 612.12,
+    "end": 612.46
+  },
+  {
+    "word": "eu",
+    "start": 612.46,
+    "end": 612.74
+  },
+  {
+    "word": "disse",
+    "start": 612.74,
+    "end": 612.96
+  },
+  {
+    "word": "que",
+    "start": 612.96,
+    "end": 613.22
+  },
+  {
+    "word": "Zelda",
+    "start": 613.22,
+    "end": 613.42
+  },
+  {
+    "word": "Ocarina",
+    "start": 613.42,
+    "end": 613.78
+  },
+  {
+    "word": "of",
+    "start": 613.78,
+    "end": 613.98
+  },
+  {
+    "word": "Time",
+    "start": 613.98,
+    "end": 614.14
+  },
+  {
+    "word": "ocupava",
+    "start": 614.14,
+    "end": 614.66
+  },
+  {
+    "word": "só",
+    "start": 614.66,
+    "end": 614.84
+  },
+  {
+    "word": "metade",
+    "start": 614.84,
+    "end": 615.34
+  },
+  {
+    "word": "desse",
+    "start": 615.34,
+    "end": 615.56
+  },
+  {
+    "word": "cartucho,",
+    "start": 615.56,
+    "end": 616.22
+  },
+  {
+    "word": "apenas",
+    "start": 616.3,
+    "end": 616.54
+  },
+  {
+    "word": "32MB?",
+    "start": 616.54,
+    "end": 617.46
+  },
+  {
+    "word": "Clique",
+    "start": 618.06,
+    "end": 618.28
+  },
+  {
+    "word": "agora",
+    "start": 618.28,
+    "end": 618.64
+  },
+  {
+    "word": "nesse",
+    "start": 618.64,
+    "end": 618.84
+  },
+  {
+    "word": "vídeo",
+    "start": 618.84,
+    "end": 619.1
+  },
+  {
+    "word": "que",
+    "start": 619.1,
+    "end": 619.14
+  },
+  {
+    "word": "está",
+    "start": 619.14,
+    "end": 619.34
+  },
+  {
+    "word": "aparecendo",
+    "start": 619.34,
+    "end": 619.66
+  },
+  {
+    "word": "na",
+    "start": 619.66,
+    "end": 619.84
+  },
+  {
+    "word": "tela",
+    "start": 619.84,
+    "end": 619.98
+  },
+  {
+    "word": "para",
+    "start": 619.98,
+    "end": 620.22
+  },
+  {
+    "word": "você",
+    "start": 620.22,
+    "end": 620.58
+  },
+  {
+    "word": "para",
+    "start": 620.58,
+    "end": 621.0
+  },
+  {
+    "word": "descobrir",
+    "start": 621.0,
+    "end": 621.3
+  },
+  {
+    "word": "como",
+    "start": 621.3,
+    "end": 621.58
+  },
+  {
+    "word": "a",
+    "start": 621.58,
+    "end": 621.7
+  },
+  {
+    "word": "Nintendo",
+    "start": 621.7,
+    "end": 622.1
+  },
+  {
+    "word": "colocou",
+    "start": 622.1,
+    "end": 622.52
+  },
+  {
+    "word": "a",
+    "start": 622.52,
+    "end": 622.58
+  },
+  {
+    "word": "Hyrule",
+    "start": 622.58,
+    "end": 622.96
+  },
+  {
+    "word": "inteira",
+    "start": 622.96,
+    "end": 623.26
+  },
+  {
+    "word": "em",
+    "start": 623.26,
+    "end": 623.38
+  },
+  {
+    "word": "32MB",
+    "start": 623.38,
+    "end": 624.38
+  },
+  {
+    "word": "e",
+    "start": 624.38,
+    "end": 624.68
+  },
+  {
+    "word": "com",
+    "start": 624.68,
+    "end": 624.86
+  },
+  {
+    "word": "apenas",
+    "start": 624.86,
+    "end": 625.2
+  },
+  {
+    "word": "4KB",
+    "start": 625.2,
+    "end": 626.04
+  },
+  {
+    "word": "de",
+    "start": 626.04,
+    "end": 626.26
+  },
+  {
+    "word": "memória",
+    "start": 626.26,
+    "end": 626.5
+  },
+  {
+    "word": "de",
+    "start": 626.5,
+    "end": 626.7
+  },
+  {
+    "word": "textura.",
+    "start": 626.7,
+    "end": 627.06
+  }
+]

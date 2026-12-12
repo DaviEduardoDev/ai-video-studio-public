@@ -1,0 +1,109 @@
+<template>
+  <style>
+    .cmp-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; }
+    .pcb-panel { display: flex; flex-direction: column; padding: 18px 20px; gap: 12px; min-height: 0; }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .panel-tag { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 13px; color: var(--bp-bg); background: var(--bp-cream); padding: 4px 10px; border-radius: 2px; }
+    .pcb-viewport { flex: 1; min-height: 0; background: var(--bp-bg-void); border: 2px solid var(--bp-border); border-radius: 2px; padding: 12px; display: flex; align-items: center; justify-content: center; }
+    .pcb-frame { position: relative; width: 100%; height: 100%; border: 2px solid var(--bp-border); border-radius: 2px; overflow: hidden; background: #090c11; }
+    .pcb-frame img { width: 100%; height: 100%; object-fit: cover; display: block; filter: contrast(1.06) brightness(0.88); }
+    .chip-box { position: absolute; border: 3px solid var(--bp-orange); background: rgba(232,111,36,0.22); box-shadow: 0 0 0 2px #000; border-radius: 2px; }
+    .chip-box-cream { border-color: var(--bp-cream); background: rgba(207,203,123,0.16); }
+    .chip-label { position: absolute; background: #0d1117; border: 2px solid var(--bp-orange); color: var(--bp-ink); padding: 5px 10px; font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 14px; white-space: nowrap; box-shadow: 3px 3px 0px #000; border-radius: 2px; }
+    .chip-label-cream { border-color: var(--bp-cream); color: var(--bp-cream); }
+    .right-col { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
+    .ratio-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .ratio-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .ratio-title { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 17px; color: var(--bp-cream); }
+    .ratio-val { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 20px; color: var(--bp-ink); }
+    .bar-track { height: 22px; background: var(--bp-bg-void); border: 2px solid var(--bp-border); border-radius: 2px; overflow: hidden; }
+    .bar-fill { height: 100%; transform-origin: left center; }
+    .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .cat-cell { background: var(--bp-surface-elev); border: 2px solid var(--bp-border); padding: 12px 14px; border-radius: 2px; display: flex; flex-direction: column; gap: 4px; }
+    .cat-cell-active { border-color: var(--bp-orange); box-shadow: 3px 3px 0px #000; }
+    .cat-k { font-family: 'Silkscreen', monospace; font-size: 13px; color: var(--bp-muted); }
+    .cat-v { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 24px; color: var(--bp-cream); }
+    .desc-line { font-size: 16px; line-height: 1.38; color: var(--bp-muted); }
+    .desc-line strong { color: var(--bp-ink); }
+  </style>
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.4" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">CAPACIDADE &amp; HARDWARE • 1998 VS 1999</span>
+        </div>
+        <span class="bp-pill">MENOS DE 10% DE 1 CD</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">2 CDS DE PS1 VS CARTUCHO DE <span class="bp-title-accent">64 MB</span></h1>
+    </header>
+    <div class="cmp-grid">
+      <section class="bp-card pcb-panel" id="pcb-panel">
+        <div class="panel-head">
+          <span class="bp-kicker">PLACA DO CARTUCHO RE2 N64 (NUS-04B-01)</span>
+          <span class="panel-tag">512 MEGABITS REAIS</span>
+        </div>
+        <div class="pcb-viewport">
+          <div class="pcb-frame">
+            <img src="assets/re2_n64_cartridge_pcb.jpg" alt="Placa PCB original de Resident Evil 2 para Nintendo 64" />
+            <div class="chip-box" id="box-u2" style="left: 55.5%; top: 15%; width: 27%; height: 22%;"></div>
+            <div class="chip-label" id="tag-u2" style="left: 52%; top: 5%;">MASK ROM U2 • 32 MB</div>
+            <div class="chip-box" id="box-u1" style="left: 48.5%; top: 44%; width: 28%; height: 23%;"></div>
+            <div class="chip-label" id="tag-u1" style="left: 45%; top: 70%;">MASK ROM U1 • 32 MB</div>
+            <div class="chip-box chip-box-cream" id="box-bat" style="left: 6%; top: 14%; width: 19%; height: 30%;"></div>
+            <div class="chip-label chip-label-cream" id="tag-bat" style="left: 3.5%; top: 53%;">SRAM / BATERIA SAVE</div>
+          </div>
+        </div>
+        <p class="desc-line"><strong>Capacidade máxima do console:</strong> dois chips Mask ROM somando 64 MB em uma unidade fisicamente mais pesada.</p>
+      </section>
+      <section class="right-col">
+        <div class="bp-card ratio-card" id="card-ps1">
+          <div class="ratio-head">
+            <span class="ratio-title">PLAYSTATION 1 • 2 CDS ORIGINAIS</span>
+            <span class="ratio-val" style="color: var(--bp-cream);">~1,2 GB</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" id="bar-ps1" style="width: 100%; background: var(--bp-cream);"></div></div>
+          <p class="desc-line">Disco 1 (Leon) + Disco 2 (Claire) chegando a <strong>~1,41 GB</strong> brutos na edição DualShock.</p>
+        </div>
+        <div class="bp-card-focus ratio-card" id="card-n64">
+          <div class="ratio-head">
+            <span class="ratio-title" style="color: var(--bp-orange);">NINTENDO 64 • 1 CARTUCHO MÁXIMO</span>
+            <span class="ratio-val" style="color: var(--bp-orange);">64 MB (5,3%)</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" id="bar-n64" style="width: 6.5%; background: var(--bp-orange);"></div></div>
+          <p class="desc-line">Equivale a <strong>9,14%</strong> de um único CD de 700 MB — ainda assim preservou campanhas A/B, 15 min de vídeo e 200 min de trilha.</p>
+        </div>
+        <div class="bp-card ratio-card" id="card-cat">
+          <div class="ratio-head">
+            <span class="ratio-title">ESCALA NO CATÁLOGO DO NINTENDO 64</span>
+            <span class="panel-tag">APENAS 3 CARTUCHOS DE 64 MB</span>
+          </div>
+          <div class="cat-grid">
+            <div class="cat-cell"><span class="cat-k">MARIO 64</span><span class="cat-v">8 MB</span></div>
+            <div class="cat-cell"><span class="cat-k">ZELDA OOT</span><span class="cat-v">32 MB</span></div>
+            <div class="cat-cell cat-cell-active"><span class="cat-k" style="color: var(--bp-orange);">RE2 N64</span><span class="cat-v" style="color: var(--bp-orange);">64 MB</span></div>
+          </div>
+          <p class="desc-line">Só <strong>RE2</strong>, <strong>Conker</strong> e <strong>Pokémon Stadium 2</strong> chegaram a 64 MB; 32 MB obrigaria a cortar os vídeos.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Angel Studios (1998–1999):</strong> 12 meses, orçamento de US$ 1 milhão e 9 devs fixos + 1 contratado (vs 21 meses / ~50 pessoas no PS1).</p>
+      <span class="bp-footer-badge">512 Mb • CARTUCHO</span>
+    </footer>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#pcb-panel', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo(['#box-u2', '#tag-u2', '#box-u1', '#tag-u1', '#box-bat', '#tag-bat'], { opacity: 0, y: -6 }, { opacity: 1, y: 0, stagger: 0.1, duration: 0.28, ease: 'power3.out' }, 0.16);
+    tl.fromTo(['#card-ps1', '#card-n64', '#card-cat'], { opacity: 0.92, x: 14 }, { opacity: 1, x: 0, stagger: 0.12, duration: 0.28, ease: 'power3.out' }, 0.06);
+    tl.fromTo('#bar-ps1', { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: 'power3.out' }, 0.28);
+    tl.fromTo('#bar-n64', { scaleX: 0 }, { scaleX: 1, duration: 0.65, ease: 'power3.out' }, 0.45);
+    tl.to(['#box-u1', '#box-u2'], { scale: 1.03, duration: 0.35, yoyo: true, repeat: 3, ease: 'power2.inOut' }, 1.1);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

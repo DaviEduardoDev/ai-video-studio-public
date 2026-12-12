@@ -1,0 +1,10 @@
+{
+  "access_token": "COLE_SEU_BUFFER_ACCESS_TOKEN",
+  "organization_id": "SEU_ORG_ID",
+  "channels": {
+    "tiktok": {
+      "id": "SEU_CHANNEL_ID_TIKTOK",
+      "name": "seu_usuario_tiktok"
+    }
+  }
+}

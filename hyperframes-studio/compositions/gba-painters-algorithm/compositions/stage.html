@@ -1,0 +1,219 @@
+<template>
+  <style>
+    .paint-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.24fr 0.76fr;
+      gap: 22px;
+    }
+
+    .canvas-card {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .paint-stage {
+      flex: 1;
+      min-height: 0;
+      background: var(--bp-bg-void);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .paint-stage svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .step-card {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .z-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--bp-surface-elev);
+      border: 2px solid var(--bp-border);
+      border-radius: 2px;
+    }
+
+    .z-badge {
+      font-family: 'Silkscreen', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--bp-bg);
+      background: var(--bp-cream);
+      padding: 3px 8px;
+      border-radius: 2px;
+    }
+
+    .z-label {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--bp-ink);
+    }
+
+    .z-depth {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      color: var(--bp-orange);
+      font-weight: 700;
+    }
+
+    .fix-card {
+      flex: 1;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .code-box {
+      background: #090c11;
+      border: 2px solid var(--bp-orange);
+      padding: 12px 14px;
+      border-radius: 2px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--bp-cream);
+    }
+
+    .sub {
+      font-size: 16px;
+      line-height: 1.38;
+      color: var(--bp-muted);
+    }
+
+    .sub strong { color: var(--bp-ink); }
+  </style>
+
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.4" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">DRIVER 2 ADVANCE • TODD CIOFFI / SENNARI INTERACTIVE</span>
+        </div>
+        <span class="bp-pill">CARTUCHO 8 MB • SEM Z-BUFFER</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">ORDENAÇÃO MANUAL: <span class="bp-title-accent">ALGORITMO DO PINTOR</span></h1>
+    </header>
+
+    <div class="paint-grid">
+      <section class="bp-card canvas-card" id="left-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="bp-kicker">DESENHO BACK-TO-FRONT NA CPU ARM7</span>
+          <span class="bp-kicker" style="color:var(--bp-danger);">SEM Z-BUFFER POR PIXEL</span>
+        </div>
+        <div class="paint-stage">
+          <svg viewBox="0 0 1000 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="1000" height="620" fill="#090c11"/>
+            <!-- Tela do Framebuffer GBA -->
+            <rect x="70" y="55" width="860" height="510" rx="4" fill="#101723" stroke="#2c364a" stroke-width="3"/>
+            <text x="90" y="90" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="15" font-weight="700">FRAMEBUFFER GBA (FUNDO -&gt; FRENTE)</text>
+
+            <!-- PASSO 1: HORIZONTE & ASFALTO -->
+            <g id="paint-1">
+              <rect x="95" y="112" width="810" height="190" fill="#1b263b"/>
+              <polygon points="95,302 905,302 905,540 95,540" fill="#1c2029"/>
+              <line x1="500" y1="302" x2="360" y2="540" stroke="#475569" stroke-width="4" stroke-dasharray="14 12"/>
+              <line x1="500" y1="302" x2="640" y2="540" stroke="#475569" stroke-width="4" stroke-dasharray="14 12"/>
+              <rect x="112" y="128" width="230" height="32" rx="2" fill="#0d1117" stroke="#9ca7b8" stroke-width="2"/>
+              <text x="124" y="149" fill="#9ca7b8" font-family="Silkscreen, monospace" font-size="13">PASSO 1 • Z=300m CÉU/RUA</text>
+            </g>
+
+            <!-- PASSO 2: PREDIOS 3D CHICAGO / HAVANA -->
+            <g id="paint-2">
+              <polygon points="120,335 280,295 280,145 120,170" fill="#2b384e" stroke="#cfcb7b" stroke-width="2"/>
+              <polygon points="280,295 345,320 345,170 280,145" fill="#1e2736" stroke="#cfcb7b" stroke-width="2"/>
+              <polygon points="710,320 875,280 875,135 710,165" fill="#2b384e" stroke="#cfcb7b" stroke-width="2"/>
+              <rect x="655" y="128" width="235" height="32" rx="2" fill="#0d1117" stroke="#cfcb7b" stroke-width="2"/>
+              <text x="667" y="149" fill="#cfcb7b" font-family="Silkscreen, monospace" font-size="13">PASSO 2 • Z=120m PRÉDIOS</text>
+            </g>
+
+            <!-- PASSO 3: VIATURA POLICIAL A FRENTE -->
+            <g id="paint-3">
+              <polygon points="560,360 660,360 680,415 540,415" fill="#2c3e50" stroke="#9ca7b8" stroke-width="2"/>
+              <rect x="550" y="346" width="120" height="16" fill="#f5f7fa" stroke="#e04f44" stroke-width="2"/>
+              <rect x="588" y="335" width="44" height="10" fill="#e04f44"/>
+              <rect x="515" y="300" width="215" height="30" rx="2" fill="#0d1117" stroke="#e04f44" stroke-width="2"/>
+              <text x="526" y="320" fill="#e04f44" font-family="Silkscreen, monospace" font-size="13">PASSO 3 • Z=45m VIATURA</text>
+            </g>
+
+            <!-- PASSO 4: CARRO DO DETETIVE TANNER POR CIMA -->
+            <g id="paint-4">
+              <polygon points="365,430 605,430 635,515 335,515" fill="#e86f24" stroke="#ffffff" stroke-width="3"/>
+              <polygon points="400,382 570,382 598,430 372,430" fill="#bd5617" stroke="#cfcb7b" stroke-width="2"/>
+              <polygon points="415,392 555,392 570,422 400,422" fill="#141923"/>
+              <rect x="330" y="524" width="315" height="32" rx="2" fill="#0d1117" stroke="#e86f24" stroke-width="2"/>
+              <text x="342" y="545" fill="#e86f24" font-family="Silkscreen, monospace" font-size="13">PASSO 4 • Z=10m CARRO TANNER</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="right-col">
+        <div class="bp-card step-card" id="sort-card">
+          <span class="bp-kicker" style="color:var(--bp-cream);">ORDENAÇÃO NA CPU A CADA QUADRO</span>
+          <div class="z-row" id="zr-1"><span class="z-badge">1º</span><span class="z-label">Horizonte &amp; Asfalto</span><span class="z-depth">Z mais longe</span></div>
+          <div class="z-row" id="zr-2"><span class="z-badge">2º</span><span class="z-label">Prédios &amp; Quarteirões</span><span class="z-depth">Z médio</span></div>
+          <div class="z-row" id="zr-3"><span class="z-badge">3º</span><span class="z-label">Viaturas &amp; Trânsito</span><span class="z-depth">Z próximo</span></div>
+          <div class="z-row" id="zr-4" style="border-color:var(--bp-orange);"><span class="z-badge" style="background:var(--bp-orange);">4º</span><span class="z-label">Carro de Tanner</span><span class="z-depth">Desenhado por último</span></div>
+        </div>
+
+        <div class="bp-card-focus fix-card" id="fix-card">
+          <span class="bp-kicker" style="color:var(--bp-orange);">MATEMÁTICA DE PONTO FIXO</span>
+          <div class="code-box">
+            // GBA sem unidade float (FPU)<br/>
+            int32 texU = (x &lt;&lt; 16) / depthZ;<br/>
+            <span style="color:#9ca7b8;">// Aproximação inteira no asfalto</span>
+          </div>
+          <p class="sub">Texturas de asfalto e paredes usam deslocamento inteiro de bits para evitar travamentos sem perder a perspectiva 3D.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>De 2 CDs no PS1 para 8 MB no GBA:</strong> cidade inteira ordenada do fundo para a frente sem chip de Z-Buffer.</p>
+      <span class="bp-footer-badge">ARQUIVO #04 • DRIVER 2 (2002)</span>
+    </footer>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#left-card', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#paint-1', { opacity: 0, scale: 0.98 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'power2.out' }, 0.15);
+    tl.fromTo('#paint-2', { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 0.55);
+    tl.fromTo('#paint-3', { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 0.95);
+    tl.fromTo('#paint-4', { opacity: 0, y: 16, scale: 0.95 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: 'power3.out' }, 1.35);
+    tl.fromTo(['#zr-1', '#zr-2', '#zr-3', '#zr-4'], { opacity: 0.3, x: 14 }, { opacity: 1, x: 0, stagger: 0.32, duration: 0.32, ease: 'power2.out' }, 0.25);
+    tl.fromTo('#fix-card', { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power3.out' }, 0.85);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>

@@ -1,0 +1,79 @@
+<template>
+  <style>
+    .leg-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 22px; }
+    .panel-pad { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; min-height: 0; }
+    .panel-title { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 19px; color: var(--bp-cream); }
+    .ex-list { display: flex; flex-direction: column; gap: 11px; flex: 1; }
+    .ex-item { flex: 1; background: var(--bp-surface-elev); border: 2px solid var(--bp-border); padding: 13px 16px; border-radius: 2px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .ex-item-hi { border-color: var(--bp-orange); }
+    .ex-k { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 16px; color: var(--bp-ink); }
+    .ex-v { font-size: 15px; color: var(--bp-muted); text-align: right; }
+    .tl-list { display: flex; flex-direction: column; gap: 14px; flex: 1; justify-content: center; }
+    .tl-node { flex: 1; justify-content: center; background: var(--bp-surface-elev); border-left: 5px solid var(--bp-cream); padding: 16px 18px; border-radius: 2px; display: flex; flex-direction: column; gap: 5px; }
+    .tl-node-orange { border-left-color: var(--bp-orange); box-shadow: 4px 4px 0px #000; }
+    .tl-date { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 15px; color: var(--bp-cream); }
+    .tl-head { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 20px; color: var(--bp-ink); }
+    .tl-body { font-size: 16px; color: var(--bp-muted); line-height: 1.38; }
+  </style>
+  <div id="stage-root" class="clip bp-stage" data-composition-id="stage" data-start="0" data-duration="4.2" data-width="1920" data-height="1080">
+    <header class="bp-header" id="hdr">
+      <div class="bp-header-meta">
+        <div class="bp-brand-tag">
+          <img class="bp-mascot-chip" src="assets/bear_mascot.png" alt="Bear Pixel BR" />
+          <span class="bp-brand-name">BEAR PIXEL BR</span>
+          <span class="bp-topic-tag">EXTRAS EXCLUSIVOS &amp; LEGADO • 16 NOV 1999</span>
+        </div>
+        <span class="bp-pill">ANGEL → ROCKSTAR SAN DIEGO</span>
+      </div>
+      <div class="bp-checker-bar"></div>
+      <h1 class="bp-title">CONTEÚDO INÉDITO + <span class="bp-title-accent">LEGADO NA INDÚSTRIA</span></h1>
+    </header>
+    <div class="leg-grid">
+      <section class="bp-card panel-pad" id="ex-panel">
+        <span class="panel-title">EXTRAS QUE COUBERAM NOS 64 MB</span>
+        <div class="ex-list">
+          <div class="ex-item ex-item-hi" id="e1"><span class="ex-k" style="color: var(--bp-orange);">CONTROLE ANALÓGICO DIRETO</span><span class="ex-v">Alternativa ágil ao controle tanque clássico</span></div>
+          <div class="ex-item" id="e2"><span class="ex-k">EX FILES INÉDITOS</span><span class="ex-v">Liga a RE1, RE3, Code Veronica e RE Zero</span></div>
+          <div class="ex-item" id="e3"><span class="ex-k">ITEM RANDOMIZER</span><span class="ex-v">Sorteia posição dos itens a cada partida</span></div>
+          <div class="ex-item" id="e4"><span class="ex-k">VIOLÊNCIA &amp; SANGUE</span><span class="ex-v">Ajuste de gore com opções verde e azul</span></div>
+          <div class="ex-item" id="e5"><span class="ex-k">SENHA DO LABORATÓRIO</span><span class="ex-v">Trocada de "GUEST" para "NEMESIS"</span></div>
+        </div>
+      </section>
+      <section class="bp-card-focus panel-pad" id="tl-panel">
+        <span class="panel-title" style="color: var(--bp-orange);">LINHA DO TEMPO ANGEL STUDIOS</span>
+        <div class="tl-list">
+          <div class="tl-node" id="n1">
+            <span class="tl-date">OUTUBRO • 1997</span>
+            <h2 class="tl-head">A META NO CARTAZ DA PAREDE</h2>
+            <p class="tl-body">Equipe escolhe RE2 sobre Spider-Man 64 e assume orçamento enxuto de US$ 1M.</p>
+          </div>
+          <div class="tl-node" id="n2">
+            <span class="tl-date">16 NOVEMBRO • 1999</span>
+            <h2 class="tl-head">LANÇAMENTO NO NINTENDO 64</h2>
+            <p class="tl-body">9 devs fixos + 1 contratado entregam port completo com quase zero loading.</p>
+          </div>
+          <div class="tl-node tl-node-orange" id="n3">
+            <span class="tl-date" style="color: var(--bp-orange);">2002 • AQUISIÇÃO TAKE-TWO</span>
+            <h2 class="tl-head">NASCE A ROCKSTAR SAN DIEGO</h2>
+            <p class="tl-body">Cultura de engenharia extrema de memória segue para a geração seguinte.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer class="bp-footer" id="ftr">
+      <p class="bp-footer-text"><strong>Conclusão:</strong> 64 MB pareciam pouco, mas viraram uma das maiores demonstrações de otimização dos anos 90.</p>
+      <span class="bp-footer-badge">ENGENHARIA • 64 BITS</span>
+    </footer>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#ex-panel', { opacity: 0.9, x: -12 }, { opacity: 1, x: 0, duration: 0.28, ease: 'power3.out' }, 0.0);
+    tl.fromTo('#tl-panel', { opacity: 0.9, x: 12 }, { opacity: 1, x: 0, duration: 0.28, ease: 'power3.out' }, 0.06);
+    tl.fromTo(['#e1', '#e2', '#e3', '#e4', '#e5'], { opacity: 0.72, y: 10 }, { opacity: 1, y: 0, stagger: 0.1, duration: 0.26, ease: 'power3.out' }, 0.2);
+    tl.fromTo(['#n1', '#n2', '#n3'], { opacity: 0.72, y: 10 }, { opacity: 1, y: 0, stagger: 0.16, duration: 0.28, ease: 'power3.out' }, 0.35);
+    tl.to('#n3', { scale: 1.02, duration: 0.35, yoyo: true, repeat: 1, ease: 'power2.inOut' }, 1.4);
+    tl.fromTo('#ftr', { opacity: 0.9, y: 8 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power3.out' }, 0.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines['stage'] = tl;
+  </script>
+</template>
